@@ -9,6 +9,8 @@ applies_to:
 - Pillars
 cross_cuts:
 - Formatting & Style
+applies_to_objects:
+- course-plan
 pipeline_links:
 - https://app.notion.com/p/36e0538d03838099aaaff6201cdb8631
 notion_url: https://app.notion.com/p/36e0538d038380ac8c5eeb7139be974e

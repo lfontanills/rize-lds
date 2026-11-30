@@ -9,6 +9,8 @@ applies_to:
 - Pathways
 - Pillars
 cross_cuts: []
+applies_to_objects:
+- quiz-exam
 pipeline_links: []
 notion_url: https://app.notion.com/p/36e0538d03838093af0ce79c7fd33900
 notion_last_edited: '2026-07-09T21:30:36.708Z'

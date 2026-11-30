@@ -9,6 +9,8 @@ applies_to:
 - Pillars
 - MBA
 cross_cuts: []
+applies_to_objects:
+- every-page
 pipeline_links: []
 notion_url: https://app.notion.com/p/3720538d03838045b794c805369872a0
 notion_last_edited: '2026-06-01T21:09:13.302Z'

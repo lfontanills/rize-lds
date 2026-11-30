@@ -9,6 +9,8 @@ applies_to:
 - Pillars
 cross_cuts:
 - Cross-Team
+applies_to_objects:
+- unit
 pipeline_links:
 - https://app.notion.com/p/3720538d0383812881a1cbd21b272806
 - https://app.notion.com/p/3980538d03838184b372fa3082b39f63

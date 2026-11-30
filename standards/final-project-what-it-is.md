@@ -8,6 +8,8 @@ applies_to:
 - Pathways
 cross_cuts:
 - AI-Aware Design
+applies_to_objects:
+- course-plan
 pipeline_links: []
 notion_url: https://app.notion.com/p/36e0538d03838072ad6bd3eb6fb207e4
 notion_last_edited: '2026-07-09T21:29:02.694Z'

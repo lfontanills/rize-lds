@@ -7,6 +7,8 @@ classification: Design Standard
 applies_to:
 - Pathways
 cross_cuts: []
+applies_to_objects:
+- course-plan
 pipeline_links: []
 notion_url: https://app.notion.com/p/36e0538d0383807b858bc18b999a9f4f
 notion_last_edited: '2026-07-09T21:31:37.973Z'

@@ -7,6 +7,8 @@ classification: Design Standard
 applies_to:
 - Pathways
 cross_cuts: []
+applies_to_objects:
+- rubric
 pipeline_links:
 - https://app.notion.com/p/3980538d0383816284b9f1d0adbd0750
 notion_url: https://app.notion.com/p/3990538d0383810986a2d3125eade4a3

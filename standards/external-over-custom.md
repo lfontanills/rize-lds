@@ -9,6 +9,8 @@ applies_to:
 - Pathways
 - Pillars
 cross_cuts: []
+applies_to_objects:
+- resource
 pipeline_links:
 - https://app.notion.com/p/3980538d03838184b372fa3082b39f63
 - https://app.notion.com/p/3980538d0383818ea8eacdd63082290e

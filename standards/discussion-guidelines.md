@@ -10,6 +10,8 @@ applies_to:
 - Pillars
 cross_cuts:
 - AI-Aware Design
+applies_to_objects:
+- discussion
 pipeline_links: []
 notion_url: https://app.notion.com/p/36e0538d038380988e95f10bea13886f
 notion_last_edited: '2026-07-09T21:30:11.122Z'

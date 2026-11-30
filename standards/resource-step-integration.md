@@ -9,6 +9,9 @@ applies_to:
 - Pathways
 cross_cuts:
 - Accessibility
+applies_to_objects:
+- assignment
+- resource
 pipeline_links:
 - https://app.notion.com/p/3790538d0383807ba470dcc93264bddc
 - https://app.notion.com/p/3980538d03838136a67bd97490a2879e

@@ -8,6 +8,8 @@ classification: Design Standard
 applies_to:
 - Pillars
 cross_cuts: []
+applies_to_objects:
+- quiz-exam
 pipeline_links: []
 notion_url: https://app.notion.com/p/3a00538d038381499a91d33527366dcb
 notion_last_edited: '2026-07-17T19:56:20.187Z'

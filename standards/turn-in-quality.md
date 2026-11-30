@@ -11,6 +11,9 @@ applies_to:
 - Pillars
 cross_cuts:
 - Formatting & Style
+applies_to_objects:
+- assignment
+- discussion
 pipeline_links:
 - https://app.notion.com/p/36e0538d0383803f942ccf278d81fa56
 notion_url: https://app.notion.com/p/36e0538d038380a8a6bcc67fd0385f5a

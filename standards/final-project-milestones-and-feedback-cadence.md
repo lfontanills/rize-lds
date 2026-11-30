@@ -8,6 +8,8 @@ applies_to:
 - Pathways
 cross_cuts:
 - Cross-Team
+applies_to_objects:
+- course-plan
 pipeline_links: []
 notion_url: https://app.notion.com/p/36e0538d0383807e8c2dddd10ea14191
 notion_last_edited: '2026-07-09T21:29:07.205Z'

@@ -11,6 +11,8 @@ applies_to:
 cross_cuts:
 - Accessibility
 - Formatting & Style
+applies_to_objects:
+- resource
 pipeline_links: []
 notion_url: https://app.notion.com/p/36f0538d038380bdb29fe27277ce6007
 notion_last_edited: '2026-07-09T21:51:07.349Z'

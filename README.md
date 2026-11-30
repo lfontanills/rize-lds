@@ -11,7 +11,9 @@ Rize's Learning Design Standards. This repo is the source of truth; Notion will 
 
 `standards/archive/` holds the two standards Notion marks Deprecated, unchanged. `CHANGELOG.md` records changes from here on.
 
-`INDEX.md` lists every standard by section (generated: `python3 scripts/index.py`).
+Each standard also lists the things it governs in `applies_to_objects` (course plan, unit, assignment, discussion, quiz/exam, resource, rubric, every page; defined in `objects.yaml`). The file name is the standard's permanent ID.
+
+`INDEX.md` lists every standard by Notion section; `views/by-object.md` lists them by what they govern. Both are generated: `python3 scripts/build.py`.
 
 Snapshot: page content pulled 2026-11-23 and confirmed current against Notion on 2026-11-30 (every page's last-edited time matched); properties from the Catalog database on 2026-11-30.
 
@@ -25,5 +27,6 @@ These come in later, at the cross-reference step.
 ## Plan
 
 1. **Port** the Notion Catalog. *(done)*
-2. **Architecture**: restructure so IDs can tell a rule from a best practice (Required vs Recommended).
-3. **Cross-reference** with other documentation (Pillars layer, Workbench, Kate's edits, July template, Psyque) and resolve conflicts.
+2. **Structure**: one flat folder, organized by metadata, with generated views. *(in progress)*
+3. **Architecture**: restructure so IDs can tell a rule from a best practice (Required vs Recommended).
+4. **Cross-reference** with other documentation (Pillars layer, Workbench, Kate's edits, July template, Psyque) and resolve conflicts.

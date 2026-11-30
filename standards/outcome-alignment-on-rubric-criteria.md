@@ -8,6 +8,8 @@ applies_to:
 - Pathways
 - Pillars
 cross_cuts: []
+applies_to_objects:
+- rubric
 pipeline_links:
 - https://app.notion.com/p/36f0538d038380c0b060cc0426d4a64e
 - https://app.notion.com/p/36f0538d0383805fb8e4c80005fa8f4b

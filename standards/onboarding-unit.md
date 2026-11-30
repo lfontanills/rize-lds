@@ -8,6 +8,8 @@ applies_to:
 - Pathways
 cross_cuts:
 - Cross-Team
+applies_to_objects:
+- unit
 pipeline_links: []
 notion_url: https://app.notion.com/p/36e0538d0383809cb301f4161be1b45a
 notion_last_edited: '2026-07-09T21:29:21.849Z'

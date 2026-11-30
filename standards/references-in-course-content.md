@@ -9,6 +9,8 @@ applies_to:
 - Pillars
 cross_cuts:
 - Accessibility
+applies_to_objects:
+- every-page
 pipeline_links: []
 notion_url: https://app.notion.com/p/3720538d038380a6b8ecf013e64abe69
 notion_last_edited: '2026-07-09T22:27:13.872Z'

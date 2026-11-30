@@ -9,6 +9,8 @@ applies_to:
 - Pillars
 cross_cuts:
 - Cross-Team
+applies_to_objects:
+- course-plan
 pipeline_links: []
 notion_url: https://app.notion.com/p/36e0538d03838031bbbae84f21d84c01
 notion_last_edited: '2026-07-09T20:42:01.111Z'

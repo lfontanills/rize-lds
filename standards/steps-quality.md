@@ -12,6 +12,9 @@ applies_to:
 cross_cuts:
 - Formatting & Style
 - Accessibility
+applies_to_objects:
+- assignment
+- discussion
 pipeline_links:
 - https://app.notion.com/p/36e0538d0383803f942ccf278d81fa56
 - https://app.notion.com/p/3980538d03838136a67bd97490a2879e

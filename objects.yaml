@@ -1,0 +1,26 @@
+# What a standard can govern: the things an ID builds. Each standard lists these in `applies_to_objects`.
+# Working labels (2026-11-30), pending Matt's confirmation of Psyque's data-model names. Renaming one is a find-and-replace.
+course-plan:
+  name: Course plan
+  covers: "Course-level design: points, learning-outcome map, final project, paid materials"
+unit:
+  name: Unit
+  covers: A unit and what sits in it
+assignment:
+  name: Assignment
+  covers: Assignments, including final-project stages
+discussion:
+  name: Discussion
+  covers: Discussions
+quiz-exam:
+  name: Quiz / exam
+  covers: Quizzes, exams and practice exams
+resource:
+  name: Resource
+  covers: Resource pages and linked resources
+rubric:
+  name: Rubric
+  covers: Rubrics and their criteria
+every-page:
+  name: Every page
+  covers: Any student-facing content (accessibility and formatting rules)
