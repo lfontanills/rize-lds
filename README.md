@@ -9,6 +9,8 @@ Rize's Learning Design Standards. This repo is the source of truth; Notion will 
 - **Frontmatter** = the Catalog's database properties: `title`, `section`, `subsection`, `status`, `classification`, `applies_to`, `cross_cuts`, `pipeline_links`, plus `notion_url` and `notion_last_edited`. Values are exactly as in Notion.
 - **Body** = the page content, converted from Notion to Markdown with nothing reworded or removed.
 
+`standards/archive/` holds the two standards Notion marks Deprecated, unchanged. `CHANGELOG.md` records changes from here on.
+
 `INDEX.md` lists every standard by section (generated: `python3 scripts/index.py`).
 
 Snapshot: page content pulled 2026-11-23 and confirmed current against Notion on 2026-11-30 (every page's last-edited time matched); properties from the Catalog database on 2026-11-30.
