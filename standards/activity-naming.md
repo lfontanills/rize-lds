@@ -1,0 +1,43 @@
+---
+title: Activity Naming
+section: §6 Formatting & Style
+subsection: []
+status: Stable
+classification: Design Standard
+applies_to:
+- Pathways
+- Pillars
+cross_cuts: []
+pipeline_links: []
+notion_url: https://app.notion.com/p/3720538d038380e08e06c41087503670
+notion_last_edited: '2026-07-09T22:27:14.986Z'
+---
+
+# Standard
+
+> Activity names describe what the activity is about. They do not carry numbering prefixes; the platform handles indexing and labels the activity type.
+
+## Why
+
+Numbering prefixes like "Assignment 1" or "Quiz 4" repeat information the platform already surfaces and force every cross-reference in the course to either invoke the same generic label or invent a separate descriptive name. Descriptive names give students and IDs a single durable handle for the activity — usable in step descriptions, rubric criteria, and resource pages without lookup.
+
+## What compliance looks like
+
+- Activity names describe the topic or task — *Creating a Dashboard*, *Final Project Proposal: Pitching Your Campaign*, *Stakeholder Pitch*.
+- No numbering prefixes — not *Assignment 1*, *Week 3 Discussion*, or *Quiz 4: Topics from Last Week*.
+- The convention applies equally to assignments, discussions, and quizzes.
+- Cross-references elsewhere in the course use the descriptive name in **bold** (see References in Course Content).
+
+## Cross-cuts
+
+- None
+
+## See also
+
+- §1 Activity Mix; all §2 activity-type standards.
+
+---
+
+# Open Item(s)
+
+None
