@@ -12,7 +12,7 @@ cross_cuts:
 - Accessibility
 - AI-Aware Design
 applies_to_objects:
-- quiz-exam
+- quiz
 pipeline_links:
 - https://app.notion.com/p/36e0538d03838002b2c0dbc4350c7150
 - https://app.notion.com/p/3980538d038381c2a0f6fb6e86d7bd71

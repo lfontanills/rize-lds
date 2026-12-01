@@ -10,7 +10,8 @@ applies_to:
 - Pillars
 cross_cuts: []
 applies_to_objects:
-- quiz-exam
+- quiz
+- exam
 pipeline_links:
 - https://app.notion.com/p/3980538d038381c2a0f6fb6e86d7bd71
 notion_url: https://app.notion.com/p/3980538d0383813bb06cd3d7c1c8602e

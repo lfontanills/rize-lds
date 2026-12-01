@@ -66,19 +66,38 @@ What applies to the thing you're building. A standard that governs more than one
 | [Three-Heading Structure](../standards/three-heading-structure.md) | §2 | Stable | Pathways, Pillars |
 | [Turn In Quality](../standards/turn-in-quality.md) | §2 | Under Evaluation | Pathways, Pillars |
 
-## Quiz / exam (7)
+## Quiz (5)
 
-*Quizzes, exams and practice exams*
+*Quizzes (formative, auto-graded)*
+
+| Standard | Section | Status | Applies to |
+|---|---|---|---|
+| [Activity Naming](../standards/activity-naming.md) | §6 | Stable | Pathways, Pillars |
+| [Exam Use](../standards/exam-use.md) | §2 | Interim | Pathways, Pillars |
+| [Quiz Policies](../standards/quiz-policies.md) | §2 | Stable | Pathways, Pillars |
+| [Quiz Question Design](../standards/quiz-question-design.md) | §2 | Stable | Pathways, Pillars |
+| [Quiz Structure](../standards/quiz-structure.md) | §2 | Stable | Pathways, Pillars |
+
+## Exam (5)
+
+*Exams and practice exams*
 
 | Standard | Section | Status | Applies to |
 |---|---|---|---|
 | [Activity Naming](../standards/activity-naming.md) | §6 | Stable | Pathways, Pillars |
 | [Exam Use](../standards/exam-use.md) | §2 | Interim | Pathways, Pillars |
 | [Practice Exam](../standards/practice-exam.md) | §2 | Interim | Pillars |
-| [Quiz Policies](../standards/quiz-policies.md) | §2 | Stable | Pathways, Pillars |
-| [Quiz Question Design](../standards/quiz-question-design.md) | §2 | Stable | Pathways, Pillars |
-| [Quiz Structure](../standards/quiz-structure.md) | §2 | Stable | Pathways, Pillars |
+| [Right-Sized Rubric](../standards/right-sized-rubric.md) | §4 | Stable | Pathways, Pillars |
 | [Show Your Work (Exams)](../standards/show-your-work-exams.md) | §2 | (blank) | Pillars |
+
+## Problem set (2)
+
+*Problem sets. The Catalog has no problem-set standards yet (pending in the Standards Pipeline, per Right-Sized Rubric)*
+
+| Standard | Section | Status | Applies to |
+|---|---|---|---|
+| [Activity Naming](../standards/activity-naming.md) | §6 | Stable | Pathways, Pillars |
+| [Right-Sized Rubric](../standards/right-sized-rubric.md) | §4 | Stable | Pathways, Pillars |
 
 ## Resource (8)
 

@@ -11,7 +11,9 @@ cross_cuts: []
 applies_to_objects:
 - assignment
 - discussion
-- quiz-exam
+- quiz
+- exam
+- problem-set
 pipeline_links: []
 notion_url: https://app.notion.com/p/3720538d038380e08e06c41087503670
 notion_last_edited: '2026-07-09T22:27:14.986Z'

@@ -10,7 +10,7 @@ applies_to:
 cross_cuts:
 - Cross-Team
 applies_to_objects:
-- quiz-exam
+- exam
 pipeline_links:
 - https://app.notion.com/p/3980538d038381c2a0f6fb6e86d7bd71
 notion_url: https://app.notion.com/p/3d60538d0383808babb8e760a7c9ecbe

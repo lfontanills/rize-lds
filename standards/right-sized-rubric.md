@@ -9,6 +9,8 @@ applies_to:
 - Pillars
 cross_cuts: []
 applies_to_objects:
+- exam
+- problem-set
 - rubric
 pipeline_links:
 - https://app.notion.com/p/36f0538d038380a69c0fc3cf4e8b6f67

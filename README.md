@@ -11,7 +11,7 @@ Rize's Learning Design Standards. This repo is the source of truth; Notion will 
 
 `standards/archive/` holds the two standards Notion marks Deprecated, unchanged. `CHANGELOG.md` records changes from here on.
 
-Each standard also lists the things it governs in `applies_to_objects` (course plan, unit, assignment, discussion, quiz/exam, resource, rubric, every page; defined in `objects.yaml`). The file name is the standard's permanent ID.
+Each standard also lists the things it governs in `applies_to_objects` (course plan, unit, assignment, discussion, quiz, exam, problem set, resource, rubric, every page; defined in `objects.yaml`). The file name is the standard's permanent ID.
 
 `INDEX.md` lists every standard by Notion section; `views/by-object.md` lists them by what they govern. Both are generated: `python3 scripts/build.py`.
 
