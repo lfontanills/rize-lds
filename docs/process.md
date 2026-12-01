@@ -66,6 +66,8 @@ Options and reasoning: [Step 2: How to organize the standards](https://claude.ai
 4. Claude converts the rest mechanically. Laura checks levels and tags one area at a time.
 5. Build a viewer that IDs can filter by course type.
 
+**Progress:** pilot ✅; course plan ✅ (2026-12-01). Next: unit, then assignment and discussion, quiz/exam/problem set, resource, rubric, every page. Working rule from the course plan review: a check that repeats another standard becomes a note pointing to it ("See …").
+
 **Done when** every standard is in the format with its wording unchanged (or changed by a recorded ruling), Laura agrees it solves the confusion, and the work is merged. Decisions so far: [Step 3: Rule or best practice?](https://claude.ai/artifact/7bfCF5Dz5pN8EgrzgCtYk7) and `sources/rulings/2026-12-01.md`.
 
 ### 4. Cross-reference
@@ -109,6 +111,8 @@ Items that came up early and belong to a later step:
 - **(Step 4)** Context Quality: Laura will add the revision spec doc, which may have more or better Context guidance. The standard keeps its current check until then.
 - **(Step 4)** Discussion Guidelines' "clear requirements for what goes in their posts" may duplicate Turn In Quality.
 - **(Step 4)** The July act-map rationale says "Points concentrate late in the course by design," which conflicts with sunsetting "back-loaded" and "final project units are worth more."
+- **(Step 4)** Activity Mix's "The course includes a final project": rewrite when Pillars folds in. Every course needs a final assessment, either an exam or a project.
+- **(Step 4)** Learning Outcome Assessment Frequency: the checks say "appears in the rubric", but Pillars courses can also assess outcomes through exams. Rework the checks, and drop the May 29 rubric-scale changelog.
 - **(Later, separate piece)** "Human / peer review" checks for student-eye judgments, such as Context Quality's "Why does this matter to me?" and Assignment Guidelines' Clarity / Utility / Fun tests. Recommended for now.
 - **(Step 5)** Rewrite the README.
 
