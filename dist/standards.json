@@ -889,9 +889,11 @@
         {
           "level": "default",
           "text": "A unit whose total points are significantly higher than adjacent units has a clear scope reason — a synthesis assignment, a major project component — not stacked unrelated deliverables.",
-          "method": "review",
+          "method": "auto+review",
           "tags": [],
-          "notes": []
+          "notes": [
+            "Significantly higher = a unit total of 80 points or more."
+          ]
         },
         {
           "level": "default",
