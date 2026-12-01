@@ -560,7 +560,7 @@
         {
           "level": "required",
           "text": "Every informational image has descriptive alt text — the meaning the image carries, not \"image of…\".",
-          "method": "review",
+          "method": "auto+review",
           "tags": [],
           "notes": []
         },
@@ -574,7 +574,7 @@
         {
           "level": "required",
           "text": "Charts, diagrams, and screenshots with information content carry alt text describing the information, not the visual appearance.",
-          "method": "review",
+          "method": "auto+review",
           "tags": [],
           "notes": []
         },
