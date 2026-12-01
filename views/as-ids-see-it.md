@@ -122,6 +122,10 @@
 - At least 3 CLOs appears in at least one rubric criterion across the final project. ⚙
   - CLO coverage may be distributed across project stages (e.g., draft rubric + final rubric).
 
+**Recommended**: good practice, not checked.
+
+- …portfolio-worthy deliverable.
+
 
 ## Learning Outcome Assessment Frequency
 

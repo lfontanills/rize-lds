@@ -35,6 +35,10 @@ Final-project outputs that depend on the individual student's research, choices,
 - **Default.** At least 3 CLOs appears in at least one rubric criterion across the final project. {auto}
   - Note: CLO coverage may be distributed across project stages (e.g., draft rubric + final rubric).
 
+## Recommended
+
+- …portfolio-worthy deliverable.
+
 ## Cross-cuts
 
 - AI-Aware Design
