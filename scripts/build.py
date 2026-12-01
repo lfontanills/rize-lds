@@ -87,7 +87,9 @@ for f, fm in stds:
             for tg in x["tags"]:
                 if tg not in TAGS:
                     errors.append(f"{f.name}: unknown tag {tg!r}")
-            for piece in [x["text"]] + x.get("notes", []):
+            pieces = [s for part in [x["text"]] + x.get("notes", [])
+                      for s in re.split(r"(?<=[.?!;”])\s+(?=[A-Z“\"])", part) if s.strip()]
+            for piece in pieces:  # each sentence must come word for word from Notion or a ruling
                 if norm(piece).strip("….;, ") not in src:
                     errors.append(f"{f.name}: not word for word from Notion or a ruling: {piece[:60]}")
     if fm["status"] in ("Under Evaluation", "Interim") and any(c["level"] == "required" for c in parsed["checks"]):

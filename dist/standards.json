@@ -43,27 +43,20 @@
             "Career Milestones are tags on activities, not assessments of course outcomes — a unit whose only graded item is a CM violates this rule.",
             "Unit 1 is an exception and is not required to assess PLOs or CLOs, as it’s an onboarding unit."
           ]
-        },
-        {
-          "level": "default",
-          "text": "If discussions are included, each discussion prompt calls for genuine engagement — opinion, perspective, peer feedback.",
-          "method": "review",
-          "tags": [],
-          "notes": [
-            "Discussion design guidance, including the three-purpose taxonomy of *Personal Share*, *Subjective Debate*, and *Invitation for Feedback*, lives in §2."
-          ]
-        },
-        {
-          "level": "default",
-          "text": "If quizzes are included, each quiz has a clear formative or knowledge-check purpose.",
-          "method": "review",
-          "tags": [],
-          "notes": [
-            "Quizzes are fully optional — a course can run with no quizzes at all. (Promoted from the Pipeline's quiz opt-out evaluation, 2026-07-09.)"
-          ]
         }
       ],
-      "context": [],
+      "context": [
+        {
+          "text": "If discussions are included, each discussion prompt calls for genuine engagement — opinion, perspective, peer feedback. See Discussion Guidelines.",
+          "method": null,
+          "tags": []
+        },
+        {
+          "text": "If quizzes are included, each quiz has a clear formative or knowledge-check purpose. Quizzes are fully optional — a course can run with no quizzes at all. See Quiz Policies.",
+          "method": null,
+          "tags": []
+        }
+      ],
       "recommended": []
     },
     {
@@ -256,13 +249,6 @@
           "level": "required",
           "text": "The course plan contains exactly 14 units.",
           "method": "auto",
-          "tags": [],
-          "notes": []
-        },
-        {
-          "level": "default",
-          "text": "Each unit is a coherent module organized around a unified topic or skill.",
-          "method": "review",
           "tags": [],
           "notes": []
         }

@@ -19,10 +19,10 @@
 - Every unit includes at least one graded activity that meaningfully assesses one or more of the course's PLOs or CLOs. ⚙ + review
   - Career Milestones are tags on activities, not assessments of course outcomes — a unit whose only graded item is a CM violates this rule.
   - Unit 1 is an exception and is not required to assess PLOs or CLOs, as it’s an onboarding unit.
-- If discussions are included, each discussion prompt calls for genuine engagement — opinion, perspective, peer feedback.
-  - Discussion design guidance, including the three-purpose taxonomy of *Personal Share*, *Subjective Debate*, and *Invitation for Feedback*, lives in §2.
-- If quizzes are included, each quiz has a clear formative or knowledge-check purpose.
-  - Quizzes are fully optional — a course can run with no quizzes at all. (Promoted from the Pipeline's quiz opt-out evaluation, 2026-07-09.)
+
+> If discussions are included, each discussion prompt calls for genuine engagement — opinion, perspective, peer feedback. See Discussion Guidelines.
+
+> If quizzes are included, each quiz has a clear formative or knowledge-check purpose. Quizzes are fully optional — a course can run with no quizzes at all. See Quiz Policies.
 
 
 ## Backwards Design
@@ -46,10 +46,6 @@
 **Required**: every course does this.
 
 - The course plan contains exactly 14 units. ⚙
-
-**Default**: do this unless you have a good reason; deviations go through Learning & AI.
-
-- Each unit is a coherent module organized around a unified topic or skill.
 
 > A unit is a self-contained module of instruction, practice, and assessment, scoped to roughly one week of student work in a standard 14-week semester.
 
