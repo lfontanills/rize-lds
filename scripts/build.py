@@ -77,7 +77,8 @@ for f, fm in stds:
     fm["_parsed"] = parsed = parse(f, fm)
     if not parsed:
         continue
-    if fm.get("owner") not in OWNERS:
+    owners = fm.get("owner") if isinstance(fm.get("owner"), list) else [fm.get("owner")]
+    if not all(o in OWNERS for o in owners):
         errors.append(f"{f.name}: converted standard needs an owner from owners.yaml")
     src = norm((ROOT / "sources/notion" / f.name).read_text()) + " " + norm(RULINGS)
     for kind in ("checks", "context", "recommended"):
@@ -146,7 +147,7 @@ for f, fm in sorted(conv, key=lambda x: (obj_order.index(x[1]["applies_to_object
         current = first
         out += ["", f"# {OBJECTS[first]['name']}", ""]
     flag = " ⚑" if fm["status"] in ("Under Evaluation", "Interim") else ""
-    out += ["", f"## {fm['title']}", "", f"*Owner: {OWNERS[fm['owner']]['name']} · Status: {fm['status']}{flag} · "
+    out += ["", f"## {fm['title']}", "", f"*Owner: {' and '.join(OWNERS[o]['name'] for o in (fm['owner'] if isinstance(fm['owner'], list) else [fm['owner']]))} · Status: {fm['status']}{flag} · "
             f"Applies to: {', '.join(fm['applies_to'])} · Governs: {', '.join(OBJECTS[o]['name'] for o in fm['applies_to_objects'])}*", ""]
     for key, name, means in LEVELS:
         if key == "recommended":

@@ -1027,6 +1027,7 @@
       "title": "Onboarding Unit",
       "section": "§1 Course Architecture",
       "subsection": [],
+      "owner": "academic-operations",
       "status": "Stable",
       "classification": "Platform Requirement",
       "applies_to": [
@@ -1040,7 +1041,28 @@
       ],
       "pipeline_links": [],
       "notion_url": "https://app.notion.com/p/36e0538d0383809cb301f4161be1b45a",
-      "notion_last_edited": "2026-07-09T21:29:21.849Z"
+      "notion_last_edited": "2026-07-09T21:29:21.849Z",
+      "checks": [
+        {
+          "level": "required",
+          "text": "Units 1 and 2 contains the onboarding items specified by Academic Operations for the current semester.",
+          "method": "review",
+          "tags": [],
+          "notes": [
+            "The specific onboarding task list is owned by Academic Operations and changes by semester. The Standards commit to the structural slot, not to the contents of that slot.",
+            "The bundle may span Units 1–2 by schedule (e.g., F26 places the onboarding survey in Unit 2 on the 14-week schedule). The commitments are the 50-point total and Academic Operations ownership, not a strict single-unit placement."
+          ]
+        },
+        {
+          "level": "required",
+          "text": "Onboarding items total 50 points.",
+          "method": "auto",
+          "tags": [],
+          "notes": []
+        }
+      ],
+      "context": [],
+      "recommended": []
     },
     {
       "id": "one-primary-deliverable-per-assignment",
@@ -1468,6 +1490,7 @@
       "subsection": [
         "Resource Selection"
       ],
+      "owner": "learning-and-ai",
       "status": "Stable",
       "classification": "Design Standard",
       "applies_to": [
@@ -1482,7 +1505,52 @@
         "https://app.notion.com/p/36f0538d038380298706e88f09021d82"
       ],
       "notion_url": "https://app.notion.com/p/36f0538d0383805ab0f5e1c890afe8f7",
-      "notion_last_edited": "2026-07-09T21:51:23.913Z"
+      "notion_last_edited": "2026-07-09T21:51:23.913Z",
+      "checks": [
+        {
+          "level": "default",
+          "text": "The required resources, together with the assignment instructions, cover what students need to do the work successfully.",
+          "method": "review",
+          "tags": [],
+          "notes": []
+        },
+        {
+          "level": "default",
+          "text": "Optional resources, when included, fall into one of three acceptable categories:",
+          "method": "review",
+          "tags": [],
+          "notes": [
+            "**Cross-unit reference.** A resource required in a previous unit, supporting (but not required for) the current assignment.",
+            "**Prerequisite refresher.** A concept from a prerequisite course students should already know but may need to revisit.",
+            "**Professional documentation.** Tools, references, or industry resources students should practice using beyond this course — API docs, professional style guides, citation guides.",
+            "Optional resources outside these three categories are not used. No info-dump \"10 More Articles\" pages, no \"Alternative Method for Step 3\" parallels, no \"Deeper Dive into X\" tangents."
+          ]
+        },
+        {
+          "level": "default",
+          "text": "Maximum two optional resources per unit.",
+          "method": "auto",
+          "tags": [],
+          "notes": [
+            "Exceptions require documented justification."
+          ]
+        },
+        {
+          "level": "default",
+          "text": "Optional resources are clearly marked as optional.",
+          "method": "auto",
+          "tags": [],
+          "notes": []
+        }
+      ],
+      "context": [
+        {
+          "text": "Resources are tied to specific steps in the activity that uses them. See Resource-Step Integration.",
+          "method": null,
+          "tags": []
+        }
+      ],
+      "recommended": []
     },
     {
       "id": "rich-text-spacing",
@@ -1574,6 +1642,7 @@
       "title": "Single-Topic Unit Coherence",
       "section": "§1 Course Architecture",
       "subsection": [],
+      "owner": "learning-and-ai",
       "status": "Stable",
       "classification": "Design Standard",
       "applies_to": [
@@ -1589,7 +1658,45 @@
       ],
       "pipeline_links": [],
       "notion_url": "https://app.notion.com/p/36e0538d03838062a1c3ec601e19ef42",
-      "notion_last_edited": "2026-07-09T21:31:36.797Z"
+      "notion_last_edited": "2026-07-09T21:31:36.797Z",
+      "checks": [
+        {
+          "level": "default",
+          "text": "The unit's title accurately describes the topic that all graded items in the unit address.",
+          "method": "review",
+          "tags": [],
+          "notes": []
+        },
+        {
+          "level": "default",
+          "text": "Every graded item in the unit connects to the unit's named topic.",
+          "method": "review",
+          "tags": [],
+          "notes": []
+        },
+        {
+          "level": "default",
+          "text": "Career milestones, when present, either relate to the unit's content or are placed in a unit where they thematically fit.",
+          "method": "review",
+          "tags": [],
+          "notes": []
+        },
+        {
+          "level": "default",
+          "text": "Resources support the unit's graded work, not tangential content.",
+          "method": "review",
+          "tags": [],
+          "notes": []
+        }
+      ],
+      "context": [
+        {
+          "text": "Every unit is organized around a single topic or skill, expressed operationally as one major activity plus one minor activity. See Unit Activity Cap.",
+          "method": null,
+          "tags": []
+        }
+      ],
+      "recommended": []
     },
     {
       "id": "sizing-instructions",
@@ -1817,6 +1924,10 @@
       "title": "Unit Activity Cap",
       "section": "§1 Course Architecture",
       "subsection": [],
+      "owner": [
+        "academic-operations",
+        "learning-and-ai"
+      ],
       "status": "Under Evaluation",
       "classification": "Design Standard",
       "applies_to": [
@@ -1834,13 +1945,28 @@
         "https://app.notion.com/p/3980538d03838184b372fa3082b39f63"
       ],
       "notion_url": "https://app.notion.com/p/36e0538d03838033b7adccf2b02afaa5",
-      "notion_last_edited": "2026-07-09T21:28:40.115Z"
+      "notion_last_edited": "2026-07-09T21:28:40.115Z",
+      "checks": [
+        {
+          "level": "default",
+          "text": "No non-onboarding unit contains more than two substantive graded activities.",
+          "method": "auto+review",
+          "tags": [],
+          "notes": [
+            "Unit 1 onboarding items (Academic Operations bundle) are counted separately from the cap.",
+            "When a unit would otherwise need a third activity, the ID consolidates two items, moves one to an adjacent unit, or converts one to extra credit."
+          ]
+        }
+      ],
+      "context": [],
+      "recommended": []
     },
     {
       "id": "unit-naming",
       "title": "Unit Naming",
       "section": "§6 Formatting & Style",
       "subsection": [],
+      "owner": "learning-and-ai",
       "status": "Stable",
       "classification": "Design Standard",
       "applies_to": [
@@ -1853,7 +1979,33 @@
       ],
       "pipeline_links": [],
       "notion_url": "https://app.notion.com/p/3720538d03838077bccafee2c3fef3b3",
-      "notion_last_edited": "2026-07-30T15:01:00.167Z"
+      "notion_last_edited": "2026-07-30T15:01:00.167Z",
+      "checks": [
+        {
+          "level": "default",
+          "text": "Course copy refers to *Units* — \"in Unit 7,\" \"you'll return to this in Unit 9.\"",
+          "method": "auto",
+          "tags": [],
+          "notes": [
+            "No \"next week,\" \"Week 7,\" \"last week's reading.\""
+          ]
+        },
+        {
+          "level": "default",
+          "text": "No calendar dates or absolute times in student copy — deadlines live in the LMS, not the page.",
+          "method": "auto",
+          "tags": [],
+          "notes": []
+        }
+      ],
+      "context": [
+        {
+          "text": "Applies to step descriptions, resource pages, syllabus copy, and any course content referencing temporal or structural position.",
+          "method": null,
+          "tags": []
+        }
+      ],
+      "recommended": []
     },
     {
       "id": "video-and-audio-accessibility",

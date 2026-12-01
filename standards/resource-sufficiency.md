@@ -3,6 +3,7 @@ title: Resource Sufficiency
 section: §3 Resources
 subsection:
 - Resource Selection
+owner: learning-and-ai
 status: Stable
 classification: Design Standard
 applies_to:
@@ -27,14 +28,17 @@ notion_last_edited: '2026-07-09T21:51:23.913Z'
 
 ## What compliance looks like
 
-- The required resources, together with the assignment instructions, cover what students need to do the work successfully.
-- Optional resources, when included, fall into one of three acceptable categories:
+- **Default.** The required resources, together with the assignment instructions, cover what students need to do the work successfully. {review}
+- **Default.** Optional resources, when included, fall into one of three acceptable categories: {review}
   - **Cross-unit reference.** A resource required in a previous unit, supporting (but not required for) the current assignment.
   - **Prerequisite refresher.** A concept from a prerequisite course students should already know but may need to revisit.
   - **Professional documentation.** Tools, references, or industry resources students should practice using beyond this course — API docs, professional style guides, citation guides.
-- Optional resources outside these three categories are not used. No info-dump "10 More Articles" pages, no "Alternative Method for Step 3" parallels, no "Deeper Dive into X" tangents.
-- Maximum two optional resources per unit. Exceptions require documented justification.
-- Optional resources are clearly marked as optional.
+  - Optional resources outside these three categories are not used. No info-dump "10 More Articles" pages, no "Alternative Method for Step 3" parallels, no "Deeper Dive into X" tangents.
+- **Default.** Maximum two optional resources per unit. {auto}
+  - Note: Exceptions require documented justification.
+- **Default.** Optional resources are clearly marked as optional. {auto}
+
+Resources are tied to specific steps in the activity that uses them. See Resource-Step Integration.
 
 ## Cross-cuts
 

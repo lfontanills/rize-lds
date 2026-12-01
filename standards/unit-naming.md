@@ -2,6 +2,7 @@
 title: Unit Naming
 section: §6 Formatting & Style
 subsection: []
+owner: learning-and-ai
 status: Stable
 classification: Design Standard
 applies_to:
@@ -25,10 +26,11 @@ The platform supports flexible deployment across academic calendars — a 14-wee
 
 ## What compliance looks like
 
-- Course copy refers to *Units* — "in Unit 7," "you'll return to this in Unit 9."
-- No "next week," "Week 7," "last week's reading."
-- No calendar dates or absolute times in student copy — deadlines live in the LMS, not the page.
-- Applies to step descriptions, resource pages, syllabus copy, and any course content referencing temporal or structural position.
+- **Default.** Course copy refers to *Units* — "in Unit 7," "you'll return to this in Unit 9." {auto}
+  - Note: No "next week," "Week 7," "last week's reading."
+- **Default.** No calendar dates or absolute times in student copy — deadlines live in the LMS, not the page. {auto}
+
+Applies to step descriptions, resource pages, syllabus copy, and any course content referencing temporal or structural position.
 
 ## Cross-cuts
 
