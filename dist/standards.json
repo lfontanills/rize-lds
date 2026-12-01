@@ -867,6 +867,13 @@
       "checks": [
         {
           "level": "default",
+          "text": "Points scale with assignment complexity and student effort.",
+          "method": "review",
+          "tags": [],
+          "notes": []
+        },
+        {
+          "level": "default",
           "text": "Final-project components, summed across all stages, total 200–400 points.",
           "method": "auto",
           "tags": [],

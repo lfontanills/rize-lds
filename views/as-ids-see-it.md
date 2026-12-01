@@ -66,6 +66,7 @@
 
 **Default**: do this unless you have a good reason; deviations go through Learning & AI.
 
+- Points scale with assignment complexity and student effort.
 - Final-project components, summed across all stages, total 200–400 points. ⚙
 - Within a unit, low-stakes activities (discussions, quizzes) are worth fewer points than substantive assignments. ⚙
 - A unit whose total points are significantly higher than adjacent units has a clear scope reason — a synthesis assignment, a major project component — not stacked unrelated deliverables.
