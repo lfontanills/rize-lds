@@ -63,7 +63,7 @@
   - One unit of spacing alone does not satisfy this.
 - Each stage after the first explicitly requires students to incorporate prior instructor feedback.
   - This is stated in the assignment instructions.
-- Point distribution increases across stages — earlier stages are worth fewer points than later stages. ⚙
+- The final-project draft is worth fewer points than the final submission. ⚙
 
 
 ## Final Project: How It Scales

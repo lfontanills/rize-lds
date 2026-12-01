@@ -699,7 +699,7 @@
         },
         {
           "level": "default",
-          "text": "Point distribution increases across stages — earlier stages are worth fewer points than later stages.",
+          "text": "The final-project draft is worth fewer points than the final submission.",
           "method": "auto",
           "tags": [],
           "notes": []

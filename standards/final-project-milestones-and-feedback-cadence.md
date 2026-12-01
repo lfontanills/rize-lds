@@ -35,7 +35,7 @@ The underlying intent is about a week of calendar time between a draft and the n
   - Note: One unit of spacing alone does not satisfy this.
 - **Default.** Each stage after the first explicitly requires students to incorporate prior instructor feedback. {review}
   - Note: This is stated in the assignment instructions.
-- **Default.** Point distribution increases across stages — earlier stages are worth fewer points than later stages. {auto}
+- **Default.** The final-project draft is worth fewer points than the final submission. {auto}
 
 ## Cross-cuts
 
