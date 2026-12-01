@@ -4,6 +4,7 @@ section: §2 Activities & Assessments
 subsection:
 - Assignments
 - Discussions
+owner: learning-and-ai
 status: Under Evaluation
 classification: Design Standard
 applies_to:
@@ -32,8 +33,11 @@ Context is where the assignment connects to a professional scenario, the final p
 
 ## What compliance looks like
 
+- **Default.** Context answers "what am I doing, and why does it matter?" It does not teach, instruct, or list requirements. {review}
+
+## Recommended
+
 - A scenario or professional framing is present (the assignment simulates a real-world situation; it's not framed as a generic academic exercise).
-- A sentence connecting this assignment to the final project or to the world outside the course.
 - A student can answer "Why does this matter to me?" after reading Context alone.
 
 ## Cross-cuts

@@ -2,8 +2,17 @@
 """Check the standards' frontmatter and regenerate the views. Run: python3 scripts/build.py
 
 Writes (never edit by hand):
-  INDEX.md             every standard by Notion section
-  views/by-object.md   every standard by what it governs (objects.yaml)
+  INDEX.md               every standard by Notion section
+  views/by-object.md     every standard by what it governs (objects.yaml)
+  views/as-ids-see-it.md the converted standards, labeled, as an ID reads them
+  dist/standards.json    machine-readable: frontmatter + parsed checks for every standard
+
+Check format (step 3): under "## What compliance looks like",
+  - **Required.** <Notion text> {auto; tags}     method: auto | review
+  - **Default.** <Notion text> {review}
+  plain paragraphs after the list = context lines, optional {tags}
+and "## Recommended" bullets, optional {tags}. Check and recommendation text must appear
+word for word in sources/notion/<id>.md (or in a ruling in sources/rulings/).
 """
 import re, sys
 from pathlib import Path
@@ -11,6 +20,10 @@ import yaml
 
 ROOT = Path(__file__).resolve().parents[1]
 OBJECTS = yaml.safe_load((ROOT / "objects.yaml").read_text())
+OWNERS = yaml.safe_load((ROOT / "owners.yaml").read_text())
+TAGS = {"pathways", "pillars", "pillars-project", "pillars-exam", "mba", "14w", "8w",
+        "capstone", "100", "200", "300", "400"}
+RULINGS = " ".join(f.read_text() for f in (ROOT / "sources/rulings").glob("*.md"))
 
 def load(folder):
     out = []
@@ -22,8 +35,59 @@ def load(folder):
 stds = load(ROOT / "standards")
 errors = [f"{f.name}: unknown object {o!r}" for f, fm in stds for o in fm.get("applies_to_objects", []) if o not in OBJECTS]
 errors += [f"{f.name}: no applies_to_objects" for f, fm in stds if not fm.get("applies_to_objects")]
+
+def norm(s):
+    s = re.sub(r"[*_`“”\"‘’']", "", s)
+    return re.sub(r"\s+", " ", s).strip().lower()
+
+def tags_of(s):
+    m = re.search(r"\s*\{([^{}]*)\}\s*$", s)
+    if not m:
+        return s.strip(), None, []
+    parts = [x.strip() for x in m.group(1).split(";") if x.strip()]
+    method = next((x for x in parts if x in ("auto", "review")), None)
+    return s[:m.start()].strip(), method, [x for x in parts if x not in ("auto", "review")]
+
+def parse(f, fm):
+    body = f.read_text().split("\n---\n", 1)[1]
+    secs = dict((m.group(1).strip(), m.group(2)) for m in re.finditer(r"(?ms)^## (.+?)\n(.*?)(?=^## |^---$|\Z)", body))
+    comp = secs.get("What compliance looks like", "")
+    checks = []
+    for m in re.finditer(r"(?m)^- \*\*(Required|Default)\.\*\* (.+)\n((?:  - .+\n)*)", comp):
+        text, method, tags = tags_of(m.group(2))
+        notes = [re.sub(r"^\s*- (Note: )?", "", n) for n in m.group(3).splitlines()]
+        checks.append({"level": m.group(1).lower(), "text": text, "method": method, "tags": tags, "notes": notes})
+    if not checks:
+        return None
+    rest = re.sub(r"(?m)^- .*\n(?:  - .*\n)*", "", comp).strip()
+    context = [dict(zip(("text", "method", "tags"), tags_of(b))) for b in re.split(r"\n\n+", rest) if b.strip()]
+    recs = [dict(zip(("text", "method", "tags"), tags_of(b))) for b in re.findall(r"(?m)^- (.+)", secs.get("Recommended", ""))]
+    return {"checks": checks, "context": context, "recommended": recs}
+
+warnings = []
+for f, fm in stds:
+    fm["_parsed"] = parsed = parse(f, fm)
+    if not parsed:
+        continue
+    if fm.get("owner") not in OWNERS:
+        errors.append(f"{f.name}: converted standard needs an owner from owners.yaml")
+    src = norm((ROOT / "sources/notion" / f.name).read_text()) + " " + norm(RULINGS)
+    for kind in ("checks", "context", "recommended"):
+        for x in parsed[kind]:
+            if kind == "checks" and not x["method"]:
+                errors.append(f"{f.name}: check has no auto/review tag: {x['text'][:50]}")
+            for tg in x["tags"]:
+                if tg not in TAGS:
+                    errors.append(f"{f.name}: unknown tag {tg!r}")
+            for piece in [x["text"]] + x.get("notes", []):
+                if norm(piece).strip("….;, ") not in src:
+                    errors.append(f"{f.name}: not word for word from Notion or a ruling: {piece[:60]}")
+    if fm["status"] in ("Under Evaluation", "Interim") and any(c["level"] == "required" for c in parsed["checks"]):
+        warnings.append(f"⚑ {fm['title']}: Required check in a standard that is {fm['status']}")
 if errors:
     sys.exit("Errors:\n  " + "\n  ".join(errors))
+for w in warnings:
+    print(w)
 
 def link(f, fm, up=""):
     return f"[{fm['title']}]({up}standards/{f.name})"
@@ -52,4 +116,37 @@ for key, o in OBJECTS.items():
             for f, fm in group]
 (ROOT / "views").mkdir(exist_ok=True)
 (ROOT / "views/by-object.md").write_text("\n".join(out).strip() + "\n")
-print(f"OK: {len(stds)} standards. Wrote INDEX.md, views/by-object.md")
+# views/as-ids-see-it.md
+LEVELS = [("required", "Required", "every course does this."),
+          ("default", "Default", "do this unless you have a good reason; deviations go through Learning & AI."),
+          ("recommended", "Recommended", "good practice, not checked.")]
+def scope(x):
+    return f" *({', '.join(x['tags'])} only)*" if x["tags"] else ""
+conv = [(f, fm) for f, fm in stds if fm["_parsed"]]
+out = ["# The standards, as an ID sees them", "",
+       f"{len(conv)} of {len(stds)} standards converted so far. Generated by `scripts/build.py`; don't edit by hand.", "",
+       "**Required**: every course does this. **Default**: do this unless you have a good reason; deviations go through "
+       "Learning & AI. **Recommended**: good practice, not checked. ⚙ = checked automatically.", ""]
+for f, fm in sorted(conv, key=lambda x: x[1]["title"]):
+    p = fm["_parsed"]
+    flag = " ⚑" if fm["status"] in ("Under Evaluation", "Interim") else ""
+    out += ["", f"## {fm['title']}", "", f"*Owner: {OWNERS[fm['owner']]['name']} · Status: {fm['status']}{flag} · "
+            f"Applies to: {', '.join(fm['applies_to'])} · Governs: {', '.join(OBJECTS[o]['name'] for o in fm['applies_to_objects'])}*", ""]
+    for key, name, means in LEVELS:
+        items = [c for c in p["checks"] if c["level"] == key] if key != "recommended" else p["recommended"]
+        if not items:
+            continue
+        out += [f"**{name}**: {means}", ""]
+        for c in items:
+            out.append(f"- {c['text']}" + (" ⚙" if c.get("method") == "auto" else "") + scope(c))
+            out += [f"  - {n}" for n in c.get("notes", [])]
+        out.append("")
+    for c in p["context"]:
+        out += [f"> {c['text']}{scope(c)}", ""]
+(ROOT / "views/as-ids-see-it.md").write_text("\n".join(out).strip() + "\n")
+
+import json
+(ROOT / "dist").mkdir(exist_ok=True)
+data = [{"id": f.stem, **{k: v for k, v in fm.items() if not k.startswith("_")}, **(fm["_parsed"] or {})} for f, fm in stds]
+(ROOT / "dist/standards.json").write_text(json.dumps({"count": len(data), "standards": data}, indent=2, ensure_ascii=False) + "\n")
+print(f"OK: {len(stds)} standards ({len(conv)} converted). Wrote INDEX.md, views/by-object.md, views/as-ids-see-it.md, dist/standards.json")

@@ -1,0 +1,53 @@
+---
+title: Point Allocation
+section: §1 Course Architecture
+subsection: []
+status: Stable
+classification: Design Standard
+applies_to:
+- Pathways
+cross_cuts:
+- Cross-Team
+applies_to_objects:
+- course-plan
+pipeline_links: []
+notion_url: https://app.notion.com/p/36e0538d03838015a586fdc06c01a6ab
+notion_last_edited: '2026-07-10T14:51:57.157Z'
+---
+
+# Standard
+
+> Points scale with assignment complexity and student effort. Final project components together comprise 20-40% of total course points. Career milestone point carveouts are accounted for in the course template. Weekly workload across non-final-project units is roughly comparable.
+
+## Why
+
+Points are the contract the course makes with the student about where their time should go. A point distribution that doesn't match the work — a light-touch discussion worth the same as a multi-hour synthesis, or a major project component buried under a stack of low-stakes points — breaks that contract and students stop trusting the design. *Harder, more time-intensive assignments are worth more grade points than shorter, simpler ones.*
+
+*Role play the student:* If you were planning your week from the points alone, would you allocate your effort where the course needs you to? 
+
+## What compliance looks like
+
+- Final-project components, summed across all stages, total 200–400 points. Capstone courses may exceed this as these courses contain more final project components.
+- Within a unit, low-stakes activities (discussions, quizzes) are worth fewer points than substantive assignments. Grade points are back-loaded. The final project units are worth more than earlier assignments.
+- A unit whose total points are significantly higher than adjacent units has a clear scope reason — a synthesis assignment, a major project component — not stacked unrelated deliverables.
+- Point values match across the assignment description, the LMS gradebook, and the course plan.
+
+## Cross-cuts
+
+- Cross-Team (Academic Operations, Software Product)
+
+## See also
+
+- [Final Project Milestones and Feedback Cadence](https://app.notion.com/p/36e0538d0383807e8c2dddd10ea14191)
+
+---
+
+# Open Item(s)
+
+None
+
+# Changelog
+
+Jul 10 2026: 'Benchmark' references removed per the F26 skills remap (explore/benchmark retired; skills map to rubric rows). Weekly-workload comparability now excludes only final-project units; scope-reason examples updated.
+
+May 29 2026: The 'no more than 300 points due in a single week' constraint from Jan 2026 LD-GRD-01 is intentionally retired. Weekly workload is now governed by the 'roughly comparable' rule above and Unit Activity Cap.

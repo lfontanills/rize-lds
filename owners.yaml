@@ -1,0 +1,18 @@
+# Who a standard exists for, and who answers questions about it. Standards reference these ids in `owner`.
+# Deviations from a Default check go through Learning & AI.
+engineering:
+  name: Engineering
+  covers: Platform constraints (what Rize Learn / Psyque forces)
+  contact: TBD
+learning-and-ai:
+  name: Learning & AI
+  covers: Learning design standards; approves deviations from Default checks
+  contact: Laura Fontanills
+academic-operations:
+  name: Academic Operations
+  covers: Accreditation requirements, onboarding, scheduling and operations requests
+  contact: TBD
+product:
+  name: Product
+  covers: Skill mapping and MyCareer
+  contact: TBD

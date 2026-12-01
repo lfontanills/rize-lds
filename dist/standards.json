@@ -1,0 +1,1532 @@
+{
+  "count": 62,
+  "standards": [
+    {
+      "id": "activity-mix",
+      "title": "Activity Mix",
+      "section": "§1 Course Architecture",
+      "subsection": [],
+      "status": "Stable",
+      "classification": "Design Standard",
+      "applies_to": [
+        "Pathways"
+      ],
+      "cross_cuts": [],
+      "applies_to_objects": [
+        "course-plan"
+      ],
+      "pipeline_links": [],
+      "notion_url": "https://app.notion.com/p/36e0538d038380f59149d4d57c8af0a7",
+      "notion_last_edited": "2026-07-09T23:21:40.122Z"
+    },
+    {
+      "id": "activity-naming",
+      "title": "Activity Naming",
+      "section": "§6 Formatting & Style",
+      "subsection": [],
+      "status": "Stable",
+      "classification": "Design Standard",
+      "applies_to": [
+        "Pathways",
+        "Pillars"
+      ],
+      "cross_cuts": [],
+      "applies_to_objects": [
+        "assignment",
+        "discussion",
+        "quiz",
+        "exam",
+        "problem-set"
+      ],
+      "pipeline_links": [],
+      "notion_url": "https://app.notion.com/p/3720538d038380e08e06c41087503670",
+      "notion_last_edited": "2026-07-09T22:27:14.986Z"
+    },
+    {
+      "id": "assignment-guidelines",
+      "title": "Assignment Guidelines",
+      "section": "§2 Activities & Assessments",
+      "subsection": [
+        "Assignments"
+      ],
+      "status": "Stable",
+      "classification": "Design Standard",
+      "applies_to": [
+        "Pathways"
+      ],
+      "cross_cuts": [],
+      "applies_to_objects": [
+        "assignment"
+      ],
+      "pipeline_links": [],
+      "notion_url": "https://app.notion.com/p/36e0538d038380a7b394cb73a50a230d",
+      "notion_last_edited": "2026-07-09T21:32:29.722Z"
+    },
+    {
+      "id": "assignment-submission-limits",
+      "title": "Assignment Submission Limits",
+      "section": "§2 Activities & Assessments",
+      "subsection": [
+        "Assignments"
+      ],
+      "status": "Stable",
+      "classification": "Platform Requirement",
+      "applies_to": [
+        "Pathways",
+        "Pillars"
+      ],
+      "cross_cuts": [],
+      "applies_to_objects": [
+        "assignment"
+      ],
+      "pipeline_links": [],
+      "notion_url": "https://app.notion.com/p/3720538d038381b0a62def2f34ddc0cb",
+      "notion_last_edited": "2026-07-09T21:33:09.294Z"
+    },
+    {
+      "id": "backwards-design",
+      "title": "Backwards Design",
+      "section": "§1 Course Architecture",
+      "subsection": [],
+      "status": "Stable",
+      "classification": "Design Standard",
+      "applies_to": [
+        "Pathways"
+      ],
+      "cross_cuts": [],
+      "applies_to_objects": [
+        "course-plan"
+      ],
+      "pipeline_links": [],
+      "notion_url": "https://app.notion.com/p/36e0538d0383807b858bc18b999a9f4f",
+      "notion_last_edited": "2026-07-09T21:31:37.973Z"
+    },
+    {
+      "id": "context-quality",
+      "title": "Context Quality",
+      "section": "§2 Activities & Assessments",
+      "subsection": [
+        "Assignments",
+        "Discussions"
+      ],
+      "owner": "learning-and-ai",
+      "status": "Under Evaluation",
+      "classification": "Design Standard",
+      "applies_to": [
+        "Pathways",
+        "Pillars"
+      ],
+      "cross_cuts": [
+        "Formatting & Style"
+      ],
+      "applies_to_objects": [
+        "assignment",
+        "discussion"
+      ],
+      "pipeline_links": [
+        "https://app.notion.com/p/36e0538d0383803f942ccf278d81fa56",
+        "https://app.notion.com/p/3980538d03838136a67bd97490a2879e",
+        "https://app.notion.com/p/3980538d03838184b372fa3082b39f63"
+      ],
+      "notion_url": "https://app.notion.com/p/36e0538d03838014969aff2d896226a4",
+      "notion_last_edited": "2026-07-09T21:29:57.717Z",
+      "checks": [
+        {
+          "level": "default",
+          "text": "Context answers \"what am I doing, and why does it matter?\" It does not teach, instruct, or list requirements.",
+          "method": "review",
+          "tags": [],
+          "notes": []
+        }
+      ],
+      "context": [],
+      "recommended": [
+        {
+          "text": "A scenario or professional framing is present (the assignment simulates a real-world situation; it's not framed as a generic academic exercise).",
+          "method": null,
+          "tags": []
+        },
+        {
+          "text": "A student can answer \"Why does this matter to me?\" after reading Context alone.",
+          "method": null,
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "course-structure",
+      "title": "Course Structure",
+      "section": "§1 Course Architecture",
+      "subsection": [],
+      "status": "Stable",
+      "classification": "Platform Requirement",
+      "applies_to": [
+        "Pathways",
+        "Pillars"
+      ],
+      "cross_cuts": [
+        "Formatting & Style"
+      ],
+      "applies_to_objects": [
+        "course-plan"
+      ],
+      "pipeline_links": [
+        "https://app.notion.com/p/36e0538d03838099aaaff6201cdb8631"
+      ],
+      "notion_url": "https://app.notion.com/p/36e0538d038380ac8c5eeb7139be974e",
+      "notion_last_edited": "2026-07-09T21:29:24.823Z"
+    },
+    {
+      "id": "criterion-level-lo-mapping",
+      "title": "Criterion-Level LO Mapping",
+      "section": "§4 Grading & Rubrics",
+      "subsection": [],
+      "status": "Under Evaluation",
+      "classification": "Platform Requirement",
+      "applies_to": [
+        "Pathways",
+        "Pillars"
+      ],
+      "cross_cuts": [],
+      "applies_to_objects": [
+        "rubric"
+      ],
+      "pipeline_links": [
+        "https://app.notion.com/p/3980538d0383816284b9f1d0adbd0750"
+      ],
+      "notion_url": "https://app.notion.com/p/36f0538d03838033aa5aea5ff3d94026",
+      "notion_last_edited": "2026-07-09T22:02:26.534Z"
+    },
+    {
+      "id": "cross-unit-resource-reuse",
+      "title": "Cross-Unit Resource Reuse",
+      "section": "§3 Resources",
+      "subsection": [
+        "Resource Construction"
+      ],
+      "status": "Stable",
+      "classification": "Design Standard",
+      "applies_to": [
+        "Pathways",
+        "Pillars"
+      ],
+      "cross_cuts": [],
+      "applies_to_objects": [
+        "resource"
+      ],
+      "pipeline_links": [],
+      "notion_url": "https://app.notion.com/p/36f0538d0383808b91b7ea66387fac6f",
+      "notion_last_edited": "2026-07-09T21:51:12.448Z"
+    },
+    {
+      "id": "discussion-guidelines",
+      "title": "Discussion Guidelines",
+      "section": "§2 Activities & Assessments",
+      "subsection": [
+        "Discussions"
+      ],
+      "owner": "learning-and-ai",
+      "status": "Stable",
+      "classification": "Design Standard",
+      "applies_to": [
+        "Pathways",
+        "Pillars"
+      ],
+      "cross_cuts": [
+        "AI-Aware Design"
+      ],
+      "applies_to_objects": [
+        "discussion"
+      ],
+      "pipeline_links": [],
+      "notion_url": "https://app.notion.com/p/36e0538d038380988e95f10bea13886f",
+      "notion_last_edited": "2026-07-09T21:30:11.122Z",
+      "checks": [
+        {
+          "level": "default",
+          "text": "The prompt fits exactly one of: Personal Share, Subjective Debate, or Invitation for Feedback on Creative Work.",
+          "method": "review",
+          "tags": [],
+          "notes": []
+        },
+        {
+          "level": "default",
+          "text": "Comprehension checks, vague reflections, and unstructured peer review prompts (\"share your work and comment\") are not used.",
+          "method": "review",
+          "tags": [],
+          "notes": [
+            "These belong as quizzes, assignments, or structured peer-review touchpoints."
+          ]
+        },
+        {
+          "level": "default",
+          "text": "The prompt gives students clear requirements for what goes in their posts",
+          "method": "review",
+          "tags": [],
+          "notes": []
+        },
+        {
+          "level": "default",
+          "text": "Discussions list any resources students should review before posting",
+          "method": "auto",
+          "tags": [],
+          "notes": []
+        }
+      ],
+      "context": [],
+      "recommended": [
+        {
+          "text": "…whether questions are for general consideration or need to be answered in order.",
+          "method": null,
+          "tags": []
+        },
+        {
+          "text": "…the resources approach the topic from multiple perspectives where appropriate.",
+          "method": null,
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "discussion-responses",
+      "title": "Discussion Responses",
+      "section": "§2 Activities & Assessments",
+      "subsection": [
+        "Discussions"
+      ],
+      "status": "Stable",
+      "classification": "Design Standard",
+      "applies_to": [
+        "Pathways",
+        "Pillars"
+      ],
+      "cross_cuts": [],
+      "applies_to_objects": [
+        "discussion"
+      ],
+      "pipeline_links": [],
+      "notion_url": "https://app.notion.com/p/36e0538d038380a4ba46e0184e42e0da",
+      "notion_last_edited": "2026-07-09T21:30:14.382Z"
+    },
+    {
+      "id": "emphasis-as-semantic",
+      "title": "Emphasis as Semantic",
+      "section": "§5 Accessibility",
+      "subsection": [],
+      "status": "Stable",
+      "classification": "Compliance Requirement",
+      "applies_to": [
+        "Pathways",
+        "Pillars",
+        "MBA"
+      ],
+      "cross_cuts": [],
+      "applies_to_objects": [
+        "every-page"
+      ],
+      "pipeline_links": [],
+      "notion_url": "https://app.notion.com/p/3720538d03838045b794c805369872a0",
+      "notion_last_edited": "2026-06-01T21:09:13.302Z"
+    },
+    {
+      "id": "emphasis-discipline",
+      "title": "Emphasis Discipline",
+      "section": "§6 Formatting & Style",
+      "subsection": [],
+      "status": "Stable",
+      "classification": "Design Standard",
+      "applies_to": [
+        "Pathways",
+        "Pillars"
+      ],
+      "cross_cuts": [
+        "Accessibility"
+      ],
+      "applies_to_objects": [
+        "every-page"
+      ],
+      "pipeline_links": [],
+      "notion_url": "https://app.notion.com/p/3720538d0383808fa3daea46996bad96",
+      "notion_last_edited": "2026-07-09T22:27:11.955Z"
+    },
+    {
+      "id": "exam-use",
+      "title": "Exam Use",
+      "section": "§2 Activities & Assessments",
+      "subsection": [
+        "Quizzes & Exams"
+      ],
+      "status": "Interim",
+      "classification": "Design Standard",
+      "applies_to": [
+        "Pathways",
+        "Pillars"
+      ],
+      "cross_cuts": [],
+      "applies_to_objects": [
+        "quiz",
+        "exam"
+      ],
+      "pipeline_links": [
+        "https://app.notion.com/p/3980538d038381c2a0f6fb6e86d7bd71"
+      ],
+      "notion_url": "https://app.notion.com/p/3980538d0383813bb06cd3d7c1c8602e",
+      "notion_last_edited": "2026-07-09T21:34:04.787Z"
+    },
+    {
+      "id": "exemplars",
+      "title": "Exemplars",
+      "section": "§3 Resources",
+      "subsection": [
+        "Specialized Resources"
+      ],
+      "status": "Under Evaluation",
+      "classification": "Design Standard",
+      "applies_to": [
+        "Pathways"
+      ],
+      "cross_cuts": [],
+      "applies_to_objects": [
+        "resource"
+      ],
+      "pipeline_links": [
+        "https://app.notion.com/p/3980538d03838184b372fa3082b39f63"
+      ],
+      "notion_url": "https://app.notion.com/p/36f0538d0383809f8e3be89d3ab84bbf",
+      "notion_last_edited": "2026-07-10T16:07:29.032Z"
+    },
+    {
+      "id": "external-over-custom",
+      "title": "External over Custom",
+      "section": "§3 Resources",
+      "subsection": [
+        "Resource Selection"
+      ],
+      "status": "Under Evaluation",
+      "classification": "Design Standard",
+      "applies_to": [
+        "Pathways",
+        "Pillars"
+      ],
+      "cross_cuts": [],
+      "applies_to_objects": [
+        "resource"
+      ],
+      "pipeline_links": [
+        "https://app.notion.com/p/3980538d03838184b372fa3082b39f63",
+        "https://app.notion.com/p/3980538d0383818ea8eacdd63082290e"
+      ],
+      "notion_url": "https://app.notion.com/p/36f0538d0383805bb010d2c1d4d2c460",
+      "notion_last_edited": "2026-07-09T21:51:00.331Z"
+    },
+    {
+      "id": "final-project-how-it-scales",
+      "title": "Final Project: How It Scales",
+      "section": "§1 Course Architecture",
+      "subsection": [],
+      "status": "Stable",
+      "classification": "Design Standard",
+      "applies_to": [
+        "Pathways"
+      ],
+      "cross_cuts": [],
+      "applies_to_objects": [
+        "course-plan"
+      ],
+      "pipeline_links": [],
+      "notion_url": "https://app.notion.com/p/36e0538d038380d5bd92f2c69d5994e0",
+      "notion_last_edited": "2026-07-10T14:52:17.800Z"
+    },
+    {
+      "id": "final-project-milestones-and-feedback-cadence",
+      "title": "Final Project Milestones and Feedback Cadence",
+      "section": "§1 Course Architecture",
+      "subsection": [],
+      "status": "Stable",
+      "classification": "Design Standard",
+      "applies_to": [
+        "Pathways"
+      ],
+      "cross_cuts": [
+        "Cross-Team"
+      ],
+      "applies_to_objects": [
+        "course-plan"
+      ],
+      "pipeline_links": [],
+      "notion_url": "https://app.notion.com/p/36e0538d0383807e8c2dddd10ea14191",
+      "notion_last_edited": "2026-07-09T21:29:07.205Z"
+    },
+    {
+      "id": "final-project-what-it-is",
+      "title": "Final Project: What It Is",
+      "section": "§1 Course Architecture",
+      "subsection": [],
+      "status": "Stable",
+      "classification": "Design Standard",
+      "applies_to": [
+        "Pathways"
+      ],
+      "cross_cuts": [
+        "AI-Aware Design"
+      ],
+      "applies_to_objects": [
+        "course-plan"
+      ],
+      "pipeline_links": [],
+      "notion_url": "https://app.notion.com/p/36e0538d03838072ad6bd3eb6fb207e4",
+      "notion_last_edited": "2026-07-09T21:29:02.694Z"
+    },
+    {
+      "id": "format-variance-rubric-anchors",
+      "title": "Format-Variance Rubric Anchors",
+      "section": "§4 Grading & Rubrics",
+      "subsection": [],
+      "status": "Stable",
+      "classification": "Design Standard",
+      "applies_to": [
+        "Pathways",
+        "Pillars"
+      ],
+      "cross_cuts": [],
+      "applies_to_objects": [
+        "rubric"
+      ],
+      "pipeline_links": [],
+      "notion_url": "https://app.notion.com/p/36f0538d038380eebedfebf74988186c",
+      "notion_last_edited": "2026-07-09T22:01:37.190Z"
+    },
+    {
+      "id": "heading-hierarchy",
+      "title": "Heading Hierarchy",
+      "section": "§5 Accessibility",
+      "subsection": [],
+      "status": "Stable",
+      "classification": "Compliance Requirement",
+      "applies_to": [
+        "Pathways",
+        "Pillars",
+        "MBA"
+      ],
+      "cross_cuts": [],
+      "applies_to_objects": [
+        "every-page"
+      ],
+      "pipeline_links": [],
+      "notion_url": "https://app.notion.com/p/3720538d0383809f9223d831d406ec45",
+      "notion_last_edited": "2026-07-09T22:05:46.400Z"
+    },
+    {
+      "id": "hyperlink-text",
+      "title": "Hyperlink Text",
+      "section": "§5 Accessibility",
+      "subsection": [],
+      "status": "Stable",
+      "classification": "Compliance Requirement",
+      "applies_to": [
+        "Pathways",
+        "Pillars",
+        "MBA"
+      ],
+      "cross_cuts": [],
+      "applies_to_objects": [
+        "every-page"
+      ],
+      "pipeline_links": [],
+      "notion_url": "https://app.notion.com/p/3720538d038380398ee6dd3c5ecaef57",
+      "notion_last_edited": "2026-07-09T22:07:16.059Z"
+    },
+    {
+      "id": "image-alt-text",
+      "title": "Image Alt Text",
+      "section": "§5 Accessibility",
+      "subsection": [],
+      "owner": "academic-operations",
+      "status": "Stable",
+      "classification": "Compliance Requirement",
+      "applies_to": [
+        "Pathways",
+        "Pillars",
+        "MBA"
+      ],
+      "cross_cuts": [],
+      "applies_to_objects": [
+        "every-page"
+      ],
+      "pipeline_links": [],
+      "notion_url": "https://app.notion.com/p/3720538d03838057882afd3ec1b11ab3",
+      "notion_last_edited": "2026-07-09T22:05:49.714Z",
+      "checks": [
+        {
+          "level": "required",
+          "text": "Every informational image has descriptive alt text — the meaning the image carries, not \"image of…\".",
+          "method": "review",
+          "tags": [],
+          "notes": []
+        },
+        {
+          "level": "required",
+          "text": "Every decorative image has empty alt text, explicitly set (not omitted, not whitespace).",
+          "method": "auto",
+          "tags": [],
+          "notes": []
+        },
+        {
+          "level": "required",
+          "text": "Charts, diagrams, and screenshots with information content carry alt text describing the information, not the visual appearance.",
+          "method": "review",
+          "tags": [],
+          "notes": []
+        },
+        {
+          "level": "default",
+          "text": "when an image carries information that doesn't fit in alt text, the page describes the image in body text and the alt text is shorter.",
+          "method": "review",
+          "tags": [],
+          "notes": []
+        }
+      ],
+      "context": [],
+      "recommended": [
+        {
+          "text": "Alt text is concise (typically under 150 characters);",
+          "method": null,
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "image-quality",
+      "title": "Image Quality",
+      "section": "§5 Accessibility",
+      "subsection": [],
+      "status": "Stable",
+      "classification": "Platform Requirement",
+      "applies_to": [
+        "Pathways",
+        "Pillars",
+        "MBA"
+      ],
+      "cross_cuts": [],
+      "applies_to_objects": [
+        "every-page"
+      ],
+      "pipeline_links": [],
+      "notion_url": "https://app.notion.com/p/3720538d03838027b639d4e35ae64837",
+      "notion_last_edited": "2026-06-01T21:09:16.345Z"
+    },
+    {
+      "id": "learning-outcome-assessment-frequency",
+      "title": "Learning Outcome Assessment Frequency",
+      "section": "§1 Course Architecture",
+      "subsection": [],
+      "status": "Stable",
+      "classification": "Compliance Requirement",
+      "applies_to": [
+        "Pathways",
+        "Pillars"
+      ],
+      "cross_cuts": [],
+      "applies_to_objects": [
+        "course-plan",
+        "rubric"
+      ],
+      "pipeline_links": [],
+      "notion_url": "https://app.notion.com/p/36e0538d038380b8b4f1e441ee7f9b49",
+      "notion_last_edited": "2026-07-09T21:29:27.410Z"
+    },
+    {
+      "id": "lists",
+      "title": "Lists",
+      "section": "§5 Accessibility",
+      "subsection": [],
+      "status": "Stable",
+      "classification": "Compliance Requirement",
+      "applies_to": [
+        "Pathways",
+        "Pillars",
+        "MBA"
+      ],
+      "cross_cuts": [],
+      "applies_to_objects": [
+        "every-page"
+      ],
+      "pipeline_links": [],
+      "notion_url": "https://app.notion.com/p/3720538d038380a6a437f6ff3be34242",
+      "notion_last_edited": "2026-07-09T22:07:17.224Z"
+    },
+    {
+      "id": "no-group-work",
+      "title": "No Group Work",
+      "section": "§2 Activities & Assessments",
+      "subsection": [
+        "Assignments"
+      ],
+      "status": "Stable",
+      "classification": "Platform Requirement",
+      "applies_to": [
+        "Pathways",
+        "Pillars"
+      ],
+      "cross_cuts": [],
+      "applies_to_objects": [
+        "assignment"
+      ],
+      "pipeline_links": [],
+      "notion_url": "https://app.notion.com/p/36e0538d0383800cba49ee7d3878a2ce",
+      "notion_last_edited": "2026-07-09T21:30:16.438Z"
+    },
+    {
+      "id": "no-surprises",
+      "title": "No Surprises",
+      "section": "§4 Grading & Rubrics",
+      "subsection": [],
+      "status": "Stable",
+      "classification": "Design Standard",
+      "applies_to": [
+        "Pathways",
+        "Pillars"
+      ],
+      "cross_cuts": [],
+      "applies_to_objects": [
+        "assignment",
+        "rubric"
+      ],
+      "pipeline_links": [],
+      "notion_url": "https://app.notion.com/p/36f0538d038380358366cf85f08f2f89",
+      "notion_last_edited": "2026-07-09T22:01:23.715Z"
+    },
+    {
+      "id": "onboarding-unit",
+      "title": "Onboarding Unit",
+      "section": "§1 Course Architecture",
+      "subsection": [],
+      "status": "Stable",
+      "classification": "Platform Requirement",
+      "applies_to": [
+        "Pathways"
+      ],
+      "cross_cuts": [
+        "Cross-Team"
+      ],
+      "applies_to_objects": [
+        "unit"
+      ],
+      "pipeline_links": [],
+      "notion_url": "https://app.notion.com/p/36e0538d0383809cb301f4161be1b45a",
+      "notion_last_edited": "2026-07-09T21:29:21.849Z"
+    },
+    {
+      "id": "one-primary-deliverable-per-assignment",
+      "title": "One Primary Deliverable Per Assignment",
+      "section": "§2 Activities & Assessments",
+      "subsection": [
+        "Assignments",
+        "Discussions"
+      ],
+      "status": "Under Evaluation",
+      "classification": "Design Standard",
+      "applies_to": [
+        "Pathways",
+        "Pillars"
+      ],
+      "cross_cuts": [],
+      "applies_to_objects": [
+        "assignment",
+        "discussion"
+      ],
+      "pipeline_links": [
+        "https://app.notion.com/p/3980538d03838184b372fa3082b39f63"
+      ],
+      "notion_url": "https://app.notion.com/p/36e0538d0383801a9d95de9e58d4d20e",
+      "notion_last_edited": "2026-07-09T21:30:19.028Z"
+    },
+    {
+      "id": "outcome-alignment-on-rubric-criteria",
+      "title": "Outcome Alignment on Rubric Criteria",
+      "section": "§4 Grading & Rubrics",
+      "subsection": [],
+      "status": "Under Evaluation",
+      "classification": "Platform Requirement",
+      "applies_to": [
+        "Pathways",
+        "Pillars"
+      ],
+      "cross_cuts": [],
+      "applies_to_objects": [
+        "rubric"
+      ],
+      "pipeline_links": [
+        "https://app.notion.com/p/36f0538d038380c0b060cc0426d4a64e",
+        "https://app.notion.com/p/36f0538d0383805fb8e4c80005fa8f4b",
+        "https://app.notion.com/p/3980538d038381c2a0f6fb6e86d7bd71",
+        "https://app.notion.com/p/3980538d0383816284b9f1d0adbd0750"
+      ],
+      "notion_url": "https://app.notion.com/p/36f0538d038380b98c56eab0a5eeac5c",
+      "notion_last_edited": "2026-07-09T22:38:38.268Z"
+    },
+    {
+      "id": "paid-materials-approval",
+      "title": "Paid Materials Approval",
+      "section": "§1 Course Architecture",
+      "subsection": [],
+      "status": "Stable",
+      "classification": "Compliance Requirement",
+      "applies_to": [
+        "Pathways",
+        "Pillars"
+      ],
+      "cross_cuts": [
+        "Cross-Team"
+      ],
+      "applies_to_objects": [
+        "course-plan"
+      ],
+      "pipeline_links": [],
+      "notion_url": "https://app.notion.com/p/36e0538d03838031bbbae84f21d84c01",
+      "notion_last_edited": "2026-07-09T20:42:01.111Z"
+    },
+    {
+      "id": "pdf-accessibility",
+      "title": "PDF Accessibility",
+      "section": "§5 Accessibility",
+      "subsection": [],
+      "status": "Stable",
+      "classification": "Compliance Requirement",
+      "applies_to": [
+        "Pathways",
+        "Pillars",
+        "MBA"
+      ],
+      "cross_cuts": [],
+      "applies_to_objects": [
+        "every-page"
+      ],
+      "pipeline_links": [],
+      "notion_url": "https://app.notion.com/p/3720538d03838093b105faf540f91afd",
+      "notion_last_edited": "2026-07-09T22:05:53.153Z"
+    },
+    {
+      "id": "peer-review-grading",
+      "title": "Peer Review Grading",
+      "section": "§4 Grading & Rubrics",
+      "subsection": [],
+      "status": "Stable",
+      "classification": "Design Standard",
+      "applies_to": [
+        "Pathways",
+        "Pillars"
+      ],
+      "cross_cuts": [],
+      "applies_to_objects": [
+        "rubric"
+      ],
+      "pipeline_links": [],
+      "notion_url": "https://app.notion.com/p/36f0538d0383806cb4bedf57a5a4619a",
+      "notion_last_edited": "2026-07-09T22:01:20.980Z"
+    },
+    {
+      "id": "performance-level-descriptors",
+      "title": "Performance Level Descriptors",
+      "section": "§4 Grading & Rubrics",
+      "subsection": [],
+      "status": "Stable",
+      "classification": "Design Standard",
+      "applies_to": [
+        "Pathways",
+        "Pillars"
+      ],
+      "cross_cuts": [],
+      "applies_to_objects": [
+        "rubric"
+      ],
+      "pipeline_links": [],
+      "notion_url": "https://app.notion.com/p/36f0538d038380d99102eeb7bbf9bac2",
+      "notion_last_edited": "2026-07-09T22:02:05.603Z"
+    },
+    {
+      "id": "point-allocation",
+      "title": "Point Allocation",
+      "section": "§1 Course Architecture",
+      "subsection": [],
+      "owner": "learning-and-ai",
+      "status": "Stable",
+      "classification": "Design Standard",
+      "applies_to": [
+        "Pathways"
+      ],
+      "cross_cuts": [
+        "Cross-Team"
+      ],
+      "applies_to_objects": [
+        "course-plan"
+      ],
+      "pipeline_links": [],
+      "notion_url": "https://app.notion.com/p/36e0538d03838015a586fdc06c01a6ab",
+      "notion_last_edited": "2026-07-10T14:51:57.157Z",
+      "checks": [
+        {
+          "level": "default",
+          "text": "Final-project components, summed across all stages, total 200–400 points.",
+          "method": "auto",
+          "tags": [],
+          "notes": []
+        },
+        {
+          "level": "default",
+          "text": "Within a unit, low-stakes activities (discussions, quizzes) are worth fewer points than substantive assignments.",
+          "method": "auto",
+          "tags": [],
+          "notes": []
+        },
+        {
+          "level": "default",
+          "text": "Grade points are back-loaded.",
+          "method": "review",
+          "tags": [],
+          "notes": []
+        },
+        {
+          "level": "default",
+          "text": "The final project units are worth more than earlier assignments.",
+          "method": "auto",
+          "tags": [],
+          "notes": []
+        },
+        {
+          "level": "default",
+          "text": "A unit whose total points are significantly higher than adjacent units has a clear scope reason — a synthesis assignment, a major project component — not stacked unrelated deliverables.",
+          "method": "review",
+          "tags": [],
+          "notes": []
+        },
+        {
+          "level": "default",
+          "text": "Weekly workload across non-final-project units is roughly comparable.",
+          "method": "review",
+          "tags": [],
+          "notes": []
+        },
+        {
+          "level": "required",
+          "text": "Point values match across the assignment description, the LMS gradebook, and the course plan.",
+          "method": "auto",
+          "tags": [],
+          "notes": []
+        }
+      ],
+      "context": [
+        {
+          "text": "Capstone courses may exceed this as these courses contain more final project components.",
+          "method": null,
+          "tags": [
+            "capstone"
+          ]
+        },
+        {
+          "text": "Career milestone point carveouts are accounted for in the course template.",
+          "method": null,
+          "tags": []
+        }
+      ],
+      "recommended": []
+    },
+    {
+      "id": "practice-exam",
+      "title": "Practice Exam",
+      "section": "§2 Activities & Assessments",
+      "subsection": [
+        "Quizzes & Exams"
+      ],
+      "status": "Interim",
+      "classification": "Design Standard",
+      "applies_to": [
+        "Pillars"
+      ],
+      "cross_cuts": [
+        "Cross-Team"
+      ],
+      "applies_to_objects": [
+        "exam"
+      ],
+      "pipeline_links": [
+        "https://app.notion.com/p/3980538d038381c2a0f6fb6e86d7bd71"
+      ],
+      "notion_url": "https://app.notion.com/p/3d60538d0383808babb8e760a7c9ecbe",
+      "notion_last_edited": "2026-09-09T19:53:00.554Z"
+    },
+    {
+      "id": "quiz-policies",
+      "title": "Quiz Policies",
+      "section": "§2 Activities & Assessments",
+      "subsection": [
+        "Quizzes & Exams"
+      ],
+      "status": "Stable",
+      "classification": "Design Standard",
+      "applies_to": [
+        "Pathways",
+        "Pillars"
+      ],
+      "cross_cuts": [
+        "Accessibility",
+        "AI-Aware Design"
+      ],
+      "applies_to_objects": [
+        "quiz"
+      ],
+      "pipeline_links": [
+        "https://app.notion.com/p/36e0538d03838002b2c0dbc4350c7150",
+        "https://app.notion.com/p/3980538d038381c2a0f6fb6e86d7bd71"
+      ],
+      "notion_url": "https://app.notion.com/p/36e0538d038380b5b2a4fc0dbf4a031c",
+      "notion_last_edited": "2026-07-09T21:30:33.389Z"
+    },
+    {
+      "id": "quiz-question-design",
+      "title": "Quiz Question Design",
+      "section": "§2 Activities & Assessments",
+      "subsection": [
+        "Quizzes & Exams"
+      ],
+      "status": "Stable",
+      "classification": "Design Standard",
+      "applies_to": [
+        "Pathways",
+        "Pillars"
+      ],
+      "cross_cuts": [],
+      "applies_to_objects": [
+        "quiz"
+      ],
+      "pipeline_links": [],
+      "notion_url": "https://app.notion.com/p/36e0538d03838093af0ce79c7fd33900",
+      "notion_last_edited": "2026-07-09T21:30:36.708Z"
+    },
+    {
+      "id": "quiz-structure",
+      "title": "Quiz Structure",
+      "section": "§2 Activities & Assessments",
+      "subsection": [
+        "Quizzes & Exams"
+      ],
+      "status": "Stable",
+      "classification": "Design Standard",
+      "applies_to": [
+        "Pathways",
+        "Pillars"
+      ],
+      "cross_cuts": [],
+      "applies_to_objects": [
+        "quiz"
+      ],
+      "pipeline_links": [],
+      "notion_url": "https://app.notion.com/p/36e0538d03838095819fd098f883d0e8",
+      "notion_last_edited": "2026-07-09T21:30:38.515Z"
+    },
+    {
+      "id": "references-in-course-content",
+      "title": "References in Course Content",
+      "section": "§6 Formatting & Style",
+      "subsection": [],
+      "status": "Stable",
+      "classification": "Design Standard",
+      "applies_to": [
+        "Pathways",
+        "Pillars"
+      ],
+      "cross_cuts": [
+        "Accessibility"
+      ],
+      "applies_to_objects": [
+        "every-page"
+      ],
+      "pipeline_links": [],
+      "notion_url": "https://app.notion.com/p/3720538d038380a6b8ecf013e64abe69",
+      "notion_last_edited": "2026-07-09T22:27:13.872Z"
+    },
+    {
+      "id": "resource-naming",
+      "title": "Resource Naming",
+      "section": "§6 Formatting & Style",
+      "subsection": [],
+      "status": "Stable",
+      "classification": "Design Standard",
+      "applies_to": [
+        "Pathways",
+        "Pillars"
+      ],
+      "cross_cuts": [],
+      "applies_to_objects": [
+        "resource"
+      ],
+      "pipeline_links": [],
+      "notion_url": "https://app.notion.com/p/3720538d03838060a6f5f6b4f74520e7",
+      "notion_last_edited": "2026-07-09T22:27:14.585Z"
+    },
+    {
+      "id": "resource-page-consistency",
+      "title": "Resource Page Consistency",
+      "section": "§3 Resources",
+      "subsection": [
+        "Resource Construction"
+      ],
+      "status": "Stable",
+      "classification": "Design Standard",
+      "applies_to": [
+        "Pathways",
+        "Pillars"
+      ],
+      "cross_cuts": [
+        "Accessibility",
+        "Formatting & Style"
+      ],
+      "applies_to_objects": [
+        "resource"
+      ],
+      "pipeline_links": [],
+      "notion_url": "https://app.notion.com/p/36f0538d038380bdb29fe27277ce6007",
+      "notion_last_edited": "2026-07-09T21:51:07.349Z"
+    },
+    {
+      "id": "resource-step-integration",
+      "title": "Resource-Step Integration",
+      "section": "§3 Resources",
+      "subsection": [
+        "Resource Construction"
+      ],
+      "status": "Under Evaluation",
+      "classification": "Design Standard",
+      "applies_to": [
+        "Pathways"
+      ],
+      "cross_cuts": [
+        "Accessibility"
+      ],
+      "applies_to_objects": [
+        "assignment",
+        "resource"
+      ],
+      "pipeline_links": [
+        "https://app.notion.com/p/3790538d0383807ba470dcc93264bddc",
+        "https://app.notion.com/p/3980538d03838136a67bd97490a2879e"
+      ],
+      "notion_url": "https://app.notion.com/p/36f0538d03838024b6e7fc91465a185b",
+      "notion_last_edited": "2026-07-09T21:50:44.348Z"
+    },
+    {
+      "id": "resource-sufficiency",
+      "title": "Resource Sufficiency",
+      "section": "§3 Resources",
+      "subsection": [
+        "Resource Selection"
+      ],
+      "status": "Stable",
+      "classification": "Design Standard",
+      "applies_to": [
+        "Pathways",
+        "Pillars"
+      ],
+      "cross_cuts": [],
+      "applies_to_objects": [
+        "unit"
+      ],
+      "pipeline_links": [
+        "https://app.notion.com/p/36f0538d038380298706e88f09021d82"
+      ],
+      "notion_url": "https://app.notion.com/p/36f0538d0383805ab0f5e1c890afe8f7",
+      "notion_last_edited": "2026-07-09T21:51:23.913Z"
+    },
+    {
+      "id": "rich-text-spacing",
+      "title": "Rich-Text Spacing",
+      "section": "§6 Formatting & Style",
+      "subsection": [],
+      "status": "Stable",
+      "classification": "Design Standard",
+      "applies_to": [
+        "Pathways",
+        "Pillars"
+      ],
+      "cross_cuts": [
+        "Accessibility"
+      ],
+      "applies_to_objects": [
+        "every-page"
+      ],
+      "pipeline_links": [],
+      "notion_url": "https://app.notion.com/p/3720538d03838010951df154137908d0",
+      "notion_last_edited": "2026-07-09T22:27:13.553Z"
+    },
+    {
+      "id": "right-sized-rubric",
+      "title": "Right-Sized Rubric",
+      "section": "§4 Grading & Rubrics",
+      "subsection": [],
+      "status": "Stable",
+      "classification": "Design Standard",
+      "applies_to": [
+        "Pathways",
+        "Pillars"
+      ],
+      "cross_cuts": [],
+      "applies_to_objects": [
+        "exam",
+        "problem-set",
+        "rubric"
+      ],
+      "pipeline_links": [
+        "https://app.notion.com/p/36f0538d038380a69c0fc3cf4e8b6f67",
+        "https://app.notion.com/p/36f0538d038380c0b060cc0426d4a64e",
+        "https://app.notion.com/p/3980538d038381c2a0f6fb6e86d7bd71"
+      ],
+      "notion_url": "https://app.notion.com/p/36f0538d038380b88584da70892c20ac",
+      "notion_last_edited": "2026-07-09T22:02:09.565Z"
+    },
+    {
+      "id": "rubric-criteria",
+      "title": "Rubric Criteria",
+      "section": "§4 Grading & Rubrics",
+      "subsection": [],
+      "status": "Under Evaluation",
+      "classification": "Design Standard",
+      "applies_to": [
+        "Pathways",
+        "Pillars"
+      ],
+      "cross_cuts": [],
+      "applies_to_objects": [
+        "rubric"
+      ],
+      "pipeline_links": [],
+      "notion_url": "https://app.notion.com/p/36f0538d038380a7bed6d0ad3f213e3e",
+      "notion_last_edited": "2026-07-10T15:49:01.867Z"
+    },
+    {
+      "id": "show-your-work-exams",
+      "title": "Show Your Work (Exams)",
+      "section": "§2 Activities & Assessments",
+      "subsection": [
+        "Quizzes & Exams"
+      ],
+      "status": null,
+      "classification": "Design Standard",
+      "applies_to": [
+        "Pillars"
+      ],
+      "cross_cuts": [],
+      "applies_to_objects": [
+        "exam"
+      ],
+      "pipeline_links": [],
+      "notion_url": "https://app.notion.com/p/3a00538d038381499a91d33527366dcb",
+      "notion_last_edited": "2026-07-17T19:56:20.187Z"
+    },
+    {
+      "id": "single-topic-unit-coherence",
+      "title": "Single-Topic Unit Coherence",
+      "section": "§1 Course Architecture",
+      "subsection": [],
+      "status": "Stable",
+      "classification": "Design Standard",
+      "applies_to": [
+        "Pathways",
+        "Pillars"
+      ],
+      "cross_cuts": [
+        "Formatting & Style",
+        "Cross-Team"
+      ],
+      "applies_to_objects": [
+        "unit"
+      ],
+      "pipeline_links": [],
+      "notion_url": "https://app.notion.com/p/36e0538d03838062a1c3ec601e19ef42",
+      "notion_last_edited": "2026-07-09T21:31:36.797Z"
+    },
+    {
+      "id": "sizing-instructions",
+      "title": "Sizing Instructions",
+      "section": "§6 Formatting & Style",
+      "subsection": [],
+      "status": "Interim",
+      "classification": "Design Standard",
+      "applies_to": [
+        "Pathways",
+        "Pillars"
+      ],
+      "cross_cuts": [],
+      "applies_to_objects": [
+        "assignment"
+      ],
+      "pipeline_links": [],
+      "notion_url": "https://app.notion.com/p/3ad0538d038381dd99cffb13a34487ce",
+      "notion_last_edited": "2026-07-30T14:59:39.336Z"
+    },
+    {
+      "id": "skill-mapping-with-rubrics",
+      "title": "Skill Mapping with Rubrics",
+      "section": "§4 Grading & Rubrics",
+      "subsection": [],
+      "status": "Interim",
+      "classification": "Design Standard",
+      "applies_to": [
+        "Pathways"
+      ],
+      "cross_cuts": [],
+      "applies_to_objects": [
+        "rubric"
+      ],
+      "pipeline_links": [
+        "https://app.notion.com/p/3980538d0383816284b9f1d0adbd0750"
+      ],
+      "notion_url": "https://app.notion.com/p/3990538d0383810986a2d3125eade4a3",
+      "notion_last_edited": "2026-07-10T16:14:06.625Z"
+    },
+    {
+      "id": "source-citations",
+      "title": "Source Citations",
+      "section": "§3 Resources",
+      "subsection": [
+        "Resource Construction"
+      ],
+      "status": "Stable",
+      "classification": "Design Standard",
+      "applies_to": [
+        "Pathways",
+        "Pillars"
+      ],
+      "cross_cuts": [],
+      "applies_to_objects": [
+        "resource"
+      ],
+      "pipeline_links": [],
+      "notion_url": "https://app.notion.com/p/36f0538d03838086951def2082b678bf",
+      "notion_last_edited": "2026-07-09T21:51:05.216Z"
+    },
+    {
+      "id": "steps-quality",
+      "title": "Steps Quality",
+      "section": "§2 Activities & Assessments",
+      "subsection": [
+        "Assignments",
+        "Discussions"
+      ],
+      "status": "Under Evaluation",
+      "classification": "Design Standard",
+      "applies_to": [
+        "Pathways",
+        "Pillars"
+      ],
+      "cross_cuts": [
+        "Formatting & Style",
+        "Accessibility"
+      ],
+      "applies_to_objects": [
+        "assignment",
+        "discussion"
+      ],
+      "pipeline_links": [
+        "https://app.notion.com/p/36e0538d0383803f942ccf278d81fa56",
+        "https://app.notion.com/p/3980538d03838136a67bd97490a2879e"
+      ],
+      "notion_url": "https://app.notion.com/p/36e0538d0383806aa942f31320e83e30",
+      "notion_last_edited": "2026-07-09T23:21:45.602Z"
+    },
+    {
+      "id": "table-accessibility",
+      "title": "Table Accessibility",
+      "section": "§5 Accessibility",
+      "subsection": [],
+      "status": "Stable",
+      "classification": "Compliance Requirement",
+      "applies_to": [
+        "Pathways",
+        "Pillars",
+        "MBA"
+      ],
+      "cross_cuts": [],
+      "applies_to_objects": [
+        "every-page"
+      ],
+      "pipeline_links": [],
+      "notion_url": "https://app.notion.com/p/3720538d0383803aaa17ef7d304dde9a",
+      "notion_last_edited": "2026-07-09T22:05:54.379Z"
+    },
+    {
+      "id": "templates",
+      "title": "Templates",
+      "section": "§3 Resources",
+      "subsection": [
+        "Specialized Resources"
+      ],
+      "status": "Stable",
+      "classification": "Design Standard",
+      "applies_to": [
+        "Pathways"
+      ],
+      "cross_cuts": [],
+      "applies_to_objects": [
+        "resource"
+      ],
+      "pipeline_links": [],
+      "notion_url": "https://app.notion.com/p/36f0538d038380cc97eadf88a89ee2b5",
+      "notion_last_edited": "2026-07-09T21:49:18.049Z"
+    },
+    {
+      "id": "three-heading-structure",
+      "title": "Three-Heading Structure",
+      "section": "§2 Activities & Assessments",
+      "subsection": [
+        "Assignments",
+        "Discussions"
+      ],
+      "status": "Stable",
+      "classification": "Design Standard",
+      "applies_to": [
+        "Pathways",
+        "Pillars"
+      ],
+      "cross_cuts": [
+        "Formatting & Style",
+        "Accessibility"
+      ],
+      "applies_to_objects": [
+        "assignment",
+        "discussion"
+      ],
+      "pipeline_links": [],
+      "notion_url": "https://app.notion.com/p/36e0538d0383803e81f0f50d2e873532",
+      "notion_last_edited": "2026-07-09T21:30:58.594Z"
+    },
+    {
+      "id": "total-points",
+      "title": "Total Points",
+      "section": "§1 Course Architecture",
+      "subsection": [],
+      "owner": "engineering",
+      "status": "Stable",
+      "classification": "Platform Requirement",
+      "applies_to": [
+        "Pathways"
+      ],
+      "cross_cuts": [],
+      "applies_to_objects": [
+        "course-plan"
+      ],
+      "pipeline_links": [],
+      "notion_url": "https://app.notion.com/p/36e0538d038380988fa4d12be8257bea",
+      "notion_last_edited": "2026-07-09T20:42:51.531Z",
+      "checks": [
+        {
+          "level": "required",
+          "text": "The sum of all graded items in the course equals 1000.",
+          "method": "auto",
+          "tags": [],
+          "notes": []
+        },
+        {
+          "level": "required",
+          "text": "Extra credit does not count toward the 1000-point total",
+          "method": "auto",
+          "tags": [],
+          "notes": [
+            "Platform-specific configuration (how to mark extra credit, rubric JSON formatting, gradebook setup) lives in the relevant Build Guide, not in the Standards Catalog."
+          ]
+        }
+      ],
+      "context": [],
+      "recommended": []
+    },
+    {
+      "id": "turn-in-quality",
+      "title": "Turn In Quality",
+      "section": "§2 Activities & Assessments",
+      "subsection": [
+        "Assignments",
+        "Discussions"
+      ],
+      "status": "Under Evaluation",
+      "classification": "Design Standard",
+      "applies_to": [
+        "Pathways",
+        "Pillars"
+      ],
+      "cross_cuts": [
+        "Formatting & Style"
+      ],
+      "applies_to_objects": [
+        "assignment",
+        "discussion"
+      ],
+      "pipeline_links": [
+        "https://app.notion.com/p/36e0538d0383803f942ccf278d81fa56"
+      ],
+      "notion_url": "https://app.notion.com/p/36e0538d038380a8a6bcc67fd0385f5a",
+      "notion_last_edited": "2026-07-09T23:22:35.184Z"
+    },
+    {
+      "id": "unit-activity-cap",
+      "title": "Unit Activity Cap",
+      "section": "§1 Course Architecture",
+      "subsection": [],
+      "status": "Under Evaluation",
+      "classification": "Design Standard",
+      "applies_to": [
+        "Pathways",
+        "Pillars"
+      ],
+      "cross_cuts": [
+        "Cross-Team"
+      ],
+      "applies_to_objects": [
+        "unit"
+      ],
+      "pipeline_links": [
+        "https://app.notion.com/p/3720538d0383812881a1cbd21b272806",
+        "https://app.notion.com/p/3980538d03838184b372fa3082b39f63"
+      ],
+      "notion_url": "https://app.notion.com/p/36e0538d03838033b7adccf2b02afaa5",
+      "notion_last_edited": "2026-07-09T21:28:40.115Z"
+    },
+    {
+      "id": "unit-naming",
+      "title": "Unit Naming",
+      "section": "§6 Formatting & Style",
+      "subsection": [],
+      "status": "Stable",
+      "classification": "Design Standard",
+      "applies_to": [
+        "Pathways",
+        "Pillars"
+      ],
+      "cross_cuts": [],
+      "applies_to_objects": [
+        "unit"
+      ],
+      "pipeline_links": [],
+      "notion_url": "https://app.notion.com/p/3720538d03838077bccafee2c3fef3b3",
+      "notion_last_edited": "2026-07-30T15:01:00.167Z"
+    },
+    {
+      "id": "video-and-audio-accessibility",
+      "title": "Video and Audio Accessibility",
+      "section": "§5 Accessibility",
+      "subsection": [],
+      "status": "Stable",
+      "classification": "Compliance Requirement",
+      "applies_to": [
+        "Pathways",
+        "Pillars",
+        "MBA"
+      ],
+      "cross_cuts": [],
+      "applies_to_objects": [
+        "every-page"
+      ],
+      "pipeline_links": [],
+      "notion_url": "https://app.notion.com/p/3720538d038380d8b538c94d1acbe4c1",
+      "notion_last_edited": "2026-06-01T20:28:34.598Z"
+    }
+  ]
+}

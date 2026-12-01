@@ -2,6 +2,7 @@
 title: Image Alt Text
 section: §5 Accessibility
 subsection: []
+owner: academic-operations
 status: Stable
 classification: Compliance Requirement
 applies_to:
@@ -26,9 +27,14 @@ A screen reader user encountering an image without alt text hears the file name 
 
 ## What compliance looks like
 
-- Every informational image has descriptive alt text — the meaning the image carries, not "image of…".
-- Every decorative image has empty alt text, explicitly set (not omitted, not whitespace).
-- Charts, diagrams, and screenshots with information content carry alt text describing the information, not the visual appearance.
+- **Required.** Every informational image has descriptive alt text — the meaning the image carries, not "image of…". {review}
+- **Required.** Every decorative image has empty alt text, explicitly set (not omitted, not whitespace). {auto}
+- **Required.** Charts, diagrams, and screenshots with information content carry alt text describing the information, not the visual appearance. {review}
+- **Default.** when an image carries information that doesn't fit in alt text, the page describes the image in body text and the alt text is shorter. {review}
+
+## Recommended
+
+- Alt text is concise (typically under 150 characters);
 
 ## Cross-cuts
 

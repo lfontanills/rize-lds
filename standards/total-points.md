@@ -2,6 +2,7 @@
 title: Total Points
 section: §1 Course Architecture
 subsection: []
+owner: engineering
 status: Stable
 classification: Platform Requirement
 applies_to:
@@ -24,8 +25,8 @@ Every course uses a fixed 1000-point scale, so each activity's weight reads dire
 
 ## What compliance looks like
 
-- The sum of all graded items in the course equals 1000.
-- Extra credit does not count toward the 1000-point total
+- **Required.** The sum of all graded items in the course equals 1000. {auto}
+- **Required.** Extra credit does not count toward the 1000-point total {auto}
   - Note: Platform-specific configuration (how to mark extra credit, rubric JSON formatting, gradebook setup) lives in the relevant Build Guide, not in the Standards Catalog.
 
 ## Cross-cuts
