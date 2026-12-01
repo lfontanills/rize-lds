@@ -62,11 +62,11 @@ Options and reasoning: [Step 2: How to organize the standards](https://claude.ai
 **Process:**
 1. Claude shows three or four standards side by side to pin down where rule vs best practice is unclear today.
 2. Laura reacts to the starting draft.
-3. Pilot the format on about five standards from different areas; An does a gut check.
+3. Pilot the format on about five standards from different areas; Laura does the gut check (no time for An's).
 4. Claude converts the rest mechanically. Laura checks levels and tags one area at a time.
 5. Build a viewer that IDs can filter by course type.
 
-**Done when** every standard is in the format with its wording unchanged, An agrees it solves the confusion, and the work is merged.
+**Done when** every standard is in the format with its wording unchanged (or changed by a recorded ruling), Laura agrees it solves the confusion, and the work is merged. Decisions so far: [Step 3: Rule or best practice?](https://claude.ai/artifact/7bfCF5Dz5pN8EgrzgCtYk7) and `sources/rulings/2026-12-01.md`.
 
 ### 4. Cross-reference
 
@@ -106,6 +106,10 @@ Items that came up early and belong to a later step:
 - **(Step 3)** Keep, drop or replace Notion's Subsection and Cross-cuts properties, now that object tags exist.
 - **(Step 4)** No problem-set standards exist yet. Right-Sized Rubric says exam and problem-set standards are pending in the Standards Pipeline.
 - **(When Matt confirms)** Swap the placeholder object names for Psyque's exact document type names: a find-and-replace across `objects.yaml` and the standards' frontmatter.
+- **(Step 4)** Context Quality: Laura will add the revision spec doc, which may have more or better Context guidance. The standard keeps its current check until then.
+- **(Step 4)** Discussion Guidelines' "clear requirements for what goes in their posts" may duplicate Turn In Quality.
+- **(Step 4)** The July act-map rationale says "Points concentrate late in the course by design," which conflicts with sunsetting "back-loaded" and "final project units are worth more."
+- **(Later, separate piece)** "Human / peer review" checks for student-eye judgments, such as Context Quality's "Why does this matter to me?" and Assignment Guidelines' Clarity / Utility / Fun tests. Recommended for now.
 - **(Step 5)** Rewrite the README.
 
 ## Housekeeping (for Claude)
