@@ -68,7 +68,6 @@
 
 - Final-project components, summed across all stages, total 200–400 points. ⚙
 - Within a unit, low-stakes activities (discussions, quizzes) are worth fewer points than substantive assignments. ⚙
-- The final project units are worth more than earlier assignments. ⚙
 - A unit whose total points are significantly higher than adjacent units has a clear scope reason — a synthesis assignment, a major project component — not stacked unrelated deliverables.
 - Weekly workload across non-final-project units is roughly comparable.
 

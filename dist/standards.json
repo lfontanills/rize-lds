@@ -881,13 +881,6 @@
         },
         {
           "level": "default",
-          "text": "The final project units are worth more than earlier assignments.",
-          "method": "auto",
-          "tags": [],
-          "notes": []
-        },
-        {
-          "level": "default",
           "text": "A unit whose total points are significantly higher than adjacent units has a clear scope reason — a synthesis assignment, a major project component — not stacked unrelated deliverables.",
           "method": "review",
           "tags": [],

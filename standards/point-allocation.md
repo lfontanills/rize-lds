@@ -30,7 +30,6 @@ Points are the contract the course makes with the student about where their time
 
 - **Default.** Final-project components, summed across all stages, total 200–400 points. {auto}
 - **Default.** Within a unit, low-stakes activities (discussions, quizzes) are worth fewer points than substantive assignments. {auto}
-- **Default.** The final project units are worth more than earlier assignments. {auto}
 - **Default.** A unit whose total points are significantly higher than adjacent units has a clear scope reason — a synthesis assignment, a major project component — not stacked unrelated deliverables. {review}
 - **Default.** Weekly workload across non-final-project units is roughly comparable. {review}
 - **Required.** Point values match across the assignment description, the LMS gradebook, and the course plan. {auto}
