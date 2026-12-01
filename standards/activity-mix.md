@@ -2,6 +2,7 @@
 title: Activity Mix
 section: §1 Course Architecture
 subsection: []
+owner: learning-and-ai
 status: Stable
 classification: Design Standard
 applies_to:
@@ -24,30 +25,15 @@ Different activity types do different jobs. Assignments assess skill application
 
 ## What compliance looks like
 
-<ul>
-<li>
-The course includes graded assignments.
-</li>
-<li>
-The course includes a final project.
-</li>
-<li>
-Every unit includes at least one graded activity that meaningfully assesses one or more of the course's PLOs or CLOs. 
-
-- Note: Career Milestones are tags on activities, not assessments of course outcomes — a unit whose only graded item is a CM violates this rule.
-- Note: Unit 1 is an exception and is not required to assess PLOs or CLOs, as it’s an onboarding unit.
-</li>
-<li>
-If discussions are included, each discussion prompt calls for genuine engagement — opinion, perspective, peer feedback. 
-
-- Note: Discussion design guidance, including the three-purpose taxonomy of <i>Personal Share</i>, <i>Subjective Debate</i>, and <i>Invitation for Feedback</i>, lives in §2.
-</li>
-<li>
-If quizzes are included, each quiz has a clear formative or knowledge-check purpose.
-
-- Note: Quizzes are fully optional — a course can run with no quizzes at all. (Promoted from the Pipeline's quiz opt-out evaluation, 2026-07-09.)
-</li>
-</ul>
+- **Default.** The course includes graded assignments. {auto}
+- **Default.** The course includes a final project. {auto}
+- **Default.** Every unit includes at least one graded activity that meaningfully assesses one or more of the course's PLOs or CLOs. {auto; review}
+  - Note: Career Milestones are tags on activities, not assessments of course outcomes — a unit whose only graded item is a CM violates this rule.
+  - Note: Unit 1 is an exception and is not required to assess PLOs or CLOs, as it’s an onboarding unit.
+- **Default.** If discussions are included, each discussion prompt calls for genuine engagement — opinion, perspective, peer feedback. {review}
+  - Note: Discussion design guidance, including the three-purpose taxonomy of *Personal Share*, *Subjective Debate*, and *Invitation for Feedback*, lives in §2.
+- **Default.** If quizzes are included, each quiz has a clear formative or knowledge-check purpose. {review}
+  - Note: Quizzes are fully optional — a course can run with no quizzes at all. (Promoted from the Pipeline's quiz opt-out evaluation, 2026-07-09.)
 
 ## Cross-cuts
 

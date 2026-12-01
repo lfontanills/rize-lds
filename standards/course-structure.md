@@ -2,6 +2,7 @@
 title: Course Structure
 section: §1 Course Architecture
 subsection: []
+owner: engineering
 status: Stable
 classification: Platform Requirement
 applies_to:
@@ -27,14 +28,10 @@ Fourteen units is the structural primitive that lets the same course run across 
 
 ## What compliance looks like
 
-<ul>
-<li>
-The course plan contains exactly 14 units.
-</li>
-<li>
-Each unit is a coherent module organized around a unified topic or skill. 
-</li>
-</ul>
+- **Required.** The course plan contains exactly 14 units. {auto}
+- **Default.** Each unit is a coherent module organized around a unified topic or skill. {review}
+
+A unit is a self-contained module of instruction, practice, and assessment, scoped to roughly one week of student work in a standard 14-week semester.
 
 ## Cross-cuts
 

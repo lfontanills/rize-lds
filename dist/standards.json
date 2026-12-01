@@ -6,6 +6,7 @@
       "title": "Activity Mix",
       "section": "§1 Course Architecture",
       "subsection": [],
+      "owner": "learning-and-ai",
       "status": "Stable",
       "classification": "Design Standard",
       "applies_to": [
@@ -17,7 +18,53 @@
       ],
       "pipeline_links": [],
       "notion_url": "https://app.notion.com/p/36e0538d038380f59149d4d57c8af0a7",
-      "notion_last_edited": "2026-07-09T23:21:40.122Z"
+      "notion_last_edited": "2026-07-09T23:21:40.122Z",
+      "checks": [
+        {
+          "level": "default",
+          "text": "The course includes graded assignments.",
+          "method": "auto",
+          "tags": [],
+          "notes": []
+        },
+        {
+          "level": "default",
+          "text": "The course includes a final project.",
+          "method": "auto",
+          "tags": [],
+          "notes": []
+        },
+        {
+          "level": "default",
+          "text": "Every unit includes at least one graded activity that meaningfully assesses one or more of the course's PLOs or CLOs.",
+          "method": "auto+review",
+          "tags": [],
+          "notes": [
+            "Career Milestones are tags on activities, not assessments of course outcomes — a unit whose only graded item is a CM violates this rule.",
+            "Unit 1 is an exception and is not required to assess PLOs or CLOs, as it’s an onboarding unit."
+          ]
+        },
+        {
+          "level": "default",
+          "text": "If discussions are included, each discussion prompt calls for genuine engagement — opinion, perspective, peer feedback.",
+          "method": "review",
+          "tags": [],
+          "notes": [
+            "Discussion design guidance, including the three-purpose taxonomy of *Personal Share*, *Subjective Debate*, and *Invitation for Feedback*, lives in §2."
+          ]
+        },
+        {
+          "level": "default",
+          "text": "If quizzes are included, each quiz has a clear formative or knowledge-check purpose.",
+          "method": "review",
+          "tags": [],
+          "notes": [
+            "Quizzes are fully optional — a course can run with no quizzes at all. (Promoted from the Pipeline's quiz opt-out evaluation, 2026-07-09.)"
+          ]
+        }
+      ],
+      "context": [],
+      "recommended": []
     },
     {
       "id": "activity-naming",
@@ -88,6 +135,7 @@
       "title": "Backwards Design",
       "section": "§1 Course Architecture",
       "subsection": [],
+      "owner": "learning-and-ai",
       "status": "Stable",
       "classification": "Design Standard",
       "applies_to": [
@@ -99,7 +147,32 @@
       ],
       "pipeline_links": [],
       "notion_url": "https://app.notion.com/p/36e0538d0383807b858bc18b999a9f4f",
-      "notion_last_edited": "2026-07-09T21:31:37.973Z"
+      "notion_last_edited": "2026-07-09T21:31:37.973Z",
+      "checks": [
+        {
+          "level": "default",
+          "text": "Every graded assignment in the course can answer the question: \"what final-project skill (or subskill) does this build?”",
+          "method": "review",
+          "tags": [],
+          "notes": []
+        },
+        {
+          "level": "default",
+          "text": "The course plan shows a visible progression from foundational skills (early units), through application (middle units), to synthesis (final project).",
+          "method": "review",
+          "tags": [],
+          "notes": []
+        }
+      ],
+      "context": [],
+      "recommended": [
+        {
+          "text": "Removing any single assignment would leave a visible gap in final-project preparation.",
+          "method": null,
+          "tags": [],
+          "group": null
+        }
+      ]
     },
     {
       "id": "context-quality",
@@ -144,12 +217,14 @@
         {
           "text": "A scenario or professional framing is present (the assignment simulates a real-world situation; it's not framed as a generic academic exercise).",
           "method": null,
-          "tags": []
+          "tags": [],
+          "group": null
         },
         {
           "text": "A student can answer \"Why does this matter to me?\" after reading Context alone.",
           "method": null,
-          "tags": []
+          "tags": [],
+          "group": null
         }
       ]
     },
@@ -158,6 +233,7 @@
       "title": "Course Structure",
       "section": "§1 Course Architecture",
       "subsection": [],
+      "owner": "engineering",
       "status": "Stable",
       "classification": "Platform Requirement",
       "applies_to": [
@@ -174,7 +250,31 @@
         "https://app.notion.com/p/36e0538d03838099aaaff6201cdb8631"
       ],
       "notion_url": "https://app.notion.com/p/36e0538d038380ac8c5eeb7139be974e",
-      "notion_last_edited": "2026-07-09T21:29:24.823Z"
+      "notion_last_edited": "2026-07-09T21:29:24.823Z",
+      "checks": [
+        {
+          "level": "required",
+          "text": "The course plan contains exactly 14 units.",
+          "method": "auto",
+          "tags": [],
+          "notes": []
+        },
+        {
+          "level": "default",
+          "text": "Each unit is a coherent module organized around a unified topic or skill.",
+          "method": "review",
+          "tags": [],
+          "notes": []
+        }
+      ],
+      "context": [
+        {
+          "text": "A unit is a self-contained module of instruction, practice, and assessment, scoped to roughly one week of student work in a standard 14-week semester.",
+          "method": null,
+          "tags": []
+        }
+      ],
+      "recommended": []
     },
     {
       "id": "criterion-level-lo-mapping",
@@ -278,12 +378,14 @@
         {
           "text": "…whether questions are for general consideration or need to be answered in order.",
           "method": null,
-          "tags": []
+          "tags": [],
+          "group": null
         },
         {
           "text": "…the resources approach the topic from multiple perspectives where appropriate.",
           "method": null,
-          "tags": []
+          "tags": [],
+          "group": null
         }
       ]
     },
@@ -424,6 +526,7 @@
       "title": "Final Project: How It Scales",
       "section": "§1 Course Architecture",
       "subsection": [],
+      "owner": "learning-and-ai",
       "status": "Stable",
       "classification": "Design Standard",
       "applies_to": [
@@ -435,13 +538,128 @@
       ],
       "pipeline_links": [],
       "notion_url": "https://app.notion.com/p/36e0538d038380d5bd92f2c69d5994e0",
-      "notion_last_edited": "2026-07-10T14:52:17.800Z"
+      "notion_last_edited": "2026-07-10T14:52:17.800Z",
+      "checks": [
+        {
+          "level": "default",
+          "text": "Final project complexity scales with course level. Higher-level courses demand more independent decision-making, less scaffolding, and more authentic professional contexts.",
+          "method": "review",
+          "tags": [],
+          "notes": []
+        }
+      ],
+      "context": [
+        {
+          "text": "| Level | Complexity Expectation |\n|---|---|\n| 100 | Guided: Students follow templates and frameworks to complete a structured deliverable. They make meaningful choices within a constrained structure. |\n| 200 | Semi-independent: Students make choices within a defined structure to produce a simulated professional deliverable. Some students may choose from a set of provided options; others may choose their own. |\n| 300 | Independent: Students define their own problem and create a real, functional output. This may involve deployment, testing, or real-world applications. |\n| 400 | Capstone: Students produce professional work explicitly framed for employers. Projects include multi-component deliverables integrating skills from across the program. |",
+          "method": null,
+          "tags": []
+        }
+      ],
+      "recommended": [
+        {
+          "text": "be heavily scaffolded, possibly through the use of templates.",
+          "method": null,
+          "tags": [
+            "100"
+          ],
+          "group": "**100 — Guided.** In design and scope, the project should:"
+        },
+        {
+          "text": "be centered on a topic or issue that is as interesting as possible to the student; it does not have to be industry relevant.",
+          "method": null,
+          "tags": [
+            "100"
+          ],
+          "group": "**100 — Guided.** In design and scope, the project should:"
+        },
+        {
+          "text": "generate a portfolio piece that the student is proud of and excited to share with others.",
+          "method": null,
+          "tags": [
+            "100"
+          ],
+          "group": "**100 — Guided.** In design and scope, the project should:"
+        },
+        {
+          "text": "be scaffolded at the structure level, not the content level — stages and checkpoints are given, but the approach within each stage is the student's. Templates may be offered.",
+          "method": null,
+          "tags": [
+            "200"
+          ],
+          "group": "**200 — Semi-independent.** In design and scope, the project should:"
+        },
+        {
+          "text": "connect student interest to a professional context: a simulated professional deliverable (a brief, a client scenario, a real dataset). Industry relevance enters here.",
+          "method": null,
+          "tags": [
+            "200"
+          ],
+          "group": "**200 — Semi-independent.** In design and scope, the project should:"
+        },
+        {
+          "text": "generate a portfolio piece that reads as professional work — something the student shares and can explain the choices behind.",
+          "method": null,
+          "tags": [
+            "200"
+          ],
+          "group": "**200 — Semi-independent.** In design and scope, the project should:"
+        },
+        {
+          "text": "be minimally scaffolded — students define the problem and the approach; the feedback stages are the guardrails, rather than relying heavily on templates.",
+          "method": null,
+          "tags": [
+            "300"
+          ],
+          "group": "**300 — Independent.** In design and scope, the project should:"
+        },
+        {
+          "text": "be centered on a real problem with a real context or user — industry relevance is required, and the output should be functional: deployed, tested, or applied in the real world where feasible.",
+          "method": null,
+          "tags": [
+            "300"
+          ],
+          "group": "**300 — Independent.** In design and scope, the project should:"
+        },
+        {
+          "text": "generate a portfolio piece that holds up in an interview — the student can defend the decisions, not just present the artifact.",
+          "method": null,
+          "tags": [
+            "300"
+          ],
+          "group": "**300 — Independent.** In design and scope, the project should:"
+        },
+        {
+          "text": "carry no scaffolding beyond scope discipline: conservative and stretch versions defined up front, the MVP as the last pivot point. Structure comes from professional project management, not from the course.",
+          "method": null,
+          "tags": [
+            "400"
+          ],
+          "group": "**400 — Capstone.** In design and scope, the project should:"
+        },
+        {
+          "text": "be reverse-engineered from employment — scoped from the student's target roles and real job postings, demonstrating the competencies those employers ask for, integrating skills from across the program.",
+          "method": null,
+          "tags": [
+            "400"
+          ],
+          "group": "**400 — Capstone.** In design and scope, the project should:"
+        },
+        {
+          "text": "generate employer-facing proof: a multi-component portfolio piece the student uses in actual applications — \"I can do this job; here's the project that proves it.\"",
+          "method": null,
+          "tags": [
+            "400"
+          ],
+          "group": "**400 — Capstone.** In design and scope, the project should:"
+        }
+      ]
     },
     {
       "id": "final-project-milestones-and-feedback-cadence",
       "title": "Final Project Milestones and Feedback Cadence",
       "section": "§1 Course Architecture",
       "subsection": [],
+      "owner": "learning-and-ai",
       "status": "Stable",
       "classification": "Design Standard",
       "applies_to": [
@@ -455,13 +673,61 @@
       ],
       "pipeline_links": [],
       "notion_url": "https://app.notion.com/p/36e0538d0383807e8c2dddd10ea14191",
-      "notion_last_edited": "2026-07-09T21:29:07.205Z"
+      "notion_last_edited": "2026-07-09T21:29:07.205Z",
+      "checks": [
+        {
+          "level": "default",
+          "text": "At least four final-project touchpoints appear in the course plan: proposal (or equivalent early-stage submission), draft, final submission, and asynchronous fair.",
+          "method": "auto",
+          "tags": [],
+          "notes": []
+        },
+        {
+          "level": "default",
+          "text": "At least one unit separates any two stages that require feedback incorporation (e.g., proposal → draft, draft → final).",
+          "method": "auto",
+          "tags": [],
+          "notes": [
+            "The async fair may follow the final submission with less spacing."
+          ]
+        },
+        {
+          "level": "default",
+          "text": "In 8-week deployments, consecutive feedback-incorporating stages (especially draft → final) land in different calendar weeks.",
+          "method": "auto",
+          "tags": [
+            "8w"
+          ],
+          "notes": [
+            "One unit of spacing alone does not satisfy this."
+          ]
+        },
+        {
+          "level": "default",
+          "text": "Each stage after the first explicitly requires students to incorporate prior instructor feedback.",
+          "method": "review",
+          "tags": [],
+          "notes": [
+            "This is stated in the assignment instructions."
+          ]
+        },
+        {
+          "level": "default",
+          "text": "Point distribution increases across stages — earlier stages are worth fewer points than later stages.",
+          "method": "auto",
+          "tags": [],
+          "notes": []
+        }
+      ],
+      "context": [],
+      "recommended": []
     },
     {
       "id": "final-project-what-it-is",
       "title": "Final Project: What It Is",
       "section": "§1 Course Architecture",
       "subsection": [],
+      "owner": "learning-and-ai",
       "status": "Stable",
       "classification": "Design Standard",
       "applies_to": [
@@ -475,7 +741,48 @@
       ],
       "pipeline_links": [],
       "notion_url": "https://app.notion.com/p/36e0538d03838072ad6bd3eb6fb207e4",
-      "notion_last_edited": "2026-07-09T21:29:02.694Z"
+      "notion_last_edited": "2026-07-09T21:29:02.694Z",
+      "checks": [
+        {
+          "level": "default",
+          "text": "A final project exists with a rubric.",
+          "method": "auto",
+          "tags": [],
+          "notes": []
+        },
+        {
+          "level": "default",
+          "text": "The deliverable is tangible (e.g., document, design, code, presentation, campaign, prototype)",
+          "method": "review",
+          "tags": [],
+          "notes": []
+        },
+        {
+          "level": "default",
+          "text": "Two students following instructions correctly would not produce the same artifact.",
+          "method": "review",
+          "tags": [],
+          "notes": []
+        },
+        {
+          "level": "default",
+          "text": "Every PLO assigned to the course appears in at least one rubric criterion across the final project (criteria may be distributed across multiple project stages — e.g., draft rubric + final rubric).",
+          "method": "auto",
+          "tags": [],
+          "notes": []
+        },
+        {
+          "level": "default",
+          "text": "At least 3 CLOs appears in at least one rubric criterion across the final project.",
+          "method": "auto",
+          "tags": [],
+          "notes": [
+            "CLO coverage may be distributed across project stages (e.g., draft rubric + final rubric)."
+          ]
+        }
+      ],
+      "context": [],
+      "recommended": []
     },
     {
       "id": "format-variance-rubric-anchors",
@@ -591,7 +898,8 @@
         {
           "text": "Alt text is concise (typically under 150 characters);",
           "method": null,
-          "tags": []
+          "tags": [],
+          "group": null
         }
       ]
     },
@@ -620,6 +928,7 @@
       "title": "Learning Outcome Assessment Frequency",
       "section": "§1 Course Architecture",
       "subsection": [],
+      "owner": "academic-operations",
       "status": "Stable",
       "classification": "Compliance Requirement",
       "applies_to": [
@@ -633,7 +942,31 @@
       ],
       "pipeline_links": [],
       "notion_url": "https://app.notion.com/p/36e0538d038380b8b4f1e441ee7f9b49",
-      "notion_last_edited": "2026-07-09T21:29:27.410Z"
+      "notion_last_edited": "2026-07-09T21:29:27.410Z",
+      "checks": [
+        {
+          "level": "required",
+          "text": "Every PLO appears in the rubric of at least two graded assignments or project components.",
+          "method": "auto",
+          "tags": [],
+          "notes": []
+        },
+        {
+          "level": "required",
+          "text": "Every CLO appears in the rubric of at least two graded assignments or project components.",
+          "method": "auto",
+          "tags": [],
+          "notes": []
+        }
+      ],
+      "context": [
+        {
+          "text": "“Project components” includes individually-graded project stages (a graded draft counts as one touchpoint, a graded final submission as another).",
+          "method": null,
+          "tags": []
+        }
+      ],
+      "recommended": []
     },
     {
       "id": "lists",
@@ -770,6 +1103,7 @@
       "title": "Paid Materials Approval",
       "section": "§1 Course Architecture",
       "subsection": [],
+      "owner": "academic-operations",
       "status": "Stable",
       "classification": "Compliance Requirement",
       "applies_to": [
@@ -784,7 +1118,32 @@
       ],
       "pipeline_links": [],
       "notion_url": "https://app.notion.com/p/36e0538d03838031bbbae84f21d84c01",
-      "notion_last_edited": "2026-07-09T20:42:01.111Z"
+      "notion_last_edited": "2026-07-09T20:42:01.111Z",
+      "checks": [
+        {
+          "level": "required",
+          "text": "The course plan lists all required paid materials, or explicitly states \"None.”",
+          "method": "auto",
+          "tags": [],
+          "notes": []
+        },
+        {
+          "level": "required",
+          "text": "Every listed paid material was approved at least one semester before first run.",
+          "method": "review",
+          "tags": [],
+          "notes": []
+        },
+        {
+          "level": "required",
+          "text": "No paid material is added to the course during unit building.",
+          "method": "review",
+          "tags": [],
+          "notes": []
+        }
+      ],
+      "context": [],
+      "recommended": []
     },
     {
       "id": "pdf-accessibility",

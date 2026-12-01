@@ -2,6 +2,7 @@
 title: Final Project Milestones and Feedback Cadence
 section: §1 Course Architecture
 subsection: []
+owner: learning-and-ai
 status: Stable
 classification: Design Standard
 applies_to:
@@ -27,11 +28,14 @@ The underlying intent is about a week of calendar time between a draft and the n
 
 ## What compliance looks like
 
-- At least four final-project touchpoints appear in the course plan: proposal (or equivalent early-stage submission), draft, final submission, and asynchronous fair.
-- At least one unit separates any two stages that require feedback incorporation (e.g., proposal → draft, draft → final). The async fair may follow the final submission with less spacing.
-- In 8-week deployments, consecutive feedback-incorporating stages (especially draft → final) land in different calendar weeks. One unit of spacing alone does not satisfy this.
-- Each stage after the first explicitly requires students to incorporate prior instructor feedback. This is stated in the assignment instructions.
-- Point distribution increases across stages — earlier stages are worth fewer points than later stages.
+- **Default.** At least four final-project touchpoints appear in the course plan: proposal (or equivalent early-stage submission), draft, final submission, and asynchronous fair. {auto}
+- **Default.** At least one unit separates any two stages that require feedback incorporation (e.g., proposal → draft, draft → final). {auto}
+  - Note: The async fair may follow the final submission with less spacing.
+- **Default.** In 8-week deployments, consecutive feedback-incorporating stages (especially draft → final) land in different calendar weeks. {auto; 8w}
+  - Note: One unit of spacing alone does not satisfy this.
+- **Default.** Each stage after the first explicitly requires students to incorporate prior instructor feedback. {review}
+  - Note: This is stated in the assignment instructions.
+- **Default.** Point distribution increases across stages — earlier stages are worth fewer points than later stages. {auto}
 
 ## Cross-cuts
 

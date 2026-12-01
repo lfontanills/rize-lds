@@ -2,6 +2,7 @@
 title: Paid Materials Approval
 section: §1 Course Architecture
 subsection: []
+owner: academic-operations
 status: Stable
 classification: Compliance Requirement
 applies_to:
@@ -26,9 +27,9 @@ Students and partner colleges need time to procure materials without late-stage 
 
 ## What compliance looks like
 
-- The course plan lists all required paid materials, or explicitly states "None.”
-- Every listed paid material was approved at least one semester before first run.
-- No paid material is added to the course during unit building.
+- **Required.** The course plan lists all required paid materials, or explicitly states "None.” {auto}
+- **Required.** Every listed paid material was approved at least one semester before first run. {review}
+- **Required.** No paid material is added to the course during unit building. {review}
 
 ## Cross-cuts
 

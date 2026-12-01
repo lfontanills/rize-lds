@@ -2,6 +2,7 @@
 title: Backwards Design
 section: §1 Course Architecture
 subsection: []
+owner: learning-and-ai
 status: Stable
 classification: Design Standard
 applies_to:
@@ -26,8 +27,11 @@ Backwards design is the discipline that prevents a course from accumulating “n
 
 ## What compliance looks like
 
-- Every graded assignment in the course can answer the question: "what final-project skill (or subskill) does this build?”
-- The course plan shows a visible progression from foundational skills (early units), through application (middle units), to synthesis (final project).
+- **Default.** Every graded assignment in the course can answer the question: "what final-project skill (or subskill) does this build?” {review}
+- **Default.** The course plan shows a visible progression from foundational skills (early units), through application (middle units), to synthesis (final project). {review}
+
+## Recommended
+
 - Removing any single assignment would leave a visible gap in final-project preparation.
 
 ## Cross-cuts

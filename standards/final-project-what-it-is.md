@@ -2,6 +2,7 @@
 title: 'Final Project: What It Is'
 section: §1 Course Architecture
 subsection: []
+owner: learning-and-ai
 status: Stable
 classification: Design Standard
 applies_to:
@@ -27,11 +28,12 @@ Final-project outputs that depend on the individual student's research, choices,
 
 ## What compliance looks like
 
-- A final project exists with a rubric.
-- The deliverable is tangible (e.g., document, design, code, presentation, campaign, prototype)
-- Two students following instructions correctly would not produce the same artifact.
-- Every PLO assigned to the course appears in at least one rubric criterion across the final project (criteria may be distributed across multiple project stages — e.g., draft rubric + final rubric).
-- At least 3 CLOs appears in at least one rubric criterion across the final project. CLO coverage may be distributed across project stages (e.g., draft rubric + final rubric).
+- **Default.** A final project exists with a rubric. {auto}
+- **Default.** The deliverable is tangible (e.g., document, design, code, presentation, campaign, prototype) {review}
+- **Default.** Two students following instructions correctly would not produce the same artifact. {review}
+- **Default.** Every PLO assigned to the course appears in at least one rubric criterion across the final project (criteria may be distributed across multiple project stages — e.g., draft rubric + final rubric). {auto}
+- **Default.** At least 3 CLOs appears in at least one rubric criterion across the final project. {auto}
+  - Note: CLO coverage may be distributed across project stages (e.g., draft rubric + final rubric).
 
 ## Cross-cuts
 
