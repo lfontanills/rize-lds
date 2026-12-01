@@ -881,13 +881,6 @@
         },
         {
           "level": "default",
-          "text": "Grade points are back-loaded.",
-          "method": "review",
-          "tags": [],
-          "notes": []
-        },
-        {
-          "level": "default",
           "text": "The final project units are worth more than earlier assignments.",
           "method": "auto",
           "tags": [],
