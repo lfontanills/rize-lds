@@ -27,6 +27,6 @@ These come in later, at the cross-reference step.
 ## Plan
 
 1. **Port** the Notion Catalog. *(done)*
-2. **Structure**: one flat folder, organized by metadata, with generated views. *(in progress)*
+2. **Structure**: one flat folder, organized by metadata, with generated views. *(done)*
 3. **Architecture**: restructure so IDs can tell a rule from a best practice (Required vs Recommended).
 4. **Cross-reference** with other documentation (Pillars layer, Workbench, Kate's edits, July template, Psyque) and resolve conflicts.
