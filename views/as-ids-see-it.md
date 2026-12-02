@@ -206,17 +206,16 @@
 
 *Owner: Learning & AI · Status: Stable · Applies to: Pathways, Pillars · Governs: Unit*
 
-> Every unit provides the required resources necessary to complete the unit’s main assignment. Resources are tied to specific steps in the activity that uses them. Optional resources have a hard cap of two per unit and are limited to three cases (see *What Compliance Looks Like* below).
+> Every unit provides the required resources necessary to complete the unit’s main assignment. Resources are tied to specific steps in the activity that uses them. Optional resources have a hard cap of two per unit and are limited to two cases (see *What Compliance Looks Like* below).
 
 **Default**: do this unless you have a good reason; deviations go through Learning & AI.
 
 - The required resources, together with the assignment instructions, cover what students need to do the work successfully.
 - If material supports finishing the assignment, call it required. Save 'optional' for genuine extras. *(pathways only)*
-- Optional resources, when included, fall into one of three acceptable categories:
-  - **Cross-unit reference.** A resource required in a previous unit, supporting (but not required for) the current assignment.
+- Optional resources, when included, fall into one of two acceptable categories:
   - **Prerequisite refresher.** A concept from a prerequisite course students should already know but may need to revisit.
   - **Professional documentation.** Tools, references, or industry resources students should practice using beyond this course — API docs, professional style guides, citation guides.
-  - Optional resources outside these three categories are not used. No info-dump "10 More Articles" pages, no "Alternative Method for Step 3" parallels, no "Deeper Dive into X" tangents.
+  - Optional resources outside these two categories are not used. No info-dump "10 More Articles" pages, no "Alternative Method for Step 3" parallels, no "Deeper Dive into X" tangents.
 - Maximum two optional resources per unit. ⚙
 - Optional resources are clearly marked as optional. ⚙
 

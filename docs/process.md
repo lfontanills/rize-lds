@@ -89,12 +89,11 @@ Go one source at a time. Each pass ends in new tagged checks, flags, or "no chan
 **Done when** no flags are open and every addition traces to its source.
 
 **Progress:**
-- **Revision spec (Pathways Revision Ruleset) ✅ 2026-12-02**, except one open item (below). Fall 2026 data confirmed the revisions. Review doc: [Step 4 cross-reference: Pathways Revision Ruleset](https://claude.ai/artifact/FycKoEW8fvQeJxurC6pt3Z). Rulings: `sources/rulings/2026-12-02-revision-spec.md`; frozen source: `sources/revision-spec/id-revision-ruleset.md`.
+- **Revision spec (Pathways Revision Ruleset) ✅ 2026-12-02.** Fall 2026 data confirmed the revisions. Review doc: [Step 4 cross-reference: Pathways Revision Ruleset](https://claude.ai/artifact/FycKoEW8fvQeJxurC6pt3Z). Rulings: `sources/rulings/2026-12-02-revision-spec.md`; frozen source: `sources/revision-spec/id-revision-ruleset.md`.
   - Added for Pathways (Default, tagged `pathways`): Context under 200 words; the 1,000-word / 10-minute scaffolding trigger (External over Custom); one core + one secondary per unit and balanced weekly load (replaces Unit Activity Cap's old review check); exemplars for every final-project stage; "call it required, save 'optional' for genuine extras"; the multi-component final-project line on One Primary Deliverable.
   - Already covered, no change: Revisions 6, 7, 10. Unit overviews (Revision 1) dropped.
   - Five standards moved to Stable: Context Quality, External over Custom, Unit Activity Cap, Resource-Step Integration, Exemplars.
-  - **Open:** Resource Sufficiency's three optional categories: which survive Laura's "Save 'optional' for genuine extras" ruling.
-  - **To confirm:** the new Exemplars check wording, "Every final-project stage has an exemplar." (drafted by Claude).
+  - Resource Sufficiency's optional categories: Prerequisite refresher and Professional documentation stay; Cross-unit reference is cut.
 
 ### 5. Release
 
