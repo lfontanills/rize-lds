@@ -29,7 +29,8 @@
 | 2 | Structure | ✅ Done 2026-12-01 | — |
 | 3 | Architecture | ✅ Done 2026-12-02 | — |
 | 4 | Cross-reference | In progress (branch `step-4-pillars`, on top of `step-4-revision-spec`) | ~3–4 h |
-| 5 | Release | | ~1 h |
+| 5 | Course-type profiles | Added 2026-12-02 | ~1–2 h |
+| 6 | Release | | ~1 h |
 
 ### 1. Port ✅
 
@@ -100,12 +101,28 @@ Go one source at a time. Each pass ends in new tagged checks, flags, or "no chan
   - Review 1 ✅ LD-PIL-10, LD-PIL-15 (quizzes and exams): [review doc](https://claude.ai/artifact/17Tp9JVYC9cNNknEsH3Hbu).
   - Review 2 ✅ LD-PIL-17, LD-PIL-11 (peer review, career milestones): [review doc](https://claude.ai/artifact/TiVeZnFapE9zcubpbdy3NA). LD-PIL-17 dropped: "that standard shouldn't exist and was a mistake."
   - Review 3 ✅ LD-PIL-12, LD-PIL-14 (primary resource; exemplars, templates, quick-reference): [review doc](https://claude.ai/artifact/AqpafmzkqAy5E5GWwqzZUE). New standard Primary Instructional Resource; Exemplars and Templates extended to Pillars; quick-reference checks in Resource Sufficiency. LD-PIL-14's worked-example numbers wait in the mixed list.
-  - Triage ✅ [what looks random or overly specific](https://claude.ai/artifact/69WFUWWc6jv1KDptwRZR1Z). Dropped: LD-PIL-07A, 08, 13, 16, 21, LD-PIL-09's exam-primary part, WB-PSET-SIZE, WB-EXAM-POOL, Appendix B. Left: the mixed list (keep the rule, drop the numbers: LD-PIL-07, 09, 14, 18, 19, 20, WB-EXAM-CEILING) and the solid list (LD-PIL-02 to 06, 12). LD-GEN-01 to 03 and LD-PIL-01 go to a principles page at step 5.
+  - Triage ✅ [what looks random or overly specific](https://claude.ai/artifact/69WFUWWc6jv1KDptwRZR1Z). Dropped: LD-PIL-07A, 08, 13, 16, 21, LD-PIL-09's exam-primary part, WB-PSET-SIZE, WB-EXAM-POOL, Appendix B. Left: the mixed list (keep the rule, drop the numbers: LD-PIL-07, 09, 14, 18, 19, 20, WB-EXAM-CEILING) and the solid list (LD-PIL-02 to 06, 12). LD-GEN-01 to 03 and LD-PIL-01 go to a principles page at step 6 (Release).
   - Mixed and solid lists ✅ (Laura: "agree with suggestions on mixed and solid list, implement and move on"). New standards: Course Classification, Learning Outcomes, Act Structure, Problem Set Structure (all Interim, Pillars). Pillars checks added to Activity Mix, Unit Activity Cap, Exemplars, Exam Use; Context's 200-word cap now covers both programs; LO Assessment Frequency counts exams for Pillars exam-primary.
   - **To confirm:** four lines Claude drafted to drop the numbers: "Project-primary PLO: Create or Evaluate level.", "Exam-primary PLO: Apply level or higher.", "Each KLO is assessed by at least one auto-gradable exam question.", "Exam-primary courses: for each distinct question type in the exam, provide worked examples."; and Learning Outcomes' owner (Learning & AI or Ac Ops).
   - Background: Workbench's `standards/standards.md`: 22 LD-PIL standards, 3 LD-GEN principles, 3 Workbench rules, plus `dev/docs/pillars-port-conflicts.md`. One Catalog area at a time, as in step 3; each rule folds into a Catalog standard as `pillars`-tagged checks or becomes a new standard; Kate wins conflicts. This replaces source 1 above.
 
-### 5. Release
+### 5. Course-type profiles
+
+*Added 2026-12-02.* Laura: "right now the course template shit doesnt live...anywhere. I know it isn't strictly a standard but it does impact how IDs go and build courses."
+
+**Decides** where the non-rule guidance IDs build from lives: what each course type is for and what's fixed in it.
+
+**Plan:** a `course-types/` folder next to `standards/`, one file per type: Intro 100, Fun 200, Advanced Prereq, Advanced Elective; later Careers 200, Capstone 400, Pillars exam-primary, Pillars project-primary. Each profile holds:
+- what the course is for, plus its pedagogical and career goals;
+- the act map with each act's goal;
+- fixed components as pointers, never copies: the CM lineup (Universal Career Milestone Tracker), onboarding (Ac Ops' current guidance), the final-project level;
+- links to the standards that apply.
+
+Profiles carry no levels and no checks, so no one reads guidance as an audited rule. The viewer can show a type's profile above its filtered standards. Sources are already frozen in the repo: `sources/july-templates/` (the July generator's boilerplate and four generated plans) and `sources/kate-pillars/` (Kate's "fixed components at a glance").
+
+**Done when** each in-scope type has a profile Laura has read, every line traces to a source, and the viewer shows it.
+
+### 6. Release
 
 - Rewrite the README.
 - Remove the review aids (source tags, flags).
@@ -125,7 +142,7 @@ Items that came up early and belong to a later step:
 - **(Step 4)** Rob Lucas's 10/29 edits to the 300-level guidance docs. Drive shows no content change to compare; check Version history or ask Rob.
 - **(Step 4)** The AI Assignment rule and the list of items removed in F26: Ac Ops content, or a repo rule?
 - **(Step 4)** Kate's Pillars project-template conflict (C18), unverified.
-- **(Step 4, July template work)** The CM Tracker's owner.
+- **(Step 5, course-type profiles)** The CM Tracker's owner.
 - **(Step 4)** Problem Set Structure exists now (12/2, from LD-PIL-19). Right-Sized Rubric still says exam and problem-set standards are pending in the Standards Pipeline.
 - **(When Matt confirms)** Swap the placeholder object names for Psyque's exact document type names: a find-and-replace across `objects.yaml` and the standards' frontmatter.
 - **(Step 4)** The July act-map rationale says "Points concentrate late in the course by design," which conflicts with sunsetting "back-loaded" and "final project units are worth more."
@@ -143,11 +160,11 @@ Items that came up early and belong to a later step:
 - **(Step 4, Notion guidance pages)** Skill Mapping's workflow pointer to "Skill Mapping Guidance for IDs" was cut on 12/2.
 - **(Psyque pass)** How career milestones are built: universal docs placed by reference, never edited or copied, no due week, the same doc in 14W and 8W (LD-PIL-11's S27 update). Product's job; check whether Psyque enforces it.
 - **(Build Guides / Psyque pass)** Kate's "Configuring Honorlock for Exams" build guide; Practice Exam's "forthcoming" link points to it.
-- **(July template pass)** Kate's "fixed components at a glance (for F26 Pathways)": 1,000 points, act map, final-project stages and points, skills on rubric criteria.
+- **(Step 5, course-type profiles)** Kate's "fixed components at a glance (for F26 Pathways)": 1,000 points, act map, final-project stages and points, skills on rubric criteria.
 - **(Ask Kate)** "Need to update with updates Zak guidance" under §4 Grading & Rubrics in her doc: what it refers to.
 - **(Later)** Kate's idea: an AI-language standard or pattern.
-- **(Step 5)** A short principles page: LD-GEN-01 Online Skeptic, LD-GEN-02 Clarity > Relevance > Fun, LD-GEN-03 Every Action is Earned, LD-PIL-01 (Pillars student; Sequence test).
-- **(Step 5)** Rewrite the README.
+- **(Step 6)** A short principles page: LD-GEN-01 Online Skeptic, LD-GEN-02 Clarity > Relevance > Fun, LD-GEN-03 Every Action is Earned, LD-PIL-01 (Pillars student; Sequence test).
+- **(Step 6)** Rewrite the README.
 
 ## Housekeeping (for Claude)
 
