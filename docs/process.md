@@ -66,7 +66,7 @@ Options and reasoning: [Step 2: How to organize the standards](https://claude.ai
 4. Claude converts the rest mechanically. Laura checks levels and tags one area at a time.
 5. Build a viewer that IDs can filter by course type.
 
-**Progress:** pilot ✅; course plan ✅ (2026-12-01); unit ✅; assignment and discussion ✅; quiz/exam/problem set ✅ (2026-12-02). Next: resource, rubric, every page. Working rules from the reviews so far:
+**Progress:** pilot ✅; course plan ✅ (2026-12-01); unit ✅; assignment and discussion ✅; quiz/exam/problem set ✅; resource ✅; rubric ✅ (2026-12-02). Next: every page, then the viewer. Working rules from the reviews so far:
 - **Duplicates:** a check that repeats another standard becomes a cross-reference ("→ See …").
 - **No notes:** a note is folded into its check or cut, unless it's a cross-reference.
 - **Scope lines:** "Applies to…" lines are cut, because object tags cover them.
@@ -120,7 +120,11 @@ Items that came up early and belong to a later step:
   - Show Your Work's placement level (Required or Default), and its blank status.
   - Exam Use's "Exams sit in the Exams assignment group" level.
   - Both are marked "On hold" in their Open items.
+  - Build Guide format rules: resource page structure and template file formats. They were cut from Resource Page Consistency and Templates on 12/2.
 - **(Step 4)** Quiz Question Design's KLO/CLO sentence: fix with the Pillars layer.
+- **(Step 4, data review of the revision spec)** Criterion-Level LO Mapping and Outcome Alignment on Rubric Criteria: are the outcome-mapping checks Required, and who owns them (Engineering or Ac Ops)? Default and marked "On hold" until then.
+- **⏰ Reminder for Laura:** import the new skills model, then revisit Skill Mapping with Rubrics. Its checks stay Default, owned by Product, until then. Assignment Guidelines' "Key skills are named…" goes with it.
+- **(Step 4, Notion guidance pages)** Skill Mapping's workflow pointer to "Skill Mapping Guidance for IDs" was cut on 12/2.
 - **(Step 5)** Rewrite the README.
 
 ## Housekeeping (for Claude)
