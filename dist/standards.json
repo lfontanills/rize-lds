@@ -411,7 +411,7 @@
       "summary": "In a multi-criterion rubric, each criterion is mapped to the specific outcome(s) it assesses — not uniformly to all outcomes the activity covers.",
       "checks": [
         {
-          "level": "required",
+          "level": "default",
           "text": "Each rubric criterion lists the specific outcome(s) it assesses.",
           "method": "auto",
           "tags": [],
@@ -1509,14 +1509,14 @@
       "summary": "Learning outcome alignment lives on the assessment artifact that actually does the measuring. For portfolio/applied courses, that's the rubric: every PLO or CLO the activity assesses maps to one or more rubric criteria. For cert-exam-prep courses, that's the question: every exam or problem-set item maps to one or more KLOs (see §2 Quiz Question Design). Activity-level outcome alignment is not used as a fallback in either case.",
       "checks": [
         {
-          "level": "required",
+          "level": "default",
           "text": "**Project courses:** every PLO and every CLO the activity assesses appears on at least one rubric criterion.",
           "method": "auto",
           "tags": [],
           "notes": []
         },
         {
-          "level": "required",
+          "level": "default",
           "text": "**Cert-exam-prep courses:** every KLO the assessment covers appears on at least one question. Outcomes are not recorded at the activity level.",
           "method": "auto",
           "tags": [],

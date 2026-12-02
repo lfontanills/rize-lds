@@ -27,7 +27,7 @@ Criterion-level mapping makes the assessment architecture legible. Students can 
 
 ## What compliance looks like
 
-- **Required.** Each rubric criterion lists the specific outcome(s) it assesses. {auto}
+- **Default.** Each rubric criterion lists the specific outcome(s) it assesses. {auto}
 - **Default.** Outcomes appear on the criteria where they are genuinely being measured — not propagated to every criterion as a precaution. A reviewer can read a single criterion and identify which outcome(s) are being assessed there. {review}
 
 ## Cross-cuts
@@ -43,4 +43,4 @@ Criterion-level mapping makes the assessment architecture legible. Students can 
 
 # Open Item(s)
 
-None
+- On hold (Laura, 12/2): whether the outcome-mapping checks are Required (and who owns this standard) waits for the data review of the revision spec.

@@ -30,8 +30,8 @@ The artifact that does the assessing is where the alignment record needs to live
 
 ## What compliance looks like
 
-- **Required.** **Project courses:** every PLO and every CLO the activity assesses appears on at least one rubric criterion. {auto}
-- **Required.** **Cert-exam-prep courses:** every KLO the assessment covers appears on at least one question. Outcomes are not recorded at the activity level. {auto}
+- **Default.** **Project courses:** every PLO and every CLO the activity assesses appears on at least one rubric criterion. {auto}
+- **Default.** **Cert-exam-prep courses:** every KLO the assessment covers appears on at least one question. Outcomes are not recorded at the activity level. {auto}
 - **Default.** If an outcome doesn't fit cleanly into a criterion (portfolio) or a question (cert-prep), the rubric or question set is revised — the outcome is not orphaned at the activity level. {review}
 
 ## Cross-cuts
@@ -48,4 +48,4 @@ The artifact that does the assessing is where the alignment record needs to live
 
 # Open Item(s)
 
-None
+- On hold (Laura, 12/2): whether the outcome-mapping checks are Required (and who owns this standard) waits for the data review of the revision spec.

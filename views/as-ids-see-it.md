@@ -722,12 +722,9 @@
 
 > In a multi-criterion rubric, each criterion is mapped to the specific outcome(s) it assesses — not uniformly to all outcomes the activity covers.
 
-**Required**: every course does this.
-
-- Each rubric criterion lists the specific outcome(s) it assesses. ⚙
-
 **Default**: do this unless you have a good reason; deviations go through Learning & AI.
 
+- Each rubric criterion lists the specific outcome(s) it assesses. ⚙
 - Outcomes appear on the criteria where they are genuinely being measured — not propagated to every criterion as a precaution. A reviewer can read a single criterion and identify which outcome(s) are being assessed there.
 
 
@@ -753,13 +750,10 @@
 
 > Learning outcome alignment lives on the assessment artifact that actually does the measuring. For portfolio/applied courses, that's the rubric: every PLO or CLO the activity assesses maps to one or more rubric criteria. For cert-exam-prep courses, that's the question: every exam or problem-set item maps to one or more KLOs (see §2 Quiz Question Design). Activity-level outcome alignment is not used as a fallback in either case.
 
-**Required**: every course does this.
+**Default**: do this unless you have a good reason; deviations go through Learning & AI.
 
 - **Project courses:** every PLO and every CLO the activity assesses appears on at least one rubric criterion. ⚙
 - **Cert-exam-prep courses:** every KLO the assessment covers appears on at least one question. Outcomes are not recorded at the activity level. ⚙
-
-**Default**: do this unless you have a good reason; deviations go through Learning & AI.
-
 - If an outcome doesn't fit cleanly into a criterion (portfolio) or a question (cert-prep), the rubric or question set is revised — the outcome is not orphaned at the activity level.
 
 
