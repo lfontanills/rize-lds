@@ -66,7 +66,7 @@ Options and reasoning: [Step 2: How to organize the standards](https://claude.ai
 4. Claude converts the rest mechanically. Laura checks levels and tags one area at a time.
 5. Build a viewer that IDs can filter by course type.
 
-**Progress:** pilot ✅; course plan ✅ (2026-12-01); unit ✅; assignment and discussion ✅ (2026-12-02). Next: quiz/exam/problem set, then resource, rubric, every page. Working rules from the reviews so far:
+**Progress:** pilot ✅; course plan ✅ (2026-12-01); unit ✅; assignment and discussion ✅; quiz/exam/problem set ✅ (2026-12-02). Next: resource, rubric, every page. Working rules from the reviews so far:
 - **Duplicates:** a check that repeats another standard becomes a cross-reference ("→ See …").
 - **No notes:** a note is folded into its check or cut, unless it's a cross-reference.
 - **Scope lines:** "Applies to…" lines are cut, because object tags cover them.
@@ -116,6 +116,11 @@ Items that came up early and belong to a later step:
 - **(Step 4)** Activity Mix's "The course includes a final project": rewrite when Pillars folds in. Every course needs a final assessment, either an exam or a project.
 - **(Step 4)** Learning Outcome Assessment Frequency: the checks say "appears in the rubric", but Pillars courses can also assess outcomes through exams. Rework the checks, and drop the May 29 rubric-scale changelog.
 - **(Later, separate piece)** "Human / peer review" checks for student-eye judgments, such as Context Quality's "Why does this matter to me?" and Assignment Guidelines' Clarity / Utility / Fun tests. Recommended for now.
+- **(Laura checks Psyque, then step 4's Psyque pass)**
+  - Show Your Work's placement level (Required or Default), and its blank status.
+  - Exam Use's "Exams sit in the Exams assignment group" level.
+  - Both are marked "On hold" in their Open items.
+- **(Step 4)** Quiz Question Design's KLO/CLO sentence: fix with the Pillars layer.
 - **(Step 5)** Rewrite the README.
 
 ## Housekeeping (for Claude)
