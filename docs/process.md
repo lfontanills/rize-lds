@@ -27,8 +27,8 @@
 |---|---|---|---|
 | 1 | Port | ✅ Done 2026-11-30 | — |
 | 2 | Structure | ✅ Done 2026-12-01 | — |
-| 3 | Architecture | Next | ~3 h |
-| 4 | Cross-reference | | ~3–4 h |
+| 3 | Architecture | ✅ Done 2026-12-02 | — |
+| 4 | Cross-reference | Next | ~3–4 h |
 | 5 | Release | | ~1 h |
 
 ### 1. Port ✅
@@ -48,7 +48,9 @@ Options and reasoning: [Step 2: How to organize the standards](https://claude.ai
 3. **Permanent IDs:** file names (`turn-in-quality`), the same slugs Workbench already uses.
 4. **Notion's Subsection and Cross-cuts properties:** dropped in step 3, on 2026-12-02. Kept one theme, `ai-aware`.
 
-### 3. Architecture
+### 3. Architecture ✅
+
+**Result:** all 62 standards are labeled, and Laura signed off on 2026-12-02. The viewer is at https://claude.ai/artifact/FYVtuJ7xk6iMqCSrQ6zhQD (`dist/viewer.html`); the machine-readable version is `dist/standards.json`.
 
 **Decides** how an ID tells a rule from a best practice, and how they see only the standards for their course type. Only the Catalog standards are in scope.
 
@@ -66,7 +68,7 @@ Options and reasoning: [Step 2: How to organize the standards](https://claude.ai
 4. Claude converts the rest mechanically. Laura checks levels and tags one area at a time.
 5. Build a viewer that IDs can filter by course type.
 
-**Progress:** pilot ✅; course plan ✅ (2026-12-01); unit ✅; assignment and discussion ✅; quiz/exam/problem set ✅; resource ✅; rubric ✅; every page ✅ (2026-12-02). **All 62 converted:** 33 Required, 132 Default, 38 Recommended. Notion's Subsection and Cross-cuts properties were dropped; an `ai-aware` theme was kept. Next: the viewer. Working rules from the reviews so far:
+**Progress:** pilot ✅; course plan ✅ (2026-12-01); unit ✅; assignment and discussion ✅; quiz/exam/problem set ✅; resource ✅; rubric ✅; every page ✅ (2026-12-02). **All 62 converted:** 33 Required, 132 Default, 38 Recommended. Notion's Subsection and Cross-cuts properties were dropped; an `ai-aware` theme was kept. Viewer built and signed off. Working rules from the reviews so far:
 - **Duplicates:** a check that repeats another standard becomes a cross-reference ("→ See …").
 - **No notes:** a note is folded into its check or cut, unless it's a cross-reference.
 - **Scope lines:** "Applies to…" lines are cut, because object tags cover them.
