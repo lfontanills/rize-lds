@@ -249,6 +249,8 @@
 
 - A unit with more than two graded activities is flagged. ⚙
 - No non-onboarding unit contains more than two substantive graded activities. Unit 1 onboarding items (Academic Operations bundle) are counted separately from the cap. When a unit would otherwise need a third activity, the ID consolidates two items, moves one to an adjacent unit, or converts one to extra credit.
+- Cap a unit at one core graded item plus one secondary, ideally thematically related. *(pathways only)*
+- Balance by points and by distinct context-switches, not by feel — minimize within-week variance. *(pathways only)*
 
 
 # Assignment
@@ -327,6 +329,7 @@
 **Default**: do this unless you have a good reason; deviations go through Learning & AI.
 
 - Context answers "what am I doing, and why does it matter?" It does not teach, instruct, or list requirements.
+- Under 200 words telling students what they’re doing this week and why (orient + providing context to the task ahead). ⚙ + review *(pathways only)*
 
 **Recommended**: good practice, not checked.
 
@@ -652,6 +655,8 @@
 **Default**: do this unless you have a good reason; deviations go through Learning & AI.
 
 - External resources use the lightest treatment that works — navigation help is present where an unguided student would get lost, absent where the source speaks for itself.
+- Any resource over 1000 words or ~10 minutes of viewing needs some scaffolding on the resource page. ⚙ + review *(pathways only)*
+  - Exceptions: Content-team-made videos don’t currently have a good container for this, so skip for now.
 - Any custom resource meets at least one of the four conditions above (no suitable external; synthesis adds value; assignment alignment requires custom; quick-reference utility).
 
 **Recommended**: good practice, not checked.

@@ -29,6 +29,7 @@ Context is where the assignment connects to a professional scenario, the final p
 ## What compliance looks like
 
 - **Default.** Context answers "what am I doing, and why does it matter?" It does not teach, instruct, or list requirements. {review}
+- **Default.** Under 200 words telling students what they’re doing this week and why (orient + providing context to the task ahead). {auto; review; pathways}
 
 ## Recommended
 
@@ -44,4 +45,4 @@ Context is where the assignment connects to a professional scenario, the final p
 
 # Open Item(s)
 
-**From the F26 revision doc (Revision 3), pending fall data:** add a length discipline to compliance — Context is **under 200 words** telling students what they're doing this week and why (orient + provide context to the task ahead). Lets students understand "here's the scenario/scope of the problem I'm working within." Promote into *What compliance looks like* if the revision program confirms.
+None

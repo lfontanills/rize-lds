@@ -322,6 +322,15 @@
           "method": "review",
           "tags": [],
           "notes": []
+        },
+        {
+          "level": "default",
+          "text": "Under 200 words telling students what they’re doing this week and why (orient + providing context to the task ahead).",
+          "method": "auto+review",
+          "tags": [
+            "pathways"
+          ],
+          "notes": []
         }
       ],
       "context": [],
@@ -340,7 +349,7 @@
         }
       ],
       "why": "Context is where the assignment connects to a professional scenario, the final project, and the student's life outside the course. It is the assignment's motivational layer.",
-      "open_items": "**From the F26 revision doc (Revision 3), pending fall data:** add a length discipline to compliance — Context is **under 200 words** telling students what they're doing this week and why (orient + provide context to the task ahead). Lets students understand \"here's the scenario/scope of the problem I'm working within.\" Promote into *What compliance looks like* if the revision program confirms."
+      "open_items": ""
     },
     {
       "id": "course-structure",
@@ -823,6 +832,17 @@
         },
         {
           "level": "default",
+          "text": "Any resource over 1000 words or ~10 minutes of viewing needs some scaffolding on the resource page.",
+          "method": "auto+review",
+          "tags": [
+            "pathways"
+          ],
+          "notes": [
+            "Exceptions: Content-team-made videos don’t currently have a good container for this, so skip for now."
+          ]
+        },
+        {
+          "level": "default",
           "text": "Any custom resource meets at least one of the four conditions above (no suitable external; synthesis adds value; assignment alignment requires custom; quick-reference utility).",
           "method": "review",
           "tags": [],
@@ -845,7 +865,7 @@
         }
       ],
       "why": "Quality external sources are often better than ID-authored equivalents, and ID time is better spent on integration and scaffolding than on content creation. The treatment gradient is an effort discipline: every level up costs ID time that assignment design needs more. When evaluating candidate resources, test *clarity, relevance, reputability, density of information — in that order.* A clearer source from a less prestigious author beats a dense, authoritative one students can't follow.",
-      "open_items": "**From the F26 revision doc (Revision 5) + the resource linking & blocks test, pending fall data:** (1) the navigation-help trigger — any resource over **1000 words or ~10 minutes of viewing** needs orientation scaffolding (which sections to read, what to look for); content-team videos exempt for now (no good container). (2) *Where* that framing lives — resource page vs. inline in the step vs. a resource card — is in test; see [Resource linking & blocks](https://app.notion.com/p/3980538d03838136a67bd97490a2879e). Promote what the data confirms.\n\n*(Absorbed the retired Resource Tiers standard, 2026-07-09.)*"
+      "open_items": "**From the resource linking & blocks test, pending fall data:** *Where* navigation framing lives — resource page vs. inline in the step vs. a resource card — is in test; see [Resource linking & blocks](https://app.notion.com/p/3980538d03838136a67bd97490a2879e). Promote what the data confirms.\n\n*(Absorbed the retired Resource Tiers standard, 2026-07-09.)*"
     },
     {
       "id": "final-project-how-it-scales",
@@ -3124,12 +3144,30 @@
           "method": "review",
           "tags": [],
           "notes": []
+        },
+        {
+          "level": "default",
+          "text": "Cap a unit at one core graded item plus one secondary, ideally thematically related.",
+          "method": "review",
+          "tags": [
+            "pathways"
+          ],
+          "notes": []
+        },
+        {
+          "level": "default",
+          "text": "Balance by points and by distinct context-switches, not by feel — minimize within-week variance.",
+          "method": "review",
+          "tags": [
+            "pathways"
+          ],
+          "notes": []
         }
       ],
       "context": [],
       "recommended": [],
       "why": "Stacked units fragment student attention and inflate perceived workload. Two graded items let a unit carry a primary assignment plus a complementary quiz, discussion, or career milestone without too much context-switching. \n\nThe cap is an Operations request and a workload-discipline guardrail.",
-      "open_items": "**From the F26 revision doc (Revision 9), pending fall data:** sharpen the cap's shape and the check — cap a unit at **one core graded item plus one secondary**, ideally thematically related; balance by points and by distinct context-switches, not by feel — minimize within-week variance. Promote into the Standard/compliance if the revision program confirms."
+      "open_items": ""
     },
     {
       "id": "unit-naming",

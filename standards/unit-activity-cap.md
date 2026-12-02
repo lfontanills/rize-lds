@@ -32,6 +32,8 @@ The cap is an Operations request and a workload-discipline guardrail.
 
 - **Default.** A unit with more than two graded activities is flagged. {auto}
 - **Default.** No non-onboarding unit contains more than two substantive graded activities. Unit 1 onboarding items (Academic Operations bundle) are counted separately from the cap. When a unit would otherwise need a third activity, the ID consolidates two items, moves one to an adjacent unit, or converts one to extra credit. {review}
+- **Default.** Cap a unit at one core graded item plus one secondary, ideally thematically related. {review; pathways}
+- **Default.** Balance by points and by distinct context-switches, not by feel — minimize within-week variance. {review; pathways}
 
 ## See also
 
@@ -42,4 +44,4 @@ The cap is an Operations request and a workload-discipline guardrail.
 
 # Open Item(s)
 
-**From the F26 revision doc (Revision 9), pending fall data:** sharpen the cap's shape and the check — cap a unit at **one core graded item plus one secondary**, ideally thematically related; balance by points and by distinct context-switches, not by feel — minimize within-week variance. Promote into the Standard/compliance if the revision program confirms.
+None

@@ -27,6 +27,8 @@ Quality external sources are often better than ID-authored equivalents, and ID t
 ## What compliance looks like
 
 - **Default.** External resources use the lightest treatment that works — navigation help is present where an unguided student would get lost, absent where the source speaks for itself. {review}
+- **Default.** Any resource over 1000 words or ~10 minutes of viewing needs some scaffolding on the resource page. {auto; review; pathways}
+  - Exceptions: Content-team-made videos don’t currently have a good container for this, so skip for now.
 - **Default.** Any custom resource meets at least one of the four conditions above (no suitable external; synthesis adds value; assignment alignment requires custom; quick-reference utility). {review}
 
 ## Recommended
@@ -43,6 +45,6 @@ Quality external sources are often better than ID-authored equivalents, and ID t
 
 # Open Item(s)
 
-**From the F26 revision doc (Revision 5) + the resource linking & blocks test, pending fall data:** (1) the navigation-help trigger — any resource over **1000 words or ~10 minutes of viewing** needs orientation scaffolding (which sections to read, what to look for); content-team videos exempt for now (no good container). (2) *Where* that framing lives — resource page vs. inline in the step vs. a resource card — is in test; see [Resource linking & blocks](https://app.notion.com/p/3980538d03838136a67bd97490a2879e). Promote what the data confirms.
+**From the resource linking & blocks test, pending fall data:** *Where* navigation framing lives — resource page vs. inline in the step vs. a resource card — is in test; see [Resource linking & blocks](https://app.notion.com/p/3980538d03838136a67bd97490a2879e). Promote what the data confirms.
 
 *(Absorbed the retired Resource Tiers standard, 2026-07-09.)*
