@@ -2017,6 +2017,7 @@
       "status": null,
       "classification": "Design Standard",
       "applies_to": [
+        "Pathways",
         "Pillars"
       ],
       "cross_cuts": [],
@@ -2035,7 +2036,7 @@
           "notes": []
         },
         {
-          "level": "required",
+          "level": "default",
           "text": "SYW questions sit in the exam's final section(s); read in exam order, toggle states form one unbroken block of \"on\" ending at the last question.",
           "method": "auto",
           "tags": [],

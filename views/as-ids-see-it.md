@@ -500,15 +500,12 @@
 
 ## Show Your Work (Exams)
 
-*Owner: Learning & AI · Status: None · Applies to: Pillars · Governs: Exam*
-
-**Required**: every course does this.
-
-- SYW questions sit in the exam's final section(s); read in exam order, toggle states form one unbroken block of "on" ending at the last question. ⚙
+*Owner: Learning & AI · Status: None · Applies to: Pathways, Pillars · Governs: Exam*
 
 **Default**: do this unless you have a good reason; deviations go through Learning & AI.
 
 - Every prompt that says "show your work" has the toggle on — and every toggled question's prompt actually asks for work. ⚙ + review
+- SYW questions sit in the exam's final section(s); read in exam order, toggle states form one unbroken block of "on" ending at the last question. ⚙
 - No Work Submission / Upload Your Work sections, and no File Upload questions doing work-submission duty. ⚙
 
 

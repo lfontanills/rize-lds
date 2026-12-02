@@ -89,7 +89,7 @@ What applies to the thing you're building. A standard that governs more than one
 | [Exam Use](../standards/exam-use.md) | §2 | Interim | Pathways, Pillars |
 | [Practice Exam](../standards/practice-exam.md) | §2 | Interim | Pillars |
 | [Right-Sized Rubric](../standards/right-sized-rubric.md) | §4 | Stable | Pathways, Pillars |
-| [Show Your Work (Exams)](../standards/show-your-work-exams.md) | §2 | (blank) | Pillars |
+| [Show Your Work (Exams)](../standards/show-your-work-exams.md) | §2 | (blank) | Pathways, Pillars |
 | [Sizing Instructions](../standards/sizing-instructions.md) | §6 | Interim | Pathways, Pillars |
 
 ## Problem set (2)

@@ -7,6 +7,7 @@ owner: learning-and-ai
 status: null
 classification: Design Standard
 applies_to:
+- Pathways
 - Pillars
 cross_cuts: []
 applies_to_objects:
@@ -27,7 +28,7 @@ The toggle drives a dedicated work-capture screen in the exam UI. The platform r
 ## What compliance looks like
 
 - **Default.** Every prompt that says "show your work" has the toggle on — and every toggled question's prompt actually asks for work. {auto; review}
-- **Required.** SYW questions sit in the exam's final section(s); read in exam order, toggle states form one unbroken block of "on" ending at the last question. {auto}
+- **Default.** SYW questions sit in the exam's final section(s); read in exam order, toggle states form one unbroken block of "on" ending at the last question. {auto}
 - **Default.** No Work Submission / Upload Your Work sections, and no File Upload questions doing work-submission duty. {auto}
 
 ## Cross-cuts
@@ -43,5 +44,6 @@ The toggle drives a dedicated work-capture screen in the exam UI. The platform r
 
 # Open Item(s)
 
+- On hold (Laura, 12/2): the level of the placement check (Required or Default) and this standard's blank status wait until Laura checks Psyque's current state.
 - **Interim:** toggle verified in Rize Future only (reference build: CHEMY I); production rollout pending. Eleven published exams predate the toggle — prompts say "show your work" with no toggle — and need conversion.
 - The toggle currently removes the Question Type option entirely; if that platform behavior changes, revisit the "sole work-submission mechanism" language.

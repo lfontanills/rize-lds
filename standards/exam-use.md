@@ -45,4 +45,5 @@ No single-attempt quizzes, anywhere, in any product. See Quiz Policies.
 
 # Open Item(s)
 
+- On hold (Laura, 12/2): whether "Exams sit in the Exams assignment group" is Required (platform) or Default waits until Laura checks Psyque.
 - In Pillars, exam use is justified by field norms — the interim Pillars standards will make this concrete.

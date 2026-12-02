@@ -37,7 +37,7 @@
 | [Quiz Policies](standards/quiz-policies.md) | Stable | Design Standard | Pathways, Pillars |
 | [Quiz Question Design](standards/quiz-question-design.md) | Stable | Design Standard | Pathways, Pillars |
 | [Quiz Structure](standards/quiz-structure.md) | Stable | Design Standard | Pathways, Pillars |
-| [Show Your Work (Exams)](standards/show-your-work-exams.md) | (blank) | Design Standard | Pillars |
+| [Show Your Work (Exams)](standards/show-your-work-exams.md) | (blank) | Design Standard | Pathways, Pillars |
 | [Steps Quality](standards/steps-quality.md) | Under Evaluation | Design Standard | Pathways, Pillars |
 | [Three-Heading Structure](standards/three-heading-structure.md) | Stable | Design Standard | Pathways, Pillars |
 | [Turn In Quality](standards/turn-in-quality.md) | Under Evaluation | Design Standard | Pathways, Pillars |
