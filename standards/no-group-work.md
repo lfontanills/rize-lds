@@ -3,6 +3,7 @@ title: No Group Work
 section: §2 Activities & Assessments
 subsection:
 - Assignments
+owner: engineering
 status: Stable
 classification: Platform Requirement
 applies_to:
@@ -26,10 +27,12 @@ The platform does not support group assignments or shared submissions. The desig
 
 ## What compliance looks like
 
-- No assignment requires a shared deliverable.
-- No assignment's grade depends on another student's work or participation.
-- Peer review activities are graded as separate, low-stakes, effort-based tasks (see §4 Peer Review Grading).
-- If a course's pedagogical intent calls for collaborative work, structure it as parallel individual work with discussion or peer review touchpoints.
+- **Required.** No assignment requires a shared deliverable. {review}
+- **Required.** No assignment's grade depends on another student's work or participation. {review}
+
+Peer review activities are graded as separate, low-stakes, effort-based tasks (see §4 Peer Review Grading).
+
+If a course's pedagogical intent calls for collaborative work, structure it as parallel individual work with discussion or peer review touchpoints.
 
 ## Cross-cuts
 

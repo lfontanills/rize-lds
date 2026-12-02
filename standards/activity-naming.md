@@ -2,6 +2,7 @@
 title: Activity Naming
 section: §6 Formatting & Style
 subsection: []
+owner: learning-and-ai
 status: Stable
 classification: Design Standard
 applies_to:
@@ -29,10 +30,12 @@ Numbering prefixes like "Assignment 1" or "Quiz 4" repeat information the platfo
 
 ## What compliance looks like
 
-- Activity names describe the topic or task — *Creating a Dashboard*, *Final Project Proposal: Pitching Your Campaign*, *Stakeholder Pitch*.
-- No numbering prefixes — not *Assignment 1*, *Week 3 Discussion*, or *Quiz 4: Topics from Last Week*.
-- The convention applies equally to assignments, discussions, and quizzes.
-- Cross-references elsewhere in the course use the descriptive name in **bold** (see References in Course Content).
+- **Default.** Activity names describe the topic or task — *Creating a Dashboard*, *Final Project Proposal: Pitching Your Campaign*, *Stakeholder Pitch*. {review}
+- **Default.** No numbering prefixes — not *Assignment 1*, *Week 3 Discussion*, or *Quiz 4: Topics from Last Week*. {auto}
+
+The convention applies equally to assignments, discussions, and quizzes.
+
+Cross-references elsewhere in the course use the descriptive name in **bold** (see References in Course Content).
 
 ## Cross-cuts
 

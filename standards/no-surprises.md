@@ -2,6 +2,7 @@
 title: No Surprises
 section: §4 Grading & Rubrics
 subsection: []
+owner: learning-and-ai
 status: Stable
 classification: Design Standard
 applies_to:
@@ -29,8 +30,8 @@ Students should only be assessed on work the activity told them they'd be assess
 
 ## What compliance looks like
 
-- For every rubric criterion, a reviewer can point at the specific Step (or Steps) that direct students to produce the thing the criterion assesses.
-- For every learning outcome listed on the activity, a reviewer can point at the specific rubric criterion (or criteria) that assesses it.
+- **Default.** For every rubric criterion, a reviewer can point at the specific Step (or Steps) that direct students to produce the thing the criterion assesses. {review}
+- **Default.** For every learning outcome listed on the activity, a reviewer can point at the specific rubric criterion (or criteria) that assesses it. {auto}
 
 ## Cross-cuts
 

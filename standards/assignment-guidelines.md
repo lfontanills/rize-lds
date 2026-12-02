@@ -3,6 +3,7 @@ title: Assignment Guidelines
 section: §2 Activities & Assessments
 subsection:
 - Assignments
+owner: learning-and-ai
 status: Stable
 classification: Design Standard
 applies_to:
@@ -25,22 +26,30 @@ An engaging assignment is worthless if students can't tell what to do; a clear a
 
 ## What compliance looks like
 
-*Clarity: within 15 seconds, a student understands what they will do, why they will do it, and how they'll get a good grade.*
+- **Default.** Grading criteria are observable in the deliverable — what the rubric assesses is visible in what students produce. {review}
+- **Default.** The assignment maps to at least 1 CLO via the rubric (See §4) {auto}
+- **Default.** Key skills are named in the assignment so students can articulate what they're practicing. {review}
 
-- Deliverables are clearly defined (format, length, citations if required) and listed in Turn In.
-- The purpose is clearly described in Context.
-- Grading criteria are observable in the deliverable — what the rubric assesses is visible in what students produce.
-- Steps and rubric align — see §4 No Surprises.
+Deliverables are clearly defined (format, length, citations if required) and listed in Turn In. See Turn In Quality.
 
-*Utility: students can see how this assignment connects to the rest of the course and to professional work.*
+The purpose is clearly described in Context. See Context Quality.
 
-- The assignment maps to at least 1 CLO via the rubric (See §4)
+Steps and rubric align — see §4 No Surprises.
+
+## Recommended
+
+**Clarity**
+
+- within 15 seconds, a student understands what they will do, why they will do it, and how they'll get a good grade.
+**Utility**
+
+- students can see how this assignment connects to the rest of the course and to professional work.
 - The assignment simulates a real professional task; the deliverable is something a student could plausibly produce on the job.
 - The assignment references skills from prior units (calls back) or signals what later units will build on (calls forward), when that scaffolding is real.
-- Key skills are named in the assignment so students can articulate what they're practicing.
 
-*Fun: students feel excited and engaged with their assignments.*
+**Fun**
 
+- students feel excited and engaged with their assignments.
 - The assignment opens space for student choice — topic, audience, format, or scenario.
 - The work touches something real: a place the student knows, a person they can interview, a community problem, a tool they'll actually use.
 - The format varies meaningfully across the course (text, video, design, code, presentation). Not every assignment needs to be a written document.

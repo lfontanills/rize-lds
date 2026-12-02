@@ -3,6 +3,7 @@ title: Resource-Step Integration
 section: §3 Resources
 subsection:
 - Resource Construction
+owner: learning-and-ai
 status: Under Evaluation
 classification: Design Standard
 applies_to:
@@ -29,10 +30,11 @@ This rule prevents steps that point at resources that don’t exist (phantom ref
 
 ## What compliance looks like
 
-- Every required resource appears in the activity's Steps by descriptive name.
-- Every resource reference in Steps resolves to an actual resource on the unit page (or to a resource in another unit, referenced per Cross-Unit Resource Reuse).
-- A reviewer can read the activity's Steps and identify which resources support which step.
-- Required resources are reachable at the point of use: each is available before, or linked from, the step that references it. A resource is not stranded after the activity with no in-step pointer back to it.
+- **Default.** Every required resource appears in the activity's Steps by descriptive name. {auto; review}
+- **Default.** Every resource reference in Steps resolves to an actual resource on the unit page (or to a resource in another unit, referenced per Cross-Unit Resource Reuse). {auto}
+- **Default.** A reviewer can read the activity's Steps and identify which resources support which step. {review}
+- **Default.** Required resources are reachable at the point of use: each is available before, or linked from, the step that references it. {auto; review}
+  - Note: A resource is not stranded after the activity with no in-step pointer back to it.
 
 ## Cross-cuts
 

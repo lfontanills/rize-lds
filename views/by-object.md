@@ -50,7 +50,7 @@ What applies to the thing you're building. A standard that governs more than one
 | [Three-Heading Structure](../standards/three-heading-structure.md) | §2 | Stable | Pathways, Pillars |
 | [Turn In Quality](../standards/turn-in-quality.md) | §2 | Under Evaluation | Pathways, Pillars |
 
-## Discussion (8)
+## Discussion (9)
 
 *Discussions*
 
@@ -61,11 +61,12 @@ What applies to the thing you're building. A standard that governs more than one
 | [Discussion Guidelines](../standards/discussion-guidelines.md) | §2 | Stable | Pathways, Pillars |
 | [Discussion Responses](../standards/discussion-responses.md) | §2 | Stable | Pathways, Pillars |
 | [One Primary Deliverable Per Assignment](../standards/one-primary-deliverable-per-assignment.md) | §2 | Under Evaluation | Pathways, Pillars |
+| [Sizing Instructions](../standards/sizing-instructions.md) | §6 | Interim | Pathways, Pillars |
 | [Steps Quality](../standards/steps-quality.md) | §2 | Under Evaluation | Pathways, Pillars |
 | [Three-Heading Structure](../standards/three-heading-structure.md) | §2 | Stable | Pathways, Pillars |
 | [Turn In Quality](../standards/turn-in-quality.md) | §2 | Under Evaluation | Pathways, Pillars |
 
-## Quiz (5)
+## Quiz (6)
 
 *Quizzes (formative, auto-graded)*
 
@@ -76,8 +77,9 @@ What applies to the thing you're building. A standard that governs more than one
 | [Quiz Policies](../standards/quiz-policies.md) | §2 | Stable | Pathways, Pillars |
 | [Quiz Question Design](../standards/quiz-question-design.md) | §2 | Stable | Pathways, Pillars |
 | [Quiz Structure](../standards/quiz-structure.md) | §2 | Stable | Pathways, Pillars |
+| [Sizing Instructions](../standards/sizing-instructions.md) | §6 | Interim | Pathways, Pillars |
 
-## Exam (5)
+## Exam (6)
 
 *Exams and practice exams*
 
@@ -88,6 +90,7 @@ What applies to the thing you're building. A standard that governs more than one
 | [Practice Exam](../standards/practice-exam.md) | §2 | Interim | Pillars |
 | [Right-Sized Rubric](../standards/right-sized-rubric.md) | §4 | Stable | Pathways, Pillars |
 | [Show Your Work (Exams)](../standards/show-your-work-exams.md) | §2 | (blank) | Pillars |
+| [Sizing Instructions](../standards/sizing-instructions.md) | §6 | Interim | Pathways, Pillars |
 
 ## Problem set (2)
 
@@ -98,7 +101,7 @@ What applies to the thing you're building. A standard that governs more than one
 | [Activity Naming](../standards/activity-naming.md) | §6 | Stable | Pathways, Pillars |
 | [Right-Sized Rubric](../standards/right-sized-rubric.md) | §4 | Stable | Pathways, Pillars |
 
-## Resource (8)
+## Resource (9)
 
 *Resource pages and linked resources*
 
@@ -110,6 +113,7 @@ What applies to the thing you're building. A standard that governs more than one
 | [Resource Naming](../standards/resource-naming.md) | §6 | Stable | Pathways, Pillars |
 | [Resource Page Consistency](../standards/resource-page-consistency.md) | §3 | Stable | Pathways, Pillars |
 | [Resource-Step Integration](../standards/resource-step-integration.md) | §3 | Under Evaluation | Pathways |
+| [Sizing Instructions](../standards/sizing-instructions.md) | §6 | Interim | Pathways, Pillars |
 | [Source Citations](../standards/source-citations.md) | §3 | Stable | Pathways, Pillars |
 | [Templates](../standards/templates.md) | §3 | Stable | Pathways |
 

@@ -64,6 +64,7 @@
       "title": "Activity Naming",
       "section": "§6 Formatting & Style",
       "subsection": [],
+      "owner": "learning-and-ai",
       "status": "Stable",
       "classification": "Design Standard",
       "applies_to": [
@@ -80,7 +81,36 @@
       ],
       "pipeline_links": [],
       "notion_url": "https://app.notion.com/p/3720538d038380e08e06c41087503670",
-      "notion_last_edited": "2026-07-09T22:27:14.986Z"
+      "notion_last_edited": "2026-07-09T22:27:14.986Z",
+      "checks": [
+        {
+          "level": "default",
+          "text": "Activity names describe the topic or task — *Creating a Dashboard*, *Final Project Proposal: Pitching Your Campaign*, *Stakeholder Pitch*.",
+          "method": "review",
+          "tags": [],
+          "notes": []
+        },
+        {
+          "level": "default",
+          "text": "No numbering prefixes — not *Assignment 1*, *Week 3 Discussion*, or *Quiz 4: Topics from Last Week*.",
+          "method": "auto",
+          "tags": [],
+          "notes": []
+        }
+      ],
+      "context": [
+        {
+          "text": "The convention applies equally to assignments, discussions, and quizzes.",
+          "method": null,
+          "tags": []
+        },
+        {
+          "text": "Cross-references elsewhere in the course use the descriptive name in **bold** (see References in Course Content).",
+          "method": null,
+          "tags": []
+        }
+      ],
+      "recommended": []
     },
     {
       "id": "assignment-guidelines",
@@ -89,6 +119,7 @@
       "subsection": [
         "Assignments"
       ],
+      "owner": "learning-and-ai",
       "status": "Stable",
       "classification": "Design Standard",
       "applies_to": [
@@ -100,7 +131,97 @@
       ],
       "pipeline_links": [],
       "notion_url": "https://app.notion.com/p/36e0538d038380a7b394cb73a50a230d",
-      "notion_last_edited": "2026-07-09T21:32:29.722Z"
+      "notion_last_edited": "2026-07-09T21:32:29.722Z",
+      "checks": [
+        {
+          "level": "default",
+          "text": "Grading criteria are observable in the deliverable — what the rubric assesses is visible in what students produce.",
+          "method": "review",
+          "tags": [],
+          "notes": []
+        },
+        {
+          "level": "default",
+          "text": "The assignment maps to at least 1 CLO via the rubric (See §4)",
+          "method": "auto",
+          "tags": [],
+          "notes": []
+        },
+        {
+          "level": "default",
+          "text": "Key skills are named in the assignment so students can articulate what they're practicing.",
+          "method": "review",
+          "tags": [],
+          "notes": []
+        }
+      ],
+      "context": [
+        {
+          "text": "Deliverables are clearly defined (format, length, citations if required) and listed in Turn In. See Turn In Quality.",
+          "method": null,
+          "tags": []
+        },
+        {
+          "text": "The purpose is clearly described in Context. See Context Quality.",
+          "method": null,
+          "tags": []
+        },
+        {
+          "text": "Steps and rubric align — see §4 No Surprises.",
+          "method": null,
+          "tags": []
+        }
+      ],
+      "recommended": [
+        {
+          "text": "within 15 seconds, a student understands what they will do, why they will do it, and how they'll get a good grade.",
+          "method": null,
+          "tags": [],
+          "group": "**Clarity**"
+        },
+        {
+          "text": "students can see how this assignment connects to the rest of the course and to professional work.",
+          "method": null,
+          "tags": [],
+          "group": "**Utility**"
+        },
+        {
+          "text": "The assignment simulates a real professional task; the deliverable is something a student could plausibly produce on the job.",
+          "method": null,
+          "tags": [],
+          "group": "**Utility**"
+        },
+        {
+          "text": "The assignment references skills from prior units (calls back) or signals what later units will build on (calls forward), when that scaffolding is real.",
+          "method": null,
+          "tags": [],
+          "group": "**Utility**"
+        },
+        {
+          "text": "students feel excited and engaged with their assignments.",
+          "method": null,
+          "tags": [],
+          "group": "**Fun**"
+        },
+        {
+          "text": "The assignment opens space for student choice — topic, audience, format, or scenario.",
+          "method": null,
+          "tags": [],
+          "group": "**Fun**"
+        },
+        {
+          "text": "The work touches something real: a place the student knows, a person they can interview, a community problem, a tool they'll actually use.",
+          "method": null,
+          "tags": [],
+          "group": "**Fun**"
+        },
+        {
+          "text": "The format varies meaningfully across the course (text, video, design, code, presentation). Not every assignment needs to be a written document.",
+          "method": null,
+          "tags": [],
+          "group": "**Fun**"
+        }
+      ]
     },
     {
       "id": "assignment-submission-limits",
@@ -109,6 +230,7 @@
       "subsection": [
         "Assignments"
       ],
+      "owner": "engineering",
       "status": "Stable",
       "classification": "Platform Requirement",
       "applies_to": [
@@ -121,7 +243,21 @@
       ],
       "pipeline_links": [],
       "notion_url": "https://app.notion.com/p/3720538d038381b0a62def2f34ddc0cb",
-      "notion_last_edited": "2026-07-09T21:33:09.294Z"
+      "notion_last_edited": "2026-07-09T21:33:09.294Z",
+      "checks": [
+        {
+          "level": "required",
+          "text": "No assignment requires students to submit more than one link.",
+          "method": "auto",
+          "tags": [],
+          "notes": [
+            "When the work spans multiple URLs, students collect them in a single uploaded document, or submit files directly.",
+            "Multiple file uploads are used freely where the deliverable is naturally multi-file."
+          ]
+        }
+      ],
+      "context": [],
+      "recommended": []
     },
     {
       "id": "backwards-design",
@@ -382,6 +518,7 @@
       "subsection": [
         "Discussions"
       ],
+      "owner": "learning-and-ai",
       "status": "Stable",
       "classification": "Design Standard",
       "applies_to": [
@@ -394,7 +531,32 @@
       ],
       "pipeline_links": [],
       "notion_url": "https://app.notion.com/p/36e0538d038380a4ba46e0184e42e0da",
-      "notion_last_edited": "2026-07-09T21:30:14.382Z"
+      "notion_last_edited": "2026-07-09T21:30:14.382Z",
+      "checks": [
+        {
+          "level": "default",
+          "text": "Turn In states explicitly whether responses are required, optional, or not expected.",
+          "method": "review",
+          "tags": [],
+          "notes": []
+        },
+        {
+          "level": "default",
+          "text": "If responses are required, the rationale is a peer-review use case (or documented exception).",
+          "method": "review",
+          "tags": [],
+          "notes": []
+        },
+        {
+          "level": "default",
+          "text": "Response prompts are specific to the discussion's purpose, not generic (\"respond to two peers\" alone is not a prompt).",
+          "method": "review",
+          "tags": [],
+          "notes": []
+        }
+      ],
+      "context": [],
+      "recommended": []
     },
     {
       "id": "emphasis-as-semantic",
@@ -988,6 +1150,7 @@
       "subsection": [
         "Assignments"
       ],
+      "owner": "engineering",
       "status": "Stable",
       "classification": "Platform Requirement",
       "applies_to": [
@@ -1000,13 +1163,43 @@
       ],
       "pipeline_links": [],
       "notion_url": "https://app.notion.com/p/36e0538d0383800cba49ee7d3878a2ce",
-      "notion_last_edited": "2026-07-09T21:30:16.438Z"
+      "notion_last_edited": "2026-07-09T21:30:16.438Z",
+      "checks": [
+        {
+          "level": "required",
+          "text": "No assignment requires a shared deliverable.",
+          "method": "review",
+          "tags": [],
+          "notes": []
+        },
+        {
+          "level": "required",
+          "text": "No assignment's grade depends on another student's work or participation.",
+          "method": "review",
+          "tags": [],
+          "notes": []
+        }
+      ],
+      "context": [
+        {
+          "text": "Peer review activities are graded as separate, low-stakes, effort-based tasks (see §4 Peer Review Grading).",
+          "method": null,
+          "tags": []
+        },
+        {
+          "text": "If a course's pedagogical intent calls for collaborative work, structure it as parallel individual work with discussion or peer review touchpoints.",
+          "method": null,
+          "tags": []
+        }
+      ],
+      "recommended": []
     },
     {
       "id": "no-surprises",
       "title": "No Surprises",
       "section": "§4 Grading & Rubrics",
       "subsection": [],
+      "owner": "learning-and-ai",
       "status": "Stable",
       "classification": "Design Standard",
       "applies_to": [
@@ -1020,7 +1213,25 @@
       ],
       "pipeline_links": [],
       "notion_url": "https://app.notion.com/p/36f0538d038380358366cf85f08f2f89",
-      "notion_last_edited": "2026-07-09T22:01:23.715Z"
+      "notion_last_edited": "2026-07-09T22:01:23.715Z",
+      "checks": [
+        {
+          "level": "default",
+          "text": "For every rubric criterion, a reviewer can point at the specific Step (or Steps) that direct students to produce the thing the criterion assesses.",
+          "method": "review",
+          "tags": [],
+          "notes": []
+        },
+        {
+          "level": "default",
+          "text": "For every learning outcome listed on the activity, a reviewer can point at the specific rubric criterion (or criteria) that assesses it.",
+          "method": "auto",
+          "tags": [],
+          "notes": []
+        }
+      ],
+      "context": [],
+      "recommended": []
     },
     {
       "id": "onboarding-unit",
@@ -1069,6 +1280,7 @@
         "Assignments",
         "Discussions"
       ],
+      "owner": "learning-and-ai",
       "status": "Under Evaluation",
       "classification": "Design Standard",
       "applies_to": [
@@ -1084,7 +1296,32 @@
         "https://app.notion.com/p/3980538d03838184b372fa3082b39f63"
       ],
       "notion_url": "https://app.notion.com/p/36e0538d0383801a9d95de9e58d4d20e",
-      "notion_last_edited": "2026-07-09T21:30:19.028Z"
+      "notion_last_edited": "2026-07-09T21:30:19.028Z",
+      "checks": [
+        {
+          "level": "default",
+          "text": "Turn In names a single primary deliverable.",
+          "method": "review",
+          "tags": [],
+          "notes": []
+        },
+        {
+          "level": "default",
+          "text": "If the assignment produces supporting artifacts (a research log, an outline, evidence files), those are listed as Steps, not as separate Turn Ins.",
+          "method": "review",
+          "tags": [],
+          "notes": []
+        },
+        {
+          "level": "default",
+          "text": "If the assignment genuinely requires multiple equally-weighted deliverables, it is split into separate assignments with separate Turn Ins and rubrics.",
+          "method": "review",
+          "tags": [],
+          "notes": []
+        }
+      ],
+      "context": [],
+      "recommended": []
     },
     {
       "id": "outcome-alignment-on-rubric-criteria",
@@ -1461,6 +1698,7 @@
       "subsection": [
         "Resource Construction"
       ],
+      "owner": "learning-and-ai",
       "status": "Under Evaluation",
       "classification": "Design Standard",
       "applies_to": [
@@ -1478,7 +1716,41 @@
         "https://app.notion.com/p/3980538d03838136a67bd97490a2879e"
       ],
       "notion_url": "https://app.notion.com/p/36f0538d03838024b6e7fc91465a185b",
-      "notion_last_edited": "2026-07-09T21:50:44.348Z"
+      "notion_last_edited": "2026-07-09T21:50:44.348Z",
+      "checks": [
+        {
+          "level": "default",
+          "text": "Every required resource appears in the activity's Steps by descriptive name.",
+          "method": "auto+review",
+          "tags": [],
+          "notes": []
+        },
+        {
+          "level": "default",
+          "text": "Every resource reference in Steps resolves to an actual resource on the unit page (or to a resource in another unit, referenced per Cross-Unit Resource Reuse).",
+          "method": "auto",
+          "tags": [],
+          "notes": []
+        },
+        {
+          "level": "default",
+          "text": "A reviewer can read the activity's Steps and identify which resources support which step.",
+          "method": "review",
+          "tags": [],
+          "notes": []
+        },
+        {
+          "level": "default",
+          "text": "Required resources are reachable at the point of use: each is available before, or linked from, the step that references it.",
+          "method": "auto+review",
+          "tags": [],
+          "notes": [
+            "A resource is not stranded after the activity with no in-step pointer back to it."
+          ]
+        }
+      ],
+      "context": [],
+      "recommended": []
     },
     {
       "id": "resource-sufficiency",
@@ -1698,6 +1970,7 @@
       "title": "Sizing Instructions",
       "section": "§6 Formatting & Style",
       "subsection": [],
+      "owner": "learning-and-ai",
       "status": "Interim",
       "classification": "Design Standard",
       "applies_to": [
@@ -1706,11 +1979,34 @@
       ],
       "cross_cuts": [],
       "applies_to_objects": [
-        "assignment"
+        "assignment",
+        "discussion",
+        "quiz",
+        "exam",
+        "resource"
       ],
       "pipeline_links": [],
       "notion_url": "https://app.notion.com/p/3ad0538d038381dd99cffb13a34487ce",
-      "notion_last_edited": "2026-07-30T14:59:39.336Z"
+      "notion_last_edited": "2026-07-30T14:59:39.336Z",
+      "checks": [
+        {
+          "level": "default",
+          "text": "Every word, sentence, paragraph, or item count in student copy has both a lower and an upper bound.",
+          "method": "auto",
+          "tags": [],
+          "notes": [
+            "\"At least N,\" \"a minimum of,\" and \"N or more\" do not appear in student-facing sizing language."
+          ]
+        }
+      ],
+      "context": [
+        {
+          "text": "Applies to assignment instructions, discussion prompts, quiz/exam free-response guidance, and resource-page tasks.",
+          "method": null,
+          "tags": []
+        }
+      ],
+      "recommended": []
     },
     {
       "id": "skill-mapping-with-rubrics",
@@ -1761,6 +2057,7 @@
         "Assignments",
         "Discussions"
       ],
+      "owner": "learning-and-ai",
       "status": "Under Evaluation",
       "classification": "Design Standard",
       "applies_to": [
@@ -1780,7 +2077,49 @@
         "https://app.notion.com/p/3980538d03838136a67bd97490a2879e"
       ],
       "notion_url": "https://app.notion.com/p/36e0538d0383806aa942f31320e83e30",
-      "notion_last_edited": "2026-07-09T23:21:45.602Z"
+      "notion_last_edited": "2026-07-09T23:21:45.602Z",
+      "checks": [
+        {
+          "level": "default",
+          "text": "Every step has a short, descriptive title that names the action.",
+          "method": "auto+review",
+          "tags": [],
+          "notes": []
+        },
+        {
+          "level": "default",
+          "text": "Every step directs students to do something specific and advance toward the deliverable.",
+          "method": "review",
+          "tags": [],
+          "notes": []
+        },
+        {
+          "level": "default",
+          "text": "No teaching paragraphs in step descriptions.",
+          "method": "review",
+          "tags": [],
+          "notes": [
+            "Definitions, explanations, and conceptual background belong in resources."
+          ]
+        },
+        {
+          "level": "default",
+          "text": "No step contains multiple distinct actions (\"Research three frameworks, evaluate each against your problem, and write a memo recommending one\" → three steps, not one).",
+          "method": "review",
+          "tags": [],
+          "notes": [
+            "Hidden sub-tasks are decomposed so students can gauge scope before starting. *(Absorbed from the retired Scope Transparency standard, 2026-07-09.)*"
+          ]
+        }
+      ],
+      "context": [
+        {
+          "text": "Every required resource is referenced in at least one step, by descriptive name. See Resource-Step Integration.",
+          "method": null,
+          "tags": []
+        }
+      ],
+      "recommended": []
     },
     {
       "id": "table-accessibility",
@@ -1830,6 +2169,7 @@
         "Assignments",
         "Discussions"
       ],
+      "owner": "learning-and-ai",
       "status": "Stable",
       "classification": "Design Standard",
       "applies_to": [
@@ -1846,7 +2186,24 @@
       ],
       "pipeline_links": [],
       "notion_url": "https://app.notion.com/p/36e0538d0383803e81f0f50d2e873532",
-      "notion_last_edited": "2026-07-09T21:30:58.594Z"
+      "notion_last_edited": "2026-07-09T21:30:58.594Z",
+      "checks": [
+        {
+          "level": "default",
+          "text": "All three sections appear in every assignment and every discussion, in the order above.",
+          "method": "auto",
+          "tags": [],
+          "notes": []
+        }
+      ],
+      "context": [
+        {
+          "text": "Turn In, Context, and Steps each hold only the content their own standard specifies — see Turn In Quality, Context Quality, Steps Quality.",
+          "method": null,
+          "tags": []
+        }
+      ],
+      "recommended": []
     },
     {
       "id": "total-points",
@@ -1895,6 +2252,7 @@
         "Assignments",
         "Discussions"
       ],
+      "owner": "learning-and-ai",
       "status": "Under Evaluation",
       "classification": "Design Standard",
       "applies_to": [
@@ -1912,7 +2270,40 @@
         "https://app.notion.com/p/36e0538d0383803f942ccf278d81fa56"
       ],
       "notion_url": "https://app.notion.com/p/36e0538d038380a8a6bcc67fd0385f5a",
-      "notion_last_edited": "2026-07-09T23:22:35.184Z"
+      "notion_last_edited": "2026-07-09T23:22:35.184Z",
+      "checks": [
+        {
+          "level": "default",
+          "text": "Every deliverable is listed by name, with format (document, slide deck, video, link) and length or count where applicable (word count, page count, slide count, time).",
+          "method": "auto+review",
+          "tags": [],
+          "notes": []
+        },
+        {
+          "level": "default",
+          "text": "Discussions: Turn In specifies the initial post length and whether responses are required (and how many, if so).",
+          "method": "auto+review",
+          "tags": [],
+          "notes": []
+        },
+        {
+          "level": "default",
+          "text": "No restatement of Steps.",
+          "method": "review",
+          "tags": [],
+          "notes": [
+            "If a Step says \"compare three frameworks,\" Turn In says \"1 comparison document, 2–3 pages\" — not \"three frameworks compared.”"
+          ]
+        }
+      ],
+      "context": [
+        {
+          "text": "One primary deliverable per assignment (see One Primary Deliverable).",
+          "method": null,
+          "tags": []
+        }
+      ],
+      "recommended": []
     },
     {
       "id": "unit-activity-cap",
