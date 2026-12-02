@@ -31,6 +31,9 @@ notion_last_edited: '2026-07-09T21:51:23.913Z'
   - **Prerequisite refresher.** A concept from a prerequisite course students should already know but may need to revisit.
   - **Professional documentation.** Tools, references, or industry resources students should practice using beyond this course — API docs, professional style guides, citation guides.
   - Optional resources outside these two categories are not used. No info-dump "10 More Articles" pages, no "Alternative Method for Step 3" parallels, no "Deeper Dive into X" tangents.
+- **Default.** Quick-reference resources are required in units introducing complex new concepts. {review; pillars}
+  - Format: key terms glossary, concept overview, or formula reference page.
+- **Default.** Quick-reference resources: placed first in the unit, before other resources and problem sets. {auto; pillars}
 - **Default.** Maximum two optional resources per unit. {auto}
 - **Default.** Optional resources are clearly marked as optional. {auto}
 

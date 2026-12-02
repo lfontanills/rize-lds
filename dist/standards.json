@@ -1,5 +1,5 @@
 {
-  "count": 63,
+  "count": 64,
   "standards": [
     {
       "id": "activity-mix",
@@ -811,7 +811,8 @@
       "status": "Stable",
       "classification": "Design Standard",
       "applies_to": [
-        "Pathways"
+        "Pathways",
+        "Pillars"
       ],
       "applies_to_objects": [
         "resource"
@@ -827,9 +828,7 @@
           "level": "default",
           "text": "Every final-project stage has an exemplar.",
           "method": "review",
-          "tags": [
-            "pathways"
-          ],
+          "tags": [],
           "notes": []
         },
         {
@@ -2117,6 +2116,37 @@
       "open_items": "- Unit 11 assumes the 14-week schedule; Pillars has no 8-week schedule yet."
     },
     {
+      "id": "primary-instructional-resource",
+      "title": "Primary Instructional Resource",
+      "section": "§1 Course Architecture",
+      "owner": "learning-and-ai",
+      "status": "Interim",
+      "classification": "Design Standard",
+      "applies_to": [
+        "Pillars"
+      ],
+      "applies_to_objects": [
+        "course-plan"
+      ],
+      "source": "Workbench Pillars layer, LD-PIL-12 (sources/workbench/standards.md); not in Notion",
+      "summary": "Before unit build begins, the ID and PC must identify a primary instructional resource — a textbook, OER, or video series — and map it to the course topic sequence. This is a course plan stage requirement, not a unit build decision.",
+      "checks": [
+        {
+          "level": "default",
+          "text": "Before unit build begins, the ID and PC must identify a primary instructional resource — a textbook, OER, or video series — and map it to the course topic sequence.",
+          "method": "review",
+          "tags": [
+            "pillars"
+          ],
+          "notes": []
+        }
+      ],
+      "context": [],
+      "recommended": [],
+      "why": "You cannot scaffold problem sets, design exam coverage, or sequence assignments without knowing what students are learning from.",
+      "open_items": ""
+    },
+    {
       "id": "quiz-policies",
       "title": "Quiz Policies",
       "section": "§2 Activities & Assessments",
@@ -2622,6 +2652,26 @@
             "**Professional documentation.** Tools, references, or industry resources students should practice using beyond this course — API docs, professional style guides, citation guides.",
             "Optional resources outside these two categories are not used. No info-dump \"10 More Articles\" pages, no \"Alternative Method for Step 3\" parallels, no \"Deeper Dive into X\" tangents."
           ]
+        },
+        {
+          "level": "default",
+          "text": "Quick-reference resources are required in units introducing complex new concepts.",
+          "method": "review",
+          "tags": [
+            "pillars"
+          ],
+          "notes": [
+            "Format: key terms glossary, concept overview, or formula reference page."
+          ]
+        },
+        {
+          "level": "default",
+          "text": "Quick-reference resources: placed first in the unit, before other resources and problem sets.",
+          "method": "auto",
+          "tags": [
+            "pillars"
+          ],
+          "notes": []
         },
         {
           "level": "default",
@@ -3157,7 +3207,8 @@
       "status": "Stable",
       "classification": "Design Standard",
       "applies_to": [
-        "Pathways"
+        "Pathways",
+        "Pillars"
       ],
       "applies_to_objects": [
         "resource"

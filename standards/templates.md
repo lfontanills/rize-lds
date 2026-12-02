@@ -6,6 +6,7 @@ status: Stable
 classification: Design Standard
 applies_to:
 - Pathways
+- Pillars
 applies_to_objects:
 - resource
 pipeline_links: []

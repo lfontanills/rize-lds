@@ -6,6 +6,7 @@ status: Stable
 classification: Design Standard
 applies_to:
 - Pathways
+- Pillars
 applies_to_objects:
 - resource
 pipeline_links:
@@ -31,7 +32,7 @@ An annotated exemplar is a teaching artifact that lets students calibrate their 
 
 ## What compliance looks like
 
-- **Default.** Every final-project stage has an exemplar. {review; pathways}
+- **Default.** Every final-project stage has an exemplar. {review}
 - **Default.** The exemplar represents A-level work (>93% on rubric, or equivalent). {review}
 - **Default.** Annotation is present, calibrated to the sub-type — full annotation for Parallel Exemplars; brief framing and key-feature callouts for Process Walkthroughs. {auto; review}
 - **Default.** When the exemplar uses a different scenario, brand, or case study than the student's assignment, a scenario-gap note explains the difference so students don't copy surface details. {review}
