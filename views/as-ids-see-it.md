@@ -358,7 +358,7 @@
 
 ## Resource-Step Integration
 
-*Owner: Learning & AI · Status: Under Evaluation ⚑ · Applies to: Pathways · Governs: Assignment, Resource*
+*Owner: Learning & AI · Status: Under Evaluation ⚑ · Applies to: Pathways, Pillars · Governs: Assignment, Resource*
 
 **Default**: do this unless you have a good reason; deviations go through Learning & AI.
 

@@ -44,7 +44,7 @@ What applies to the thing you're building. A standard that governs more than one
 | [No Group Work](../standards/no-group-work.md) | §2 | Stable | Pathways, Pillars |
 | [No Surprises](../standards/no-surprises.md) | §4 | Stable | Pathways, Pillars |
 | [One Primary Deliverable Per Assignment](../standards/one-primary-deliverable-per-assignment.md) | §2 | Under Evaluation | Pathways, Pillars |
-| [Resource-Step Integration](../standards/resource-step-integration.md) | §3 | Under Evaluation | Pathways |
+| [Resource-Step Integration](../standards/resource-step-integration.md) | §3 | Under Evaluation | Pathways, Pillars |
 | [Sizing Instructions](../standards/sizing-instructions.md) | §6 | Interim | Pathways, Pillars |
 | [Steps Quality](../standards/steps-quality.md) | §2 | Under Evaluation | Pathways, Pillars |
 | [Three-Heading Structure](../standards/three-heading-structure.md) | §2 | Stable | Pathways, Pillars |
@@ -112,7 +112,7 @@ What applies to the thing you're building. A standard that governs more than one
 | [External over Custom](../standards/external-over-custom.md) | §3 | Under Evaluation | Pathways, Pillars |
 | [Resource Naming](../standards/resource-naming.md) | §6 | Stable | Pathways, Pillars |
 | [Resource Page Consistency](../standards/resource-page-consistency.md) | §3 | Stable | Pathways, Pillars |
-| [Resource-Step Integration](../standards/resource-step-integration.md) | §3 | Under Evaluation | Pathways |
+| [Resource-Step Integration](../standards/resource-step-integration.md) | §3 | Under Evaluation | Pathways, Pillars |
 | [Sizing Instructions](../standards/sizing-instructions.md) | §6 | Interim | Pathways, Pillars |
 | [Source Citations](../standards/source-citations.md) | §3 | Stable | Pathways, Pillars |
 | [Templates](../standards/templates.md) | §3 | Stable | Pathways |

@@ -8,6 +8,7 @@ status: Under Evaluation
 classification: Design Standard
 applies_to:
 - Pathways
+- Pillars
 cross_cuts:
 - Accessibility
 applies_to_objects:

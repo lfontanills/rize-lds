@@ -51,7 +51,7 @@
 | [External over Custom](standards/external-over-custom.md) | Under Evaluation | Design Standard | Pathways, Pillars |
 | [Resource Page Consistency](standards/resource-page-consistency.md) | Stable | Design Standard | Pathways, Pillars |
 | [Resource Sufficiency](standards/resource-sufficiency.md) | Stable | Design Standard | Pathways, Pillars |
-| [Resource-Step Integration](standards/resource-step-integration.md) | Under Evaluation | Design Standard | Pathways |
+| [Resource-Step Integration](standards/resource-step-integration.md) | Under Evaluation | Design Standard | Pathways, Pillars |
 | [Source Citations](standards/source-citations.md) | Stable | Design Standard | Pathways, Pillars |
 | [Templates](standards/templates.md) | Stable | Design Standard | Pathways |
 
