@@ -35,10 +35,8 @@ A student who knows what they're submitting and why it matters should be able to
 
 - **Default.** Every step has a short, descriptive title that names the action. {auto; review}
 - **Default.** Every step directs students to do something specific and advance toward the deliverable. {review}
-- **Default.** No teaching paragraphs in step descriptions. {review}
-  - Note: Definitions, explanations, and conceptual background belong in resources.
-- **Default.** No step contains multiple distinct actions ("Research three frameworks, evaluate each against your problem, and write a memo recommending one" → three steps, not one). {review}
-  - Note: Hidden sub-tasks are decomposed so students can gauge scope before starting. *(Absorbed from the retired Scope Transparency standard, 2026-07-09.)*
+- **Default.** No teaching paragraphs in step descriptions. Definitions, explanations, and conceptual background belong in resources. {review}
+- **Default.** No step contains multiple distinct actions ("Research three frameworks, evaluate each against your problem, and write a memo recommending one" → three steps, not one). Hidden sub-tasks are decomposed so students can gauge scope before starting. {review}
 
 Every required resource is referenced in at least one step, by descriptive name. See Resource-Step Integration.
 

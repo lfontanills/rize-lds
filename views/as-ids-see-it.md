@@ -16,13 +16,11 @@
 
 - The course includes graded assignments. ⚙
 - The course includes a final project. ⚙
-- Every unit includes at least one graded activity that meaningfully assesses one or more of the course's PLOs or CLOs. ⚙ + review
-  - Career Milestones are tags on activities, not assessments of course outcomes — a unit whose only graded item is a CM violates this rule.
-  - Unit 1 is an exception and is not required to assess PLOs or CLOs, as it’s an onboarding unit.
+- Every unit includes at least one graded activity that meaningfully assesses one or more of the course's PLOs or CLOs. Career Milestones are tags on activities, not assessments of course outcomes — a unit whose only graded item is a CM violates this rule. Unit 1 is an exception and is not required to assess PLOs or CLOs, as it’s an onboarding unit. ⚙ + review
 
-> If discussions are included, each discussion prompt calls for genuine engagement — opinion, perspective, peer feedback. See Discussion Guidelines.
+→ If discussions are included, each discussion prompt calls for genuine engagement — opinion, perspective, peer feedback. See Discussion Guidelines.
 
-> If quizzes are included, each quiz has a clear formative or knowledge-check purpose. Quizzes are fully optional — a course can run with no quizzes at all. See Quiz Policies.
+→ If quizzes are included, each quiz has a clear formative or knowledge-check purpose. Quizzes are fully optional — a course can run with no quizzes at all. See Quiz Policies.
 
 
 ## Backwards Design
@@ -45,9 +43,7 @@
 
 **Required**: every course does this.
 
-- The course plan contains exactly 14 units. ⚙
-
-> A unit is a self-contained module of instruction, practice, and assessment, scoped to roughly one week of student work in a standard 14-week semester.
+- The course plan contains exactly 14 units. A unit is a self-contained module of instruction, practice, and assessment, scoped to roughly one week of student work in a standard 14-week semester. ⚙
 
 
 ## Final Project Milestones and Feedback Cadence
@@ -57,12 +53,9 @@
 **Default**: do this unless you have a good reason; deviations go through Learning & AI.
 
 - At least four final-project touchpoints appear in the course plan: proposal (or equivalent early-stage submission), draft, final submission, and asynchronous fair. ⚙
-- At least one unit separates any two stages that require feedback incorporation (e.g., proposal → draft, draft → final). ⚙
-  - The async fair may follow the final submission with less spacing.
-- In 8-week deployments, consecutive feedback-incorporating stages (especially draft → final) land in different calendar weeks. ⚙ *(8w only)*
-  - One unit of spacing alone does not satisfy this.
-- Each stage after the first explicitly requires students to incorporate prior instructor feedback.
-  - This is stated in the assignment instructions.
+- At least one unit separates any two stages that require feedback incorporation (e.g., proposal → draft, draft → final). The async fair may follow the final submission with less spacing. ⚙
+- In 8-week deployments, consecutive feedback-incorporating stages (especially draft → final) land in different calendar weeks. One unit of spacing alone does not satisfy this. ⚙ *(8w only)*
+- Each stage after the first explicitly requires students to incorporate prior instructor feedback. This is stated in the assignment instructions.
 - The final-project draft is worth fewer points than the final submission. ⚙
 
 
@@ -119,8 +112,7 @@
 - The deliverable is tangible (e.g., document, design, code, presentation, campaign, prototype)
 - Two students following instructions correctly would not produce the same artifact.
 - Every PLO assigned to the course appears in at least one rubric criterion across the final project (criteria may be distributed across multiple project stages — e.g., draft rubric + final rubric). ⚙
-- At least 3 CLOs appears in at least one rubric criterion across the final project. ⚙
-  - CLO coverage may be distributed across project stages (e.g., draft rubric + final rubric).
+- At least 3 CLOs appears in at least one rubric criterion across the final project. CLO coverage may be distributed across project stages (e.g., draft rubric + final rubric). ⚙
 
 **Recommended**: good practice, not checked.
 
@@ -133,10 +125,8 @@
 
 **Required**: every course does this.
 
-- Every PLO appears in the rubric of at least two graded assignments or project components. ⚙
+- Every PLO appears in the rubric of at least two graded assignments or project components. “Project components” includes individually-graded project stages (a graded draft counts as one touchpoint, a graded final submission as another). ⚙
 - Every CLO appears in the rubric of at least two graded assignments or project components. ⚙
-
-> “Project components” includes individually-graded project stages (a graded draft counts as one touchpoint, a graded final submission as another).
 
 
 ## Paid Materials Approval
@@ -161,15 +151,10 @@
 **Default**: do this unless you have a good reason; deviations go through Learning & AI.
 
 - Points scale with assignment complexity and student effort.
-- Final-project components, summed across all stages, total 200–400 points. ⚙
+- Final-project components, summed across all stages, total 200–400 points. Capstone courses may exceed this as these courses contain more final project components. ⚙
 - Within a unit, low-stakes activities (discussions, quizzes) are worth fewer points than substantive assignments. ⚙
-- A unit whose total points are significantly higher than adjacent units has a clear scope reason — a synthesis assignment, a major project component — not stacked unrelated deliverables. ⚙ + review
-  - Significantly higher = a unit total of 80 points or more.
+- A unit whose total points are significantly higher than adjacent units has a clear scope reason — a synthesis assignment, a major project component — not stacked unrelated deliverables. Significantly higher = a unit total of 80 points or more. ⚙ + review
 - Weekly workload across non-final-project units is roughly comparable.
-
-> Capstone courses may exceed this as these courses contain more final project components. *(capstone only)*
-
-> Career milestone point carveouts are accounted for in the course template.
 
 
 ## Total Points
@@ -180,7 +165,6 @@
 
 - The sum of all graded items in the course equals 1000. ⚙
 - Extra credit does not count toward the 1000-point total ⚙
-  - Platform-specific configuration (how to mark extra credit, rubric JSON formatting, gradebook setup) lives in the relevant Build Guide, not in the Standards Catalog.
 
 
 # Unit
@@ -209,10 +193,9 @@
   - **Professional documentation.** Tools, references, or industry resources students should practice using beyond this course — API docs, professional style guides, citation guides.
   - Optional resources outside these three categories are not used. No info-dump "10 More Articles" pages, no "Alternative Method for Step 3" parallels, no "Deeper Dive into X" tangents.
 - Maximum two optional resources per unit. ⚙
-  - Exceptions require documented justification.
 - Optional resources are clearly marked as optional. ⚙
 
-> Resources are tied to specific steps in the activity that uses them. See Resource-Step Integration.
+→ Resources are tied to specific steps in the activity that uses them. See Resource-Step Integration.
 
 
 ## Single-Topic Unit Coherence
@@ -225,9 +208,9 @@
 - Every graded item in the unit connects to the unit's named topic.
 - Career milestones, when present, either relate to the unit's content or are placed in a unit where they thematically fit.
 
-> Every unit is organized around a single topic or skill, expressed operationally as one major activity plus one minor activity. See Unit Activity Cap.
+→ Every unit is organized around a single topic or skill, expressed operationally as one major activity plus one minor activity. See Unit Activity Cap.
 
-> Resources support the unit's graded work, not tangential content. See Resource Sufficiency.
+→ Resources support the unit's graded work, not tangential content. See Resource Sufficiency.
 
 
 ## Unit Activity Cap
@@ -237,9 +220,7 @@
 **Default**: do this unless you have a good reason; deviations go through Learning & AI.
 
 - A unit with more than two graded activities is flagged. ⚙
-- No non-onboarding unit contains more than two substantive graded activities.
-  - Unit 1 onboarding items (Academic Operations bundle) are counted separately from the cap.
-  - When a unit would otherwise need a third activity, the ID consolidates two items, moves one to an adjacent unit, or converts one to extra credit.
+- No non-onboarding unit contains more than two substantive graded activities. Unit 1 onboarding items (Academic Operations bundle) are counted separately from the cap. When a unit would otherwise need a third activity, the ID consolidates two items, moves one to an adjacent unit, or converts one to extra credit.
 
 
 # Assignment
@@ -254,9 +235,7 @@
 - Activity names describe the topic or task — *Creating a Dashboard*, *Final Project Proposal: Pitching Your Campaign*, *Stakeholder Pitch*.
 - No numbering prefixes — not *Assignment 1*, *Week 3 Discussion*, or *Quiz 4: Topics from Last Week*. ⚙
 
-> The convention applies equally to assignments, discussions, and quizzes.
-
-> Cross-references elsewhere in the course use the descriptive name in **bold** (see References in Course Content).
+→ Cross-references elsewhere in the course use the descriptive name in **bold** (see References in Course Content).
 
 
 ## Assignment Guidelines
@@ -268,11 +247,11 @@
 - Grading criteria are observable in the deliverable — what the rubric assesses is visible in what students produce.
 - The assignment maps to at least 1 CLO via the rubric (See §4) ⚙
 
-> Deliverables are clearly defined (format, length, citations if required) and listed in Turn In. See Turn In Quality.
+→ Deliverables are clearly defined (format, length, citations if required) and listed in Turn In. See Turn In Quality.
 
-> The purpose is clearly described in Context. See Context Quality.
+→ The purpose is clearly described in Context. See Context Quality.
 
-> Steps and rubric align — see §4 No Surprises.
+→ Steps and rubric align — see §4 No Surprises.
 
 **Recommended**: good practice, not checked.
 
@@ -302,9 +281,7 @@
 
 **Required**: every course does this.
 
-- No assignment requires students to submit more than one link. ⚙
-  - When the work spans multiple URLs, students collect them in a single uploaded document, or submit files directly.
-  - Multiple file uploads are used freely where the deliverable is naturally multi-file.
+- No assignment requires students to submit more than one link. When the work spans multiple URLs, students collect them in a single uploaded document, or submit files directly. ⚙
 
 
 ## Context Quality
@@ -330,9 +307,11 @@
 - No assignment requires a shared deliverable.
 - No assignment's grade depends on another student's work or participation.
 
-> Peer review activities are graded as separate, low-stakes, effort-based tasks (see §4 Peer Review Grading).
+→ Peer review activities are graded as separate, low-stakes, effort-based tasks (see §4 Peer Review Grading).
 
-> If a course's pedagogical intent calls for collaborative work, structure it as parallel individual work with discussion or peer review touchpoints.
+**Recommended**: good practice, not checked.
+
+- If a course's pedagogical intent calls for collaborative work, structure it as parallel individual work with discussion or peer review touchpoints.
 
 
 ## No Surprises
@@ -365,8 +344,7 @@
 - Every required resource appears in the activity's Steps by descriptive name. ⚙ + review
 - Every resource reference in Steps resolves to an actual resource on the unit page (or to a resource in another unit, referenced per Cross-Unit Resource Reuse). ⚙
 - A reviewer can read the activity's Steps and identify which resources support which step.
-- Required resources are reachable at the point of use: each is available before, or linked from, the step that references it. ⚙ + review
-  - A resource is not stranded after the activity with no in-step pointer back to it.
+- Required resources are reachable at the point of use: each is available before, or linked from, the step that references it. A resource is not stranded after the activity with no in-step pointer back to it. ⚙ + review
 
 
 ## Sizing Instructions
@@ -375,10 +353,7 @@
 
 **Default**: do this unless you have a good reason; deviations go through Learning & AI.
 
-- Every word, sentence, paragraph, or item count in student copy has both a lower and an upper bound. ⚙
-  - "At least N," "a minimum of," and "N or more" do not appear in student-facing sizing language.
-
-> Applies to assignment instructions, discussion prompts, quiz/exam free-response guidance, and resource-page tasks.
+- Every word, sentence, paragraph, or item count in student copy has both a lower and an upper bound. "At least N," "a minimum of," and "N or more" do not appear in student-facing sizing language. ⚙
 
 
 ## Steps Quality
@@ -389,12 +364,10 @@
 
 - Every step has a short, descriptive title that names the action. ⚙ + review
 - Every step directs students to do something specific and advance toward the deliverable.
-- No teaching paragraphs in step descriptions.
-  - Definitions, explanations, and conceptual background belong in resources.
-- No step contains multiple distinct actions ("Research three frameworks, evaluate each against your problem, and write a memo recommending one" → three steps, not one).
-  - Hidden sub-tasks are decomposed so students can gauge scope before starting. *(Absorbed from the retired Scope Transparency standard, 2026-07-09.)*
+- No teaching paragraphs in step descriptions. Definitions, explanations, and conceptual background belong in resources.
+- No step contains multiple distinct actions ("Research three frameworks, evaluate each against your problem, and write a memo recommending one" → three steps, not one). Hidden sub-tasks are decomposed so students can gauge scope before starting.
 
-> Every required resource is referenced in at least one step, by descriptive name. See Resource-Step Integration.
+→ Every required resource is referenced in at least one step, by descriptive name. See Resource-Step Integration.
 
 
 ## Three-Heading Structure
@@ -405,7 +378,7 @@
 
 - All three sections appear in every assignment and every discussion, in the order above. ⚙
 
-> Turn In, Context, and Steps each hold only the content their own standard specifies — see Turn In Quality, Context Quality, Steps Quality.
+→ Turn In, Context, and Steps each hold only the content their own standard specifies — see Turn In Quality, Context Quality, Steps Quality.
 
 
 ## Turn In Quality
@@ -416,12 +389,11 @@
 
 - Every deliverable is listed by name, with format (document, slide deck, video, link) and length or count where applicable (word count, page count, slide count, time). ⚙ + review
 - Discussions: Turn In specifies the initial post length ⚙
-- No restatement of Steps.
-  - If a Step says "compare three frameworks," Turn In says "1 comparison document, 2–3 pages" — not "three frameworks compared.”
+- No restatement of Steps. If a Step says "compare three frameworks," Turn In says "1 comparison document, 2–3 pages" — not "three frameworks compared.”
 
-> One primary deliverable per assignment (see One Primary Deliverable).
+→ One primary deliverable per assignment (see One Primary Deliverable).
 
-> …whether responses are required (and how many, if so). See Discussion Responses.
+→ …whether responses are required (and how many, if so). See Discussion Responses.
 
 
 # Discussion
@@ -434,11 +406,10 @@
 **Default**: do this unless you have a good reason; deviations go through Learning & AI.
 
 - The prompt fits exactly one of: Personal Share, Subjective Debate, or Invitation for Feedback on Creative Work.
-- Comprehension checks, vague reflections, and unstructured peer review prompts ("share your work and comment") are not used.
-  - These belong as quizzes, assignments, or structured peer-review touchpoints.
+- Comprehension checks, vague reflections, and unstructured peer review prompts ("share your work and comment") are not used. These belong as quizzes, assignments, or structured peer-review touchpoints.
 - Discussions list any resources students should review before posting ⚙
 
-> The prompt gives students clear requirements for what goes in their posts. See Turn In Quality.
+→ The prompt gives students clear requirements for what goes in their posts. See Turn In Quality.
 
 **Recommended**: good practice, not checked.
 
@@ -489,7 +460,4 @@
 
 **Default**: do this unless you have a good reason; deviations go through Learning & AI.
 
-- Course copy refers to *Units* — "in Unit 7," "you'll return to this in Unit 9." ⚙
-  - No "next week," "Week 7," "last week's reading."
-
-> Applies to step descriptions, resource pages, syllabus copy, and any course content referencing temporal or structural position.
+- Course copy refers to *Units* — "in Unit 7," "you'll return to this in Unit 9." No "next week," "Week 7," "last week's reading." ⚙

@@ -29,16 +29,11 @@ Points are the contract the course makes with the student about where their time
 ## What compliance looks like
 
 - **Default.** Points scale with assignment complexity and student effort. {review}
-- **Default.** Final-project components, summed across all stages, total 200–400 points. {auto}
+- **Default.** Final-project components, summed across all stages, total 200–400 points. Capstone courses may exceed this as these courses contain more final project components. {auto}
 - **Default.** Within a unit, low-stakes activities (discussions, quizzes) are worth fewer points than substantive assignments. {auto}
-- **Default.** A unit whose total points are significantly higher than adjacent units has a clear scope reason — a synthesis assignment, a major project component — not stacked unrelated deliverables. {auto; review}
-  - Note: Significantly higher = a unit total of 80 points or more.
+- **Default.** A unit whose total points are significantly higher than adjacent units has a clear scope reason — a synthesis assignment, a major project component — not stacked unrelated deliverables. Significantly higher = a unit total of 80 points or more. {auto; review}
 - **Default.** Weekly workload across non-final-project units is roughly comparable. {review}
 - **Required.** Point values match across the assignment description, the LMS gradebook, and the course plan. {auto}
-
-Capstone courses may exceed this as these courses contain more final project components. {capstone}
-
-Career milestone point carveouts are accounted for in the course template.
 
 ## Cross-cuts
 

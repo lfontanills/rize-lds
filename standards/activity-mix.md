@@ -27,9 +27,7 @@ Different activity types do different jobs. Assignments assess skill application
 
 - **Default.** The course includes graded assignments. {auto}
 - **Default.** The course includes a final project. {auto}
-- **Default.** Every unit includes at least one graded activity that meaningfully assesses one or more of the course's PLOs or CLOs. {auto; review}
-  - Note: Career Milestones are tags on activities, not assessments of course outcomes — a unit whose only graded item is a CM violates this rule.
-  - Note: Unit 1 is an exception and is not required to assess PLOs or CLOs, as it’s an onboarding unit.
+- **Default.** Every unit includes at least one graded activity that meaningfully assesses one or more of the course's PLOs or CLOs. Career Milestones are tags on activities, not assessments of course outcomes — a unit whose only graded item is a CM violates this rule. Unit 1 is an exception and is not required to assess PLOs or CLOs, as it’s an onboarding unit. {auto; review}
 
 If discussions are included, each discussion prompt calls for genuine engagement — opinion, perspective, peer feedback. See Discussion Guidelines.
 

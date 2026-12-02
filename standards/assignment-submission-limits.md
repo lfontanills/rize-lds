@@ -27,9 +27,7 @@ The platform's submission field allows a single link and multiple file attachmen
 
 ## What compliance looks like
 
-- **Required.** No assignment requires students to submit more than one link. {auto}
-  - Note: When the work spans multiple URLs, students collect them in a single uploaded document, or submit files directly.
-  - Note: Multiple file uploads are used freely where the deliverable is naturally multi-file.
+- **Required.** No assignment requires students to submit more than one link. When the work spans multiple URLs, students collect them in a single uploaded document, or submit files directly. {auto}
 
 ## Cross-cuts
 

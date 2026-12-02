@@ -33,8 +33,7 @@ Discussions exist to surface what only peer interaction can produce — perspect
 ## What compliance looks like
 
 - **Default.** The prompt fits exactly one of: Personal Share, Subjective Debate, or Invitation for Feedback on Creative Work. {review}
-- **Default.** Comprehension checks, vague reflections, and unstructured peer review prompts ("share your work and comment") are not used. {review}
-  - Note: These belong as quizzes, assignments, or structured peer-review touchpoints.
+- **Default.** Comprehension checks, vague reflections, and unstructured peer review prompts ("share your work and comment") are not used. These belong as quizzes, assignments, or structured peer-review touchpoints. {review}
 - **Default.** Discussions list any resources students should review before posting {auto}
 
 The prompt gives students clear requirements for what goes in their posts. See Turn In Quality.

@@ -26,11 +26,8 @@ The platform supports flexible deployment across academic calendars — a 14-wee
 
 ## What compliance looks like
 
-- **Default.** Course copy refers to *Units* — "in Unit 7," "you'll return to this in Unit 9." {auto}
-  - Note: No "next week," "Week 7," "last week's reading."
+- **Default.** Course copy refers to *Units* — "in Unit 7," "you'll return to this in Unit 9." No "next week," "Week 7," "last week's reading." {auto}
 - **Required.** No calendar dates or absolute times in student copy — deadlines live in the LMS, not the page. {auto}
-
-Applies to step descriptions, resource pages, syllabus copy, and any course content referencing temporal or structural position.
 
 ## Cross-cuts
 

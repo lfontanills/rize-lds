@@ -32,7 +32,9 @@ The platform does not support group assignments or shared submissions. The desig
 
 Peer review activities are graded as separate, low-stakes, effort-based tasks (see §4 Peer Review Grading).
 
-If a course's pedagogical intent calls for collaborative work, structure it as parallel individual work with discussion or peer review touchpoints.
+## Recommended
+
+- If a course's pedagogical intent calls for collaborative work, structure it as parallel individual work with discussion or peer review touchpoints.
 
 ## Cross-cuts
 

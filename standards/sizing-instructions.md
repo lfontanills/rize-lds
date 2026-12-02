@@ -30,10 +30,7 @@ A floor tells students where done begins, but not where it ends. Open-ended sizi
 
 ## What compliance looks like
 
-- **Default.** Every word, sentence, paragraph, or item count in student copy has both a lower and an upper bound. {auto}
-  - Note: "At least N," "a minimum of," and "N or more" do not appear in student-facing sizing language.
-
-Applies to assignment instructions, discussion prompts, quiz/exam free-response guidance, and resource-page tasks.
+- **Default.** Every word, sentence, paragraph, or item count in student copy has both a lower and an upper bound. "At least N," "a minimum of," and "N or more" do not appear in student-facing sizing language. {auto}
 
 ## Cross-cuts
 

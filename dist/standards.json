@@ -36,13 +36,10 @@
         },
         {
           "level": "default",
-          "text": "Every unit includes at least one graded activity that meaningfully assesses one or more of the course's PLOs or CLOs.",
+          "text": "Every unit includes at least one graded activity that meaningfully assesses one or more of the course's PLOs or CLOs. Career Milestones are tags on activities, not assessments of course outcomes — a unit whose only graded item is a CM violates this rule. Unit 1 is an exception and is not required to assess PLOs or CLOs, as it’s an onboarding unit.",
           "method": "auto+review",
           "tags": [],
-          "notes": [
-            "Career Milestones are tags on activities, not assessments of course outcomes — a unit whose only graded item is a CM violates this rule.",
-            "Unit 1 is an exception and is not required to assess PLOs or CLOs, as it’s an onboarding unit."
-          ]
+          "notes": []
         }
       ],
       "context": [
@@ -99,11 +96,6 @@
         }
       ],
       "context": [
-        {
-          "text": "The convention applies equally to assignments, discussions, and quizzes.",
-          "method": null,
-          "tags": []
-        },
         {
           "text": "Cross-references elsewhere in the course use the descriptive name in **bold** (see References in Course Content).",
           "method": null,
@@ -246,13 +238,10 @@
       "checks": [
         {
           "level": "required",
-          "text": "No assignment requires students to submit more than one link.",
+          "text": "No assignment requires students to submit more than one link. When the work spans multiple URLs, students collect them in a single uploaded document, or submit files directly.",
           "method": "auto",
           "tags": [],
-          "notes": [
-            "When the work spans multiple URLs, students collect them in a single uploaded document, or submit files directly.",
-            "Multiple file uploads are used freely where the deliverable is naturally multi-file."
-          ]
+          "notes": []
         }
       ],
       "context": [],
@@ -382,19 +371,13 @@
       "checks": [
         {
           "level": "required",
-          "text": "The course plan contains exactly 14 units.",
+          "text": "The course plan contains exactly 14 units. A unit is a self-contained module of instruction, practice, and assessment, scoped to roughly one week of student work in a standard 14-week semester.",
           "method": "auto",
           "tags": [],
           "notes": []
         }
       ],
-      "context": [
-        {
-          "text": "A unit is a self-contained module of instruction, practice, and assessment, scoped to roughly one week of student work in a standard 14-week semester.",
-          "method": null,
-          "tags": []
-        }
-      ],
+      "context": [],
       "recommended": []
     },
     {
@@ -472,12 +455,10 @@
         },
         {
           "level": "default",
-          "text": "Comprehension checks, vague reflections, and unstructured peer review prompts (\"share your work and comment\") are not used.",
+          "text": "Comprehension checks, vague reflections, and unstructured peer review prompts (\"share your work and comment\") are not used. These belong as quizzes, assignments, or structured peer-review touchpoints.",
           "method": "review",
           "tags": [],
-          "notes": [
-            "These belong as quizzes, assignments, or structured peer-review touchpoints."
-          ]
+          "notes": []
         },
         {
           "level": "default",
@@ -830,32 +811,26 @@
         },
         {
           "level": "default",
-          "text": "At least one unit separates any two stages that require feedback incorporation (e.g., proposal → draft, draft → final).",
+          "text": "At least one unit separates any two stages that require feedback incorporation (e.g., proposal → draft, draft → final). The async fair may follow the final submission with less spacing.",
           "method": "auto",
           "tags": [],
-          "notes": [
-            "The async fair may follow the final submission with less spacing."
-          ]
+          "notes": []
         },
         {
           "level": "default",
-          "text": "In 8-week deployments, consecutive feedback-incorporating stages (especially draft → final) land in different calendar weeks.",
+          "text": "In 8-week deployments, consecutive feedback-incorporating stages (especially draft → final) land in different calendar weeks. One unit of spacing alone does not satisfy this.",
           "method": "auto",
           "tags": [
             "8w"
           ],
-          "notes": [
-            "One unit of spacing alone does not satisfy this."
-          ]
+          "notes": []
         },
         {
           "level": "default",
-          "text": "Each stage after the first explicitly requires students to incorporate prior instructor feedback.",
+          "text": "Each stage after the first explicitly requires students to incorporate prior instructor feedback. This is stated in the assignment instructions.",
           "method": "review",
           "tags": [],
-          "notes": [
-            "This is stated in the assignment instructions."
-          ]
+          "notes": []
         },
         {
           "level": "default",
@@ -919,12 +894,10 @@
         },
         {
           "level": "default",
-          "text": "At least 3 CLOs appears in at least one rubric criterion across the final project.",
+          "text": "At least 3 CLOs appears in at least one rubric criterion across the final project. CLO coverage may be distributed across project stages (e.g., draft rubric + final rubric).",
           "method": "auto",
           "tags": [],
-          "notes": [
-            "CLO coverage may be distributed across project stages (e.g., draft rubric + final rubric)."
-          ]
+          "notes": []
         }
       ],
       "context": [],
@@ -1099,7 +1072,7 @@
       "checks": [
         {
           "level": "required",
-          "text": "Every PLO appears in the rubric of at least two graded assignments or project components.",
+          "text": "Every PLO appears in the rubric of at least two graded assignments or project components. “Project components” includes individually-graded project stages (a graded draft counts as one touchpoint, a graded final submission as another).",
           "method": "auto",
           "tags": [],
           "notes": []
@@ -1112,13 +1085,7 @@
           "notes": []
         }
       ],
-      "context": [
-        {
-          "text": "“Project components” includes individually-graded project stages (a graded draft counts as one touchpoint, a graded final submission as another).",
-          "method": null,
-          "tags": []
-        }
-      ],
+      "context": [],
       "recommended": []
     },
     {
@@ -1183,14 +1150,16 @@
           "text": "Peer review activities are graded as separate, low-stakes, effort-based tasks (see §4 Peer Review Grading).",
           "method": null,
           "tags": []
-        },
+        }
+      ],
+      "recommended": [
         {
           "text": "If a course's pedagogical intent calls for collaborative work, structure it as parallel individual work with discussion or peer review touchpoints.",
           "method": null,
-          "tags": []
+          "tags": [],
+          "group": null
         }
-      ],
-      "recommended": []
+      ]
     },
     {
       "id": "no-surprises",
@@ -1480,7 +1449,7 @@
         },
         {
           "level": "default",
-          "text": "Final-project components, summed across all stages, total 200–400 points.",
+          "text": "Final-project components, summed across all stages, total 200–400 points. Capstone courses may exceed this as these courses contain more final project components.",
           "method": "auto",
           "tags": [],
           "notes": []
@@ -1494,12 +1463,10 @@
         },
         {
           "level": "default",
-          "text": "A unit whose total points are significantly higher than adjacent units has a clear scope reason — a synthesis assignment, a major project component — not stacked unrelated deliverables.",
+          "text": "A unit whose total points are significantly higher than adjacent units has a clear scope reason — a synthesis assignment, a major project component — not stacked unrelated deliverables. Significantly higher = a unit total of 80 points or more.",
           "method": "auto+review",
           "tags": [],
-          "notes": [
-            "Significantly higher = a unit total of 80 points or more."
-          ]
+          "notes": []
         },
         {
           "level": "default",
@@ -1516,20 +1483,7 @@
           "notes": []
         }
       ],
-      "context": [
-        {
-          "text": "Capstone courses may exceed this as these courses contain more final project components.",
-          "method": null,
-          "tags": [
-            "capstone"
-          ]
-        },
-        {
-          "text": "Career milestone point carveouts are accounted for in the course template.",
-          "method": null,
-          "tags": []
-        }
-      ],
+      "context": [],
       "recommended": []
     },
     {
@@ -1740,12 +1694,10 @@
         },
         {
           "level": "default",
-          "text": "Required resources are reachable at the point of use: each is available before, or linked from, the step that references it.",
+          "text": "Required resources are reachable at the point of use: each is available before, or linked from, the step that references it. A resource is not stranded after the activity with no in-step pointer back to it.",
           "method": "auto+review",
           "tags": [],
-          "notes": [
-            "A resource is not stranded after the activity with no in-step pointer back to it."
-          ]
+          "notes": []
         }
       ],
       "context": [],
@@ -1799,9 +1751,7 @@
           "text": "Maximum two optional resources per unit.",
           "method": "auto",
           "tags": [],
-          "notes": [
-            "Exceptions require documented justification."
-          ]
+          "notes": []
         },
         {
           "level": "default",
@@ -1990,21 +1940,13 @@
       "checks": [
         {
           "level": "default",
-          "text": "Every word, sentence, paragraph, or item count in student copy has both a lower and an upper bound.",
+          "text": "Every word, sentence, paragraph, or item count in student copy has both a lower and an upper bound. \"At least N,\" \"a minimum of,\" and \"N or more\" do not appear in student-facing sizing language.",
           "method": "auto",
           "tags": [],
-          "notes": [
-            "\"At least N,\" \"a minimum of,\" and \"N or more\" do not appear in student-facing sizing language."
-          ]
+          "notes": []
         }
       ],
-      "context": [
-        {
-          "text": "Applies to assignment instructions, discussion prompts, quiz/exam free-response guidance, and resource-page tasks.",
-          "method": null,
-          "tags": []
-        }
-      ],
+      "context": [],
       "recommended": []
     },
     {
@@ -2094,21 +2036,17 @@
         },
         {
           "level": "default",
-          "text": "No teaching paragraphs in step descriptions.",
+          "text": "No teaching paragraphs in step descriptions. Definitions, explanations, and conceptual background belong in resources.",
           "method": "review",
           "tags": [],
-          "notes": [
-            "Definitions, explanations, and conceptual background belong in resources."
-          ]
+          "notes": []
         },
         {
           "level": "default",
-          "text": "No step contains multiple distinct actions (\"Research three frameworks, evaluate each against your problem, and write a memo recommending one\" → three steps, not one).",
+          "text": "No step contains multiple distinct actions (\"Research three frameworks, evaluate each against your problem, and write a memo recommending one\" → three steps, not one). Hidden sub-tasks are decomposed so students can gauge scope before starting.",
           "method": "review",
           "tags": [],
-          "notes": [
-            "Hidden sub-tasks are decomposed so students can gauge scope before starting. *(Absorbed from the retired Scope Transparency standard, 2026-07-09.)*"
-          ]
+          "notes": []
         }
       ],
       "context": [
@@ -2235,9 +2173,7 @@
           "text": "Extra credit does not count toward the 1000-point total",
           "method": "auto",
           "tags": [],
-          "notes": [
-            "Platform-specific configuration (how to mark extra credit, rubric JSON formatting, gradebook setup) lives in the relevant Build Guide, not in the Standards Catalog."
-          ]
+          "notes": []
         }
       ],
       "context": [],
@@ -2287,12 +2223,10 @@
         },
         {
           "level": "default",
-          "text": "No restatement of Steps.",
+          "text": "No restatement of Steps. If a Step says \"compare three frameworks,\" Turn In says \"1 comparison document, 2–3 pages\" — not \"three frameworks compared.”",
           "method": "review",
           "tags": [],
-          "notes": [
-            "If a Step says \"compare three frameworks,\" Turn In says \"1 comparison document, 2–3 pages\" — not \"three frameworks compared.”"
-          ]
+          "notes": []
         }
       ],
       "context": [
@@ -2346,13 +2280,10 @@
         },
         {
           "level": "default",
-          "text": "No non-onboarding unit contains more than two substantive graded activities.",
+          "text": "No non-onboarding unit contains more than two substantive graded activities. Unit 1 onboarding items (Academic Operations bundle) are counted separately from the cap. When a unit would otherwise need a third activity, the ID consolidates two items, moves one to an adjacent unit, or converts one to extra credit.",
           "method": "review",
           "tags": [],
-          "notes": [
-            "Unit 1 onboarding items (Academic Operations bundle) are counted separately from the cap.",
-            "When a unit would otherwise need a third activity, the ID consolidates two items, moves one to an adjacent unit, or converts one to extra credit."
-          ]
+          "notes": []
         }
       ],
       "context": [],
@@ -2380,12 +2311,10 @@
       "checks": [
         {
           "level": "default",
-          "text": "Course copy refers to *Units* — \"in Unit 7,\" \"you'll return to this in Unit 9.\"",
+          "text": "Course copy refers to *Units* — \"in Unit 7,\" \"you'll return to this in Unit 9.\" No \"next week,\" \"Week 7,\" \"last week's reading.\"",
           "method": "auto",
           "tags": [],
-          "notes": [
-            "No \"next week,\" \"Week 7,\" \"last week's reading.\""
-          ]
+          "notes": []
         },
         {
           "level": "required",
@@ -2395,13 +2324,7 @@
           "notes": []
         }
       ],
-      "context": [
-        {
-          "text": "Applies to step descriptions, resource pages, syllabus copy, and any course content referencing temporal or structural position.",
-          "method": null,
-          "tags": []
-        }
-      ],
+      "context": [],
       "recommended": []
     },
     {

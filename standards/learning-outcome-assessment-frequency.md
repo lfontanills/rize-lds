@@ -29,10 +29,8 @@ Additionally, two-point measurement gives students multiple opportunities to dem
 
 ## What compliance looks like
 
-- **Required.** Every PLO appears in the rubric of at least two graded assignments or project components. {auto}
+- **Required.** Every PLO appears in the rubric of at least two graded assignments or project components. “Project components” includes individually-graded project stages (a graded draft counts as one touchpoint, a graded final submission as another). {auto}
 - **Required.** Every CLO appears in the rubric of at least two graded assignments or project components. {auto}
-
-“Project components” includes individually-graded project stages (a graded draft counts as one touchpoint, a graded final submission as another).
 
 ## Cross-cuts
 

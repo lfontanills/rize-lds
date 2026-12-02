@@ -32,8 +32,7 @@ Final-project outputs that depend on the individual student's research, choices,
 - **Default.** The deliverable is tangible (e.g., document, design, code, presentation, campaign, prototype) {review}
 - **Default.** Two students following instructions correctly would not produce the same artifact. {review}
 - **Default.** Every PLO assigned to the course appears in at least one rubric criterion across the final project (criteria may be distributed across multiple project stages — e.g., draft rubric + final rubric). {auto}
-- **Default.** At least 3 CLOs appears in at least one rubric criterion across the final project. {auto}
-  - Note: CLO coverage may be distributed across project stages (e.g., draft rubric + final rubric).
+- **Default.** At least 3 CLOs appears in at least one rubric criterion across the final project. CLO coverage may be distributed across project stages (e.g., draft rubric + final rubric). {auto}
 
 ## Recommended
 

@@ -11,7 +11,8 @@ Check format (step 3): under "## What compliance looks like",
   - **Required.** <Notion text> {auto; tags}     method: auto | review | both ({auto; review}:
                                                  a script checks presence, a reviewer judges quality)
   - **Default.** <Notion text> {review}
-  plain paragraphs after the list = context lines, optional {tags}
+  a sub-list under a check is part of that check (no separate notes)
+  plain paragraphs after the list = cross-references ("See <standard>.") or a table, optional {tags}
 and "## Recommended" bullets, optional {tags}. Check and recommendation text must appear
 word for word in sources/notion/<id>.md (or in a ruling in sources/rulings/).
 """
@@ -89,7 +90,7 @@ for f, fm in stds:
                 if tg not in TAGS:
                     errors.append(f"{f.name}: unknown tag {tg!r}")
             pieces = [s for part in [x["text"]] + x.get("notes", [])
-                      for s in re.split(r"(?<=[.?!;”])\s+(?=[A-Z“\"])", part) if s.strip()]
+                      for s in re.split(r"(?<=[.?!;”\"])\s+(?=[A-Z“\"])", part) if s.strip()]
             for piece in pieces:  # each sentence must come word for word from Notion or a ruling
                 if norm(piece).strip("….;, ") not in src:
                     errors.append(f"{f.name}: not word for word from Notion or a ruling: {piece[:60]}")
@@ -152,7 +153,7 @@ for f, fm in sorted(conv, key=lambda x: (obj_order.index(x[1]["applies_to_object
     for key, name, means in LEVELS:
         if key == "recommended":
             for c in p["context"]:
-                out += [c["text"] if c["text"].startswith("|") else f"> {c['text']}{scope(c)}", ""]
+                out += [c["text"] if c["text"].startswith("|") else f"→ {c['text']}{scope(c)}", ""]
         items = [c for c in p["checks"] if c["level"] == key] if key != "recommended" else p["recommended"]
         if not items:
             continue

@@ -27,7 +27,6 @@ Every course uses a fixed 1000-point scale, so each activity's weight reads dire
 
 - **Required.** The sum of all graded items in the course equals 1000. {auto}
 - **Required.** Extra credit does not count toward the 1000-point total {auto}
-  - Note: Platform-specific configuration (how to mark extra credit, rubric JSON formatting, gradebook setup) lives in the relevant Build Guide, not in the Standards Catalog.
 
 ## Cross-cuts
 

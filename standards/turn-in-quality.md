@@ -33,8 +33,7 @@ Scope transparency starts here. Students scan Turn In first to decide how to bud
 
 - **Default.** Every deliverable is listed by name, with format (document, slide deck, video, link) and length or count where applicable (word count, page count, slide count, time). {auto; review}
 - **Default.** Discussions: Turn In specifies the initial post length {auto}
-- **Default.** No restatement of Steps. {review}
-  - Note: If a Step says "compare three frameworks," Turn In says "1 comparison document, 2–3 pages" — not "three frameworks compared.”
+- **Default.** No restatement of Steps. If a Step says "compare three frameworks," Turn In says "1 comparison document, 2–3 pages" — not "three frameworks compared.” {review}
 
 One primary deliverable per assignment (see One Primary Deliverable).
 

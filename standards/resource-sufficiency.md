@@ -35,7 +35,6 @@ notion_last_edited: '2026-07-09T21:51:23.913Z'
   - **Professional documentation.** Tools, references, or industry resources students should practice using beyond this course — API docs, professional style guides, citation guides.
   - Optional resources outside these three categories are not used. No info-dump "10 More Articles" pages, no "Alternative Method for Step 3" parallels, no "Deeper Dive into X" tangents.
 - **Default.** Maximum two optional resources per unit. {auto}
-  - Note: Exceptions require documented justification.
 - **Default.** Optional resources are clearly marked as optional. {auto}
 
 Resources are tied to specific steps in the activity that uses them. See Resource-Step Integration.
