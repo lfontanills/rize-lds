@@ -3,6 +3,7 @@ title: Exemplars
 section: §3 Resources
 subsection:
 - Specialized Resources
+owner: learning-and-ai
 status: Under Evaluation
 classification: Design Standard
 applies_to:
@@ -33,12 +34,15 @@ An annotated exemplar is a teaching artifact that lets students calibrate their 
 
 ## What compliance looks like
 
-- The exemplar represents A-level work (>93% on rubric, or equivalent).
-- Annotation is present, calibrated to the sub-type — full annotation for Parallel Exemplars; brief framing and key-feature callouts for Process Walkthroughs.
-  - **Note on annotation patterns:** For Parallel Exemplars especially, a "What grade would this get?" section that walks through rubric scoring helps students calibrate. This isn't required, but it's the strongest pattern we've seen.
-- When the exemplar uses a different scenario, brand, or case study than the student's assignment, a scenario-gap note explains the difference so students don't copy surface details.
-  - Exemplars from real-world sources are strongly encouraged.
-- The exemplar appears at the point in the unit (and in the assignment's Steps) where students most need it.
+- **Default.** The exemplar represents A-level work (>93% on rubric, or equivalent). {review}
+- **Default.** Annotation is present, calibrated to the sub-type — full annotation for Parallel Exemplars; brief framing and key-feature callouts for Process Walkthroughs. {auto; review}
+- **Default.** When the exemplar uses a different scenario, brand, or case study than the student's assignment, a scenario-gap note explains the difference so students don't copy surface details. {review}
+- **Default.** The exemplar appears at the point in the unit (and in the assignment's Steps) where students most need it. {review}
+
+## Recommended
+
+- For Parallel Exemplars especially, a "What grade would this get?" section that walks through rubric scoring helps students calibrate. This isn't required, but it's the strongest pattern we've seen.
+- Exemplars from real-world sources are strongly encouraged.
 
 ## Cross-cuts
 

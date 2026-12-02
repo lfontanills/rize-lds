@@ -3,6 +3,7 @@ title: External over Custom
 section: §3 Resources
 subsection:
 - Resource Selection
+owner: learning-and-ai
 status: Under Evaluation
 classification: Design Standard
 applies_to:
@@ -28,9 +29,12 @@ Quality external sources are often better than ID-authored equivalents, and ID t
 
 ## What compliance looks like
 
+- **Default.** External resources use the lightest treatment that works — navigation help is present where an unguided student would get lost, absent where the source speaks for itself. {review}
+- **Default.** Any custom resource meets at least one of the four conditions above (no suitable external; synthesis adds value; assignment alignment requires custom; quick-reference utility). {review}
+
+## Recommended
+
 - Before authoring a new resource, the ID searched for quality external sources (textbooks, professional sites, .edu / .gov).
-- External resources use the lightest treatment that works — navigation help is present where an unguided student would get lost, absent where the source speaks for itself.
-- Any custom resource meets at least one of the four conditions above (no suitable external; synthesis adds value; assignment alignment requires custom; quick-reference utility).
 - Candidate resources were evaluated against clarity, relevance, reputability, and density — in that order.
 
 ## Cross-cuts

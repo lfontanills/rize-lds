@@ -71,7 +71,9 @@ def parse(f, fm):
             recs.append({**dict(zip(("text", "method", "tags"), tags_of(line[2:]))), "group": group})
         elif line.strip():
             group = line.strip()
-    return {"checks": checks, "context": context, "recommended": recs}
+    sm = re.search(r"(?m)^# Standard\n\n((?:>.*\n?)+)", body)
+    summary = re.sub(r"(?m)^> ?", "", sm.group(1)).strip() if sm else ""
+    return {"summary": summary, "checks": checks, "context": context, "recommended": recs}
 
 warnings = []
 for f, fm in stds:
@@ -150,6 +152,8 @@ for f, fm in sorted(conv, key=lambda x: (obj_order.index(x[1]["applies_to_object
     flag = " ⚑" if fm["status"] in ("Under Evaluation", "Interim") else ""
     out += ["", f"## {fm['title']}", "", f"*Owner: {' and '.join(OWNERS[o]['name'] for o in (fm['owner'] if isinstance(fm['owner'], list) else [fm['owner']]))} · Status: {fm['status']}{flag} · "
             f"Applies to: {', '.join(fm['applies_to'])} · Governs: {', '.join(OBJECTS[o]['name'] for o in fm['applies_to_objects'])}*", ""]
+    if p["summary"]:
+        out += ["\n".join("> " + l if l.strip() else ">" for l in p["summary"].splitlines()), ""]
     for key, name, means in LEVELS:
         if key == "recommended":
             for c in p["context"]:

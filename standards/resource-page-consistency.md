@@ -3,6 +3,7 @@ title: Resource Page Consistency
 section: §3 Resources
 subsection:
 - Resource Construction
+owner: learning-and-ai
 status: Stable
 classification: Design Standard
 applies_to:
@@ -28,9 +29,8 @@ The Online Skeptic shouldn't have to re-learn how to read a resource page at eve
 
 ## What compliance looks like
 
-- Across the course, custom (Rize-authored) resource pages follow similar sectioning conventions (which headings appear, in what order, with what kinds of content under each).
-- Similar content types use similar formatting — if one resource uses a "Key Takeaways" callout, other similar resources in the same course do too.
-  - Note: The specific format requirements (which headings, what's required, where images go) are documented in the Build Guide.
+- **Default.** Across the course, custom (Rize-authored) resource pages follow similar sectioning conventions (which headings appear, in what order, with what kinds of content under each). {review}
+- **Default.** Similar content types use similar formatting — if one resource uses a "Key Takeaways" callout, other similar resources in the same course do too. {review}
 
 ## Cross-cuts
 

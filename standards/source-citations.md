@@ -3,6 +3,7 @@ title: Source Citations
 section: §3 Resources
 subsection:
 - Resource Construction
+owner: learning-and-ai
 status: Stable
 classification: Design Standard
 applies_to:
@@ -26,9 +27,9 @@ Provides academic credibility for ID-authored content. Students who want to dig 
 
 ## What compliance looks like
 
-- Every custom (Rize-authored) resource ends with a Sources section.
-- The Sources section lists materials by descriptive title and links to them.
-- External resources do not carry a Sources section.
+- **Default.** Every custom (Rize-authored) resource ends with a Sources section. {auto}
+- **Default.** The Sources section lists materials by descriptive title and links to them. {auto; review}
+- **Default.** External resources do not carry a Sources section. {auto}
 
 ## Cross-cuts
 

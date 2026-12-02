@@ -19,6 +19,7 @@
       "pipeline_links": [],
       "notion_url": "https://app.notion.com/p/36e0538d038380f59149d4d57c8af0a7",
       "notion_last_edited": "2026-07-09T23:21:40.122Z",
+      "summary": "Every course includes graded assignments and a final project. Assignments, discussions and quizzes are available activity types (projects are constructed using these types); the ID decides whether and how to use them based on the course's learning outcomes. Every unit <i>except the onboarding unit (Unit 1) </i>assesses at least one PLO or CLO through a graded activity.",
       "checks": [
         {
           "level": "default",
@@ -79,6 +80,7 @@
       "pipeline_links": [],
       "notion_url": "https://app.notion.com/p/3720538d038380e08e06c41087503670",
       "notion_last_edited": "2026-07-09T22:27:14.986Z",
+      "summary": "Activity names describe what the activity is about. They do not carry numbering prefixes; the platform handles indexing and labels the activity type.",
       "checks": [
         {
           "level": "default",
@@ -124,6 +126,7 @@
       "pipeline_links": [],
       "notion_url": "https://app.notion.com/p/36e0538d038380a7b394cb73a50a230d",
       "notion_last_edited": "2026-07-09T21:32:29.722Z",
+      "summary": "Strong assignments meet three quality dimensions, in priority order: *Clarity, Utility, Fun.* Every assignment is checkable against all three.",
       "checks": [
         {
           "level": "default",
@@ -235,6 +238,7 @@
       "pipeline_links": [],
       "notion_url": "https://app.notion.com/p/3720538d038381b0a62def2f34ddc0cb",
       "notion_last_edited": "2026-07-09T21:33:09.294Z",
+      "summary": "A Rize Learn assignment submission accepts at most one link (URL) plus any number of file uploads. Design each assignment's Turn In to fit within that limit.",
       "checks": [
         {
           "level": "required",
@@ -265,6 +269,7 @@
       "pipeline_links": [],
       "notion_url": "https://app.notion.com/p/36e0538d0383807b858bc18b999a9f4f",
       "notion_last_edited": "2026-07-09T21:31:37.973Z",
+      "summary": "Every course is built backward from its final project. The final project defines the destination; every preceding assignment, resource, and activity exists because it teaches or practices a skill students need in order to succeed on the final project.",
       "checks": [
         {
           "level": "default",
@@ -320,6 +325,7 @@
       ],
       "notion_url": "https://app.notion.com/p/36e0538d03838014969aff2d896226a4",
       "notion_last_edited": "2026-07-09T21:29:57.717Z",
+      "summary": "Context answers \"what am I doing, and why does it matter?\" It does not teach, instruct, or list requirements.",
       "checks": [
         {
           "level": "default",
@@ -368,6 +374,7 @@
       ],
       "notion_url": "https://app.notion.com/p/36e0538d038380ac8c5eeb7139be974e",
       "notion_last_edited": "2026-07-09T21:29:24.823Z",
+      "summary": "Every course contains exactly 14 units. A unit is a self-contained module of instruction, practice, and assessment, scoped to roughly one week of student work in a standard 14-week semester.",
       "checks": [
         {
           "level": "required",
@@ -408,6 +415,7 @@
       "subsection": [
         "Resource Construction"
       ],
+      "owner": "learning-and-ai",
       "status": "Stable",
       "classification": "Design Standard",
       "applies_to": [
@@ -420,7 +428,26 @@
       ],
       "pipeline_links": [],
       "notion_url": "https://app.notion.com/p/36f0538d0383808b91b7ea66387fac6f",
-      "notion_last_edited": "2026-07-09T21:51:12.448Z"
+      "notion_last_edited": "2026-07-09T21:51:12.448Z",
+      "summary": "When a resource from an earlier unit supports the current unit's work, reference the original. Do not recreate the resource page.",
+      "checks": [
+        {
+          "level": "default",
+          "text": "A resource referenced from a prior unit is linked to the original, not duplicated as a new page in the current unit.",
+          "method": "review",
+          "tags": [],
+          "notes": []
+        },
+        {
+          "level": "default",
+          "text": "The reference labels the source unit explicitly so students see this is the same resource they encountered before.",
+          "method": "review",
+          "tags": [],
+          "notes": []
+        }
+      ],
+      "context": [],
+      "recommended": []
     },
     {
       "id": "discussion-guidelines",
@@ -445,6 +472,7 @@
       "pipeline_links": [],
       "notion_url": "https://app.notion.com/p/36e0538d038380988e95f10bea13886f",
       "notion_last_edited": "2026-07-09T21:30:11.122Z",
+      "summary": "Discussion prompts are subjective and open-ended, with no single correct answer. Every discussion serves one of three purposes:\n\n- Personal Share: Each student contributes something unique to their own experience, and engages with what's unique to peers.\n- Subjective Debate: Students explore a complex topic that admits multiple defensible perspectives, take a clear stance, and defend it with evidence.\n- Invitation for Feedback on Creative Work: Students share original work in progress and ask peers for ideas or critique.",
       "checks": [
         {
           "level": "default",
@@ -511,6 +539,7 @@
       "pipeline_links": [],
       "notion_url": "https://app.notion.com/p/36e0538d038380a4ba46e0184e42e0da",
       "notion_last_edited": "2026-07-09T21:30:14.382Z",
+      "summary": "Responses are optional by default. When responses are included, the discussion provides specific response prompts rather than \"respond to two peers.\" Responses may be required when the discussion is being used for peer review.",
       "checks": [
         {
           "level": "default",
@@ -602,6 +631,7 @@
       ],
       "notion_url": "https://app.notion.com/p/3980538d0383813bb06cd3d7c1c8602e",
       "notion_last_edited": "2026-07-09T21:34:04.787Z",
+      "summary": "Exams (the `exam` doc type — sectioned, single-attempt, timed) are summative instruments. **In Pathways, exams appear only in direct certification-preparation programs (ASM, CFP)** — every other Pathways assessment need is a quiz or an assignment. **In Pillars, exams are used more liberally, following the assessment norms of the course's field.** Quizzes are formative everywhere: two attempts or unlimited, never one.",
       "checks": [
         {
           "level": "default",
@@ -636,6 +666,7 @@
       "subsection": [
         "Specialized Resources"
       ],
+      "owner": "learning-and-ai",
       "status": "Under Evaluation",
       "classification": "Design Standard",
       "applies_to": [
@@ -649,7 +680,53 @@
         "https://app.notion.com/p/3980538d03838184b372fa3082b39f63"
       ],
       "notion_url": "https://app.notion.com/p/36f0538d0383809f8e3be89d3ab84bbf",
-      "notion_last_edited": "2026-07-10T16:07:29.032Z"
+      "notion_last_edited": "2026-07-10T16:07:29.032Z",
+      "summary": "Exemplars illustrate successful application of the skills an assignment assesses. Every exemplar represents A-level work, is placed at the assignment where students need it most (midterm projects, final project stages, multi-step or complex tasks), and is annotated.\n\nExemplar subtypes are:\n\n- **Parallel Exemplar** (preferred for most assignments). The exemplar shows the same kind of work the student is being asked to produce, but on a different topic, brand, or case study. Comes from professional sources, anonymized prior student work, or is ID/SME-created. Requires full annotation — what works, why, and how it scores against the rubric.\n- **Process Walkthrough.** For technical work where the *output* is best shown but the *how* must be original — a screencast of a working app, a demo of a completed dashboard, a code-along of a build. Requires lighter annotation: brief framing and key features to notice. Process walkthroughs show the destination and model what the student's own work looks like in getting there.",
+      "checks": [
+        {
+          "level": "default",
+          "text": "The exemplar represents A-level work (>93% on rubric, or equivalent).",
+          "method": "review",
+          "tags": [],
+          "notes": []
+        },
+        {
+          "level": "default",
+          "text": "Annotation is present, calibrated to the sub-type — full annotation for Parallel Exemplars; brief framing and key-feature callouts for Process Walkthroughs.",
+          "method": "auto+review",
+          "tags": [],
+          "notes": []
+        },
+        {
+          "level": "default",
+          "text": "When the exemplar uses a different scenario, brand, or case study than the student's assignment, a scenario-gap note explains the difference so students don't copy surface details.",
+          "method": "review",
+          "tags": [],
+          "notes": []
+        },
+        {
+          "level": "default",
+          "text": "The exemplar appears at the point in the unit (and in the assignment's Steps) where students most need it.",
+          "method": "review",
+          "tags": [],
+          "notes": []
+        }
+      ],
+      "context": [],
+      "recommended": [
+        {
+          "text": "For Parallel Exemplars especially, a \"What grade would this get?\" section that walks through rubric scoring helps students calibrate. This isn't required, but it's the strongest pattern we've seen.",
+          "method": null,
+          "tags": [],
+          "group": null
+        },
+        {
+          "text": "Exemplars from real-world sources are strongly encouraged.",
+          "method": null,
+          "tags": [],
+          "group": null
+        }
+      ]
     },
     {
       "id": "external-over-custom",
@@ -658,6 +735,7 @@
       "subsection": [
         "Resource Selection"
       ],
+      "owner": "learning-and-ai",
       "status": "Under Evaluation",
       "classification": "Design Standard",
       "applies_to": [
@@ -673,7 +751,39 @@
         "https://app.notion.com/p/3980538d0383818ea8eacdd63082290e"
       ],
       "notion_url": "https://app.notion.com/p/36f0538d0383805bb010d2c1d4d2c460",
-      "notion_last_edited": "2026-07-09T21:51:00.331Z"
+      "notion_last_edited": "2026-07-09T21:51:00.331Z",
+      "summary": "Use quality external resources when they exist, with the **lightest treatment that works**: a bare link where the source speaks for itself; a link plus navigation help (what to focus on, what to skip — page numbers, section names, timestamps) where students would get lost. ID-created (formerly *Rize Remix*) custom content is appropriate only when no suitable external resource exists, when synthesis across multiple sources adds clear value, when tight assignment alignment requires custom content, or when a template or quick-reference tool would genuinely help students.",
+      "checks": [
+        {
+          "level": "default",
+          "text": "External resources use the lightest treatment that works — navigation help is present where an unguided student would get lost, absent where the source speaks for itself.",
+          "method": "review",
+          "tags": [],
+          "notes": []
+        },
+        {
+          "level": "default",
+          "text": "Any custom resource meets at least one of the four conditions above (no suitable external; synthesis adds value; assignment alignment requires custom; quick-reference utility).",
+          "method": "review",
+          "tags": [],
+          "notes": []
+        }
+      ],
+      "context": [],
+      "recommended": [
+        {
+          "text": "Before authoring a new resource, the ID searched for quality external sources (textbooks, professional sites, .edu / .gov).",
+          "method": null,
+          "tags": [],
+          "group": null
+        },
+        {
+          "text": "Candidate resources were evaluated against clarity, relevance, reputability, and density — in that order.",
+          "method": null,
+          "tags": [],
+          "group": null
+        }
+      ]
     },
     {
       "id": "final-project-how-it-scales",
@@ -693,6 +803,7 @@
       "pipeline_links": [],
       "notion_url": "https://app.notion.com/p/36e0538d038380d5bd92f2c69d5994e0",
       "notion_last_edited": "2026-07-10T14:52:17.800Z",
+      "summary": "Final project complexity scales with course level. Higher-level courses demand more independent decision-making, less scaffolding, and more authentic professional contexts.",
       "checks": [
         {
           "level": "default",
@@ -828,6 +939,7 @@
       "pipeline_links": [],
       "notion_url": "https://app.notion.com/p/36e0538d0383807e8c2dddd10ea14191",
       "notion_last_edited": "2026-07-09T21:29:07.205Z",
+      "summary": "Final projects must include iterative feedback cycles, with enough spacing between stages for instructors to deliver feedback and for students to incorporate it. At minimum: a proposal or early-stage submission, at least one draft with instructor feedback, a final submission, and an asynchronous fair. At least one unit must separate any two stages that require students to incorporate feedback. In accelerated 8-week deployments, consecutive feedback-incorporating stages must also land in different calendar weeks.",
       "checks": [
         {
           "level": "default",
@@ -890,6 +1002,7 @@
       "pipeline_links": [],
       "notion_url": "https://app.notion.com/p/36e0538d03838072ad6bd3eb6fb207e4",
       "notion_last_edited": "2026-07-09T21:29:02.694Z",
+      "summary": "Every course includes a final project that produces a tangible, original, portfolio-worthy deliverable. The final project must directly assess every PLO via rubric. It must also assess at least 3 CLOs via rubric. Every student following the assignment correctly produces a unique deliverable.",
       "checks": [
         {
           "level": "default",
@@ -1016,6 +1129,7 @@
       "pipeline_links": [],
       "notion_url": "https://app.notion.com/p/3720538d03838057882afd3ec1b11ab3",
       "notion_last_edited": "2026-07-09T22:05:49.714Z",
+      "summary": "Every informational image carries alt text describing what the image conveys. Decorative images — visual flourishes, stock photos with no information content — carry empty alt text (which is a valid declaration, not a missing field). Alt text is concise (typically under 150 characters); when an image carries information that doesn't fit in alt text, the page describes the image in body text and the alt text is shorter.",
       "checks": [
         {
           "level": "required",
@@ -1096,6 +1210,7 @@
       "pipeline_links": [],
       "notion_url": "https://app.notion.com/p/36e0538d038380b8b4f1e441ee7f9b49",
       "notion_last_edited": "2026-07-09T21:29:27.410Z",
+      "summary": "Every PLO and CLO must be assessed in at least two separate graded assignments or project components.",
       "checks": [
         {
           "level": "required",
@@ -1156,6 +1271,7 @@
       "pipeline_links": [],
       "notion_url": "https://app.notion.com/p/36e0538d0383800cba49ee7d3878a2ce",
       "notion_last_edited": "2026-07-09T21:30:16.438Z",
+      "summary": "All graded assignments are individual work. Group assignments and shared deliverables are not supported.",
       "checks": [
         {
           "level": "required",
@@ -1208,6 +1324,7 @@
       "pipeline_links": [],
       "notion_url": "https://app.notion.com/p/36f0538d038380358366cf85f08f2f89",
       "notion_last_edited": "2026-07-09T22:01:23.715Z",
+      "summary": "The rubric reflects exactly what the activity asked students to do, in two directions:\n\n- Rubric → Steps: Every rubric criterion corresponds to something the activity's Steps explicitly direct students to do.\n- LOs → Rubric: Every learning outcome listed for the activity appears in at least one rubric criterion.",
       "checks": [
         {
           "level": "default",
@@ -1247,6 +1364,7 @@
       "pipeline_links": [],
       "notion_url": "https://app.notion.com/p/36e0538d0383809cb301f4161be1b45a",
       "notion_last_edited": "2026-07-09T21:29:21.849Z",
+      "summary": "Course must include the onboarding tasks specified by the Academic Operations team for the current semester. Onboarding totals 50 points (5% of course points).",
       "checks": [
         {
           "level": "required",
@@ -1291,6 +1409,7 @@
       ],
       "notion_url": "https://app.notion.com/p/36e0538d0383801a9d95de9e58d4d20e",
       "notion_last_edited": "2026-07-09T21:30:19.028Z",
+      "summary": "Each assignment has one primary deliverable. When the work requires multiple artifacts, sub-tasks are structured as scaffolding steps toward the primary deliverable — not as separate Turn Ins.",
       "checks": [
         {
           "level": "default",
@@ -1362,6 +1481,7 @@
       "pipeline_links": [],
       "notion_url": "https://app.notion.com/p/36e0538d03838031bbbae84f21d84c01",
       "notion_last_edited": "2026-07-09T20:42:01.111Z",
+      "summary": "Any required paid materials must be selected and approved during program design, or no later than 1 semester before the course runs.",
       "checks": [
         {
           "level": "required",
@@ -1466,6 +1586,7 @@
       "pipeline_links": [],
       "notion_url": "https://app.notion.com/p/36e0538d03838015a586fdc06c01a6ab",
       "notion_last_edited": "2026-07-10T14:51:57.157Z",
+      "summary": "Points scale with assignment complexity and student effort. Final project components together comprise 20-40% of total course points. Career milestone point carveouts are accounted for in the course template. Weekly workload across non-final-project units is roughly comparable.",
       "checks": [
         {
           "level": "default",
@@ -1540,6 +1661,7 @@
       ],
       "notion_url": "https://app.notion.com/p/3d60538d0383808babb8e760a7c9ecbe",
       "notion_last_edited": "2026-09-09T19:53:00.554Z",
+      "summary": "Every Pillars course with a final exam must include a practice exam in Unit 11. The practice exam is either ‘Show Your Work’ or not, mirroring the final exam’s format, runs in simulated proctoring so students rehearse the Honorlock flow without being proctored, and is worth 10 points.",
       "checks": [
         {
           "level": "default",
@@ -1617,6 +1739,7 @@
       ],
       "notion_url": "https://app.notion.com/p/36e0538d038380b5b2a4fc0dbf4a031c",
       "notion_last_edited": "2026-07-09T21:30:33.389Z",
+      "summary": "Quizzes are formative, low-stakes, and auto-graded. Students get at least two attempts on every quiz. Quizzes are untimed by default. Questions use auto-gradable types; long-form and file-upload question types are exceptions requiring documented justification.",
       "checks": [
         {
           "level": "default",
@@ -1664,6 +1787,7 @@
       "pipeline_links": [],
       "notion_url": "https://app.notion.com/p/36e0538d03838093af0ce79c7fd33900",
       "notion_last_edited": "2026-07-09T21:30:36.708Z",
+      "summary": "Every quiz question carries outcome alignment. Negative response text is provided between attempts so students know they got a question wrong and can revisit the relevant resource before re-attempting. Positive or neutral text is optional but recommended.",
       "checks": [
         {
           "level": "default",
@@ -1718,6 +1842,7 @@
       "pipeline_links": [],
       "notion_url": "https://app.notion.com/p/36e0538d03838095819fd098f883d0e8",
       "notion_last_edited": "2026-07-09T21:30:38.515Z",
+      "summary": "Quizzes have three components: a descriptive title, an instructional framing, and a set of questions. The framing carries any pre-attempt context — topics covered, prerequisite work students should complete, special instructions, and the resources students should review. All graded content lives in the questions.",
       "checks": [
         {
           "level": "default",
@@ -1776,6 +1901,7 @@
       "title": "Resource Naming",
       "section": "§6 Formatting & Style",
       "subsection": [],
+      "owner": "learning-and-ai",
       "status": "Stable",
       "classification": "Design Standard",
       "applies_to": [
@@ -1788,7 +1914,32 @@
       ],
       "pipeline_links": [],
       "notion_url": "https://app.notion.com/p/3720538d03838060a6f5f6b4f74520e7",
-      "notion_last_edited": "2026-07-09T22:27:14.585Z"
+      "notion_last_edited": "2026-07-09T22:27:14.585Z",
+      "summary": "Resource names describe the resource. They do not carry numbering prefixes — no *Resource 1*, *Required Reading*, or *Reading for Week 5*. The platform's resource-page labeling already indicates the item is a resource.",
+      "checks": [
+        {
+          "level": "default",
+          "text": "Resource names describe what the resource is — *Scaling Recipes for Your Event*, *USDA Food Access Atlas Guide*, *Exemplar: Friendsgiving Final Project Draft*.",
+          "method": "review",
+          "tags": [],
+          "notes": []
+        },
+        {
+          "level": "default",
+          "text": "No *Resource 1*, *Required Reading*, *Reading for Week N*.",
+          "method": "auto",
+          "tags": [],
+          "notes": []
+        }
+      ],
+      "context": [
+        {
+          "text": "Cross-references from step descriptions use the descriptive name in **bold** (see References in Course Content).",
+          "method": null,
+          "tags": []
+        }
+      ],
+      "recommended": []
     },
     {
       "id": "resource-page-consistency",
@@ -1797,6 +1948,7 @@
       "subsection": [
         "Resource Construction"
       ],
+      "owner": "learning-and-ai",
       "status": "Stable",
       "classification": "Design Standard",
       "applies_to": [
@@ -1812,7 +1964,26 @@
       ],
       "pipeline_links": [],
       "notion_url": "https://app.notion.com/p/36f0538d038380bdb29fe27277ce6007",
-      "notion_last_edited": "2026-07-09T21:51:07.349Z"
+      "notion_last_edited": "2026-07-09T21:51:07.349Z",
+      "summary": "Within a course, resource pages use predictable structure. Similar heading patterns and consistent formatting for similar content types let students learn the navigation once and re-use that knowledge across units.",
+      "checks": [
+        {
+          "level": "default",
+          "text": "Across the course, custom (Rize-authored) resource pages follow similar sectioning conventions (which headings appear, in what order, with what kinds of content under each).",
+          "method": "review",
+          "tags": [],
+          "notes": []
+        },
+        {
+          "level": "default",
+          "text": "Similar content types use similar formatting — if one resource uses a \"Key Takeaways\" callout, other similar resources in the same course do too.",
+          "method": "review",
+          "tags": [],
+          "notes": []
+        }
+      ],
+      "context": [],
+      "recommended": []
     },
     {
       "id": "resource-step-integration",
@@ -1841,6 +2012,7 @@
       ],
       "notion_url": "https://app.notion.com/p/36f0538d03838024b6e7fc91465a185b",
       "notion_last_edited": "2026-07-09T21:50:44.348Z",
+      "summary": "Every required resource on a unit's page is referenced in at least one step of an activity in that unit. Every step that references a resource references one that exists in this unit, or in another unit via explicit cross-reference (see *Cross-Unit Resource Reuse*).",
       "checks": [
         {
           "level": "default",
@@ -1897,6 +2069,7 @@
       ],
       "notion_url": "https://app.notion.com/p/36f0538d0383805ab0f5e1c890afe8f7",
       "notion_last_edited": "2026-07-09T21:51:23.913Z",
+      "summary": "Every unit provides the required resources necessary to complete the unit’s main assignment. Resources are tied to specific steps in the activity that uses them. Optional resources have a hard cap of two per unit and are limited to three cases (see *What Compliance Looks Like* below).",
       "checks": [
         {
           "level": "default",
@@ -2027,6 +2200,7 @@
       "pipeline_links": [],
       "notion_url": "https://app.notion.com/p/3a00538d038381499a91d33527366dcb",
       "notion_last_edited": "2026-07-17T19:56:20.187Z",
+      "summary": "Any exam question whose prompt requires students to show their work has the Show Your Work toggle enabled, and Show Your Work sections are placed last in the exam. The toggle is the sole work-submission mechanism — it supersedes the legacy Work Submission / Upload Your Work pattern; never ship both.",
       "checks": [
         {
           "level": "default",
@@ -2075,6 +2249,7 @@
       "pipeline_links": [],
       "notion_url": "https://app.notion.com/p/36e0538d03838062a1c3ec601e19ef42",
       "notion_last_edited": "2026-07-09T21:31:36.797Z",
+      "summary": "Every unit is organized around a single topic or skill, expressed operationally as one major activity plus one minor activity. All graded work, resources, and discussions within a unit connect to that topic.",
       "checks": [
         {
           "level": "default",
@@ -2135,6 +2310,7 @@
       "pipeline_links": [],
       "notion_url": "https://app.notion.com/p/3ad0538d038381dd99cffb13a34487ce",
       "notion_last_edited": "2026-07-30T14:59:39.336Z",
+      "summary": "Every sizing instruction in student copy gives a lower and an upper bound — \"300–500 words,\" \"2–3 sentences.\" \"At least N\" never appears.",
       "checks": [
         {
           "level": "default",
@@ -2174,6 +2350,7 @@
       "subsection": [
         "Resource Construction"
       ],
+      "owner": "learning-and-ai",
       "status": "Stable",
       "classification": "Design Standard",
       "applies_to": [
@@ -2186,7 +2363,33 @@
       ],
       "pipeline_links": [],
       "notion_url": "https://app.notion.com/p/36f0538d03838086951def2082b678bf",
-      "notion_last_edited": "2026-07-09T21:51:05.216Z"
+      "notion_last_edited": "2026-07-09T21:51:05.216Z",
+      "summary": "Custom (Rize-authored) resources are required to list their sources. External resources do not need a Sources section — the link is the source.",
+      "checks": [
+        {
+          "level": "default",
+          "text": "Every custom (Rize-authored) resource ends with a Sources section.",
+          "method": "auto",
+          "tags": [],
+          "notes": []
+        },
+        {
+          "level": "default",
+          "text": "The Sources section lists materials by descriptive title and links to them.",
+          "method": "auto+review",
+          "tags": [],
+          "notes": []
+        },
+        {
+          "level": "default",
+          "text": "External resources do not carry a Sources section.",
+          "method": "auto",
+          "tags": [],
+          "notes": []
+        }
+      ],
+      "context": [],
+      "recommended": []
     },
     {
       "id": "steps-quality",
@@ -2217,6 +2420,7 @@
       ],
       "notion_url": "https://app.notion.com/p/36e0538d0383806aa942f31320e83e30",
       "notion_last_edited": "2026-07-09T23:21:45.602Z",
+      "summary": "Steps are titled, action-oriented, and integrated with required resources. Steps do not teach.",
       "checks": [
         {
           "level": "default",
@@ -2283,6 +2487,7 @@
       "subsection": [
         "Specialized Resources"
       ],
+      "owner": "learning-and-ai",
       "status": "Stable",
       "classification": "Design Standard",
       "applies_to": [
@@ -2294,7 +2499,33 @@
       ],
       "pipeline_links": [],
       "notion_url": "https://app.notion.com/p/36f0538d038380cc97eadf88a89ee2b5",
-      "notion_last_edited": "2026-07-09T21:49:18.049Z"
+      "notion_last_edited": "2026-07-09T21:49:18.049Z",
+      "summary": "Templates are provided for assignments where students must reproduce a specific document structure. Templates are referenced at the exact step in the assignment where students need them and are provided in a format that lets students get their own working copy without organizational setup overhead.",
+      "checks": [
+        {
+          "level": "default",
+          "text": "The template is linked from within the Steps, at the point of use.",
+          "method": "auto+review",
+          "tags": [],
+          "notes": []
+        },
+        {
+          "level": "default",
+          "text": "The template is provided in a format that supports student copy or access without setup friction.",
+          "method": "review",
+          "tags": [],
+          "notes": []
+        },
+        {
+          "level": "default",
+          "text": "The template includes only the structure students need to reproduce, not pre-filled content that does the assignment for them.",
+          "method": "review",
+          "tags": [],
+          "notes": []
+        }
+      ],
+      "context": [],
+      "recommended": []
     },
     {
       "id": "three-heading-structure",
@@ -2322,6 +2553,7 @@
       "pipeline_links": [],
       "notion_url": "https://app.notion.com/p/36e0538d0383803e81f0f50d2e873532",
       "notion_last_edited": "2026-07-09T21:30:58.594Z",
+      "summary": "Every assignment and every discussion uses three sections, in this order: Turn In (what students submit), Context (set the stage), and Steps (what students do).",
       "checks": [
         {
           "level": "default",
@@ -2358,6 +2590,7 @@
       "pipeline_links": [],
       "notion_url": "https://app.notion.com/p/36e0538d038380988fa4d12be8257bea",
       "notion_last_edited": "2026-07-09T20:42:51.531Z",
+      "summary": "Every course totals 1000 points.",
       "checks": [
         {
           "level": "required",
@@ -2404,6 +2637,7 @@
       ],
       "notion_url": "https://app.notion.com/p/36e0538d038380a8a6bcc67fd0385f5a",
       "notion_last_edited": "2026-07-09T23:22:35.184Z",
+      "summary": "The Turn In section enumerates every deliverable students will submit, with formats and lengths. It does not restate instructions from Steps.",
       "checks": [
         {
           "level": "default",
@@ -2468,6 +2702,7 @@
       ],
       "notion_url": "https://app.notion.com/p/36e0538d03838033b7adccf2b02afaa5",
       "notion_last_edited": "2026-07-09T21:28:40.115Z",
+      "summary": "No unit contains more than two substantive graded activities. Onboarding items in Unit 1 are excluded from the count — Unit 1's onboarding bundle is a structural exception.",
       "checks": [
         {
           "level": "default",
@@ -2506,6 +2741,7 @@
       "pipeline_links": [],
       "notion_url": "https://app.notion.com/p/3720538d03838077bccafee2c3fef3b3",
       "notion_last_edited": "2026-07-30T15:01:00.167Z",
+      "summary": "The structural primitive is the *Unit*, not the *Week*. Course copy that references upcoming or prior content uses \"in Unit 7\" or \"you'll return to this in Unit 9\" — not \"next week\" or \"Week 7.\"",
       "checks": [
         {
           "level": "default",

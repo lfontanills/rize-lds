@@ -3,6 +3,7 @@ title: Templates
 section: §3 Resources
 subsection:
 - Specialized Resources
+owner: learning-and-ai
 status: Stable
 classification: Design Standard
 applies_to:
@@ -25,9 +26,9 @@ Templates let students skip the cosmetic setup work — margins, sections, headi
 
 ## What compliance looks like
 
-- The template is linked from within the Steps, at the point of use.
-- The template is provided in a format that supports student copy or access without setup friction. (The specific format convention — copy-link URLs for cloud documents, downloadable files for desktop applications — lives in the Build Guide.)
-- The template includes only the structure students need to reproduce, not pre-filled content that does the assignment for them.
+- **Default.** The template is linked from within the Steps, at the point of use. {auto; review}
+- **Default.** The template is provided in a format that supports student copy or access without setup friction. {review}
+- **Default.** The template includes only the structure students need to reproduce, not pre-filled content that does the assignment for them. {review}
 
 ## Cross-cuts
 

@@ -3,6 +3,7 @@ title: Cross-Unit Resource Reuse
 section: §3 Resources
 subsection:
 - Resource Construction
+owner: learning-and-ai
 status: Stable
 classification: Design Standard
 applies_to:
@@ -26,8 +27,8 @@ A single source of truth keeps versions aligned (changes to the original propaga
 
 ## What compliance looks like
 
-- A resource referenced from a prior unit is linked to the original, not duplicated as a new page in the current unit.
-- The reference labels the source unit explicitly so students see this is the same resource they encountered before.
+- **Default.** A resource referenced from a prior unit is linked to the original, not duplicated as a new page in the current unit. {review}
+- **Default.** The reference labels the source unit explicitly so students see this is the same resource they encountered before. {review}
 
 ## Cross-cuts
 

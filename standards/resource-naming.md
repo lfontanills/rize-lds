@@ -2,6 +2,7 @@
 title: Resource Naming
 section: §6 Formatting & Style
 subsection: []
+owner: learning-and-ai
 status: Stable
 classification: Design Standard
 applies_to:
@@ -25,10 +26,10 @@ A descriptive name gives students and IDs a durable handle. *Required Reading* r
 
 ## What compliance looks like
 
-- Resource names describe what the resource is — *Scaling Recipes for Your Event*, *USDA Food Access Atlas Guide*, *Exemplar: Friendsgiving Final Project Draft*.
-- No *Resource 1*, *Required Reading*, *Reading for Week N*.
-- The convention applies whether the resource is Tier 1 (light-touch link), Tier 2 (guided external source), or Tier 3 (Rize Remix page).
-- Cross-references from step descriptions use the descriptive name in **bold** (see References in Course Content).
+- **Default.** Resource names describe what the resource is — *Scaling Recipes for Your Event*, *USDA Food Access Atlas Guide*, *Exemplar: Friendsgiving Final Project Draft*. {review}
+- **Default.** No *Resource 1*, *Required Reading*, *Reading for Week N*. {auto}
+
+Cross-references from step descriptions use the descriptive name in **bold** (see References in Course Content).
 
 ## Cross-cuts
 
