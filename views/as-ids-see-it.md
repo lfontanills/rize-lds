@@ -687,9 +687,10 @@
 
 **Default**: do this unless you have a good reason; deviations go through Learning & AI.
 
-- The template is linked from within the Steps, at the point of use. ⚙ + review
 - The template is provided in a format that supports student copy or access without setup friction.
 - The template includes only the structure students need to reproduce, not pre-filled content that does the assignment for them.
+
+→ The template is linked from within the Steps, at the point of use. See Resource-Step Integration.
 
 
 # Every page

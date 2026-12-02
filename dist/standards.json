@@ -2504,13 +2504,6 @@
       "checks": [
         {
           "level": "default",
-          "text": "The template is linked from within the Steps, at the point of use.",
-          "method": "auto+review",
-          "tags": [],
-          "notes": []
-        },
-        {
-          "level": "default",
           "text": "The template is provided in a format that supports student copy or access without setup friction.",
           "method": "review",
           "tags": [],
@@ -2524,7 +2517,13 @@
           "notes": []
         }
       ],
-      "context": [],
+      "context": [
+        {
+          "text": "The template is linked from within the Steps, at the point of use. See Resource-Step Integration.",
+          "method": null,
+          "tags": []
+        }
+      ],
       "recommended": []
     },
     {
