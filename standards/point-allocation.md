@@ -15,7 +15,7 @@ notion_last_edited: '2026-07-10T14:51:57.157Z'
 
 # Standard
 
-> Points scale with assignment complexity and student effort. Final project components together comprise 20-40% of total course points. Career milestone point carveouts are accounted for in the course template. Weekly workload across non-final-project units is roughly comparable.
+> Points scale with assignment complexity and student effort. Final project components together comprise 20-40% of total course points. Weekly workload across non-final-project units is roughly comparable.
 
 ## Why
 
