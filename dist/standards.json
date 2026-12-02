@@ -53,7 +53,9 @@
           "tags": []
         }
       ],
-      "recommended": []
+      "recommended": [],
+      "why": "Different activity types do different jobs. Assignments assess skill application. Discussions surface subjective engagement, peer learning, and perspective-taking — but only when the prompt genuinely calls for that. Quizzes support knowledge-level recall and formative self-checks — but only when there is recall worth checking. If a unit's graded work doesn't assess one of the course's stated outcomes, the unit isn't earning its place.",
+      "open_items": "None\n\n<p />"
     },
     {
       "id": "activity-naming",
@@ -100,7 +102,9 @@
           "tags": []
         }
       ],
-      "recommended": []
+      "recommended": [],
+      "why": "Numbering prefixes like \"Assignment 1\" or \"Quiz 4\" repeat information the platform already surfaces and force every cross-reference in the course to either invoke the same generic label or invent a separate descriptive name. Descriptive names give students and IDs a single durable handle for the activity — usable in step descriptions, rubric criteria, and resource pages without lookup.",
+      "open_items": ""
     },
     {
       "id": "assignment-guidelines",
@@ -207,7 +211,9 @@
           "tags": [],
           "group": "**Fun**"
         }
-      ]
+      ],
+      "why": "An engaging assignment is worthless if students can't tell what to do; a clear assignment is worthless if students can't tell why it matters. Build clarity first, then utility, then space for genuine engagement. This is the assignment-quality framework, derived from the Foundational Principle *Clarity > Utility > Fun*.",
+      "open_items": ""
     },
     {
       "id": "assignment-submission-limits",
@@ -237,7 +243,9 @@
         }
       ],
       "context": [],
-      "recommended": []
+      "recommended": [],
+      "why": "The platform's submission field allows a single link and multiple file attachments — *with engineering work this could change.* Designing a deliverable that expects students to submit several links sets them up to fail at the moment of submission, which breaks the *Online Skeptic's* trust in a clear path.",
+      "open_items": ""
     },
     {
       "id": "backwards-design",
@@ -280,7 +288,9 @@
           "tags": [],
           "group": null
         }
-      ]
+      ],
+      "why": "Assignment design is the priority. The single highest-leverage thing an ID can do is decide what students produce and how these productions build to the portfolio-worthy work at the end of the course. <i>A student can always find another resource, but they can’t find another assignment.</i>\n\nBackwards design is the discipline that prevents a course from accumulating “nice to have” content, like readings without assignments to attach to or discussions that are pleasant but unconnected to skill progressions. If you can't say what final-project skill an assignment builds, the assignment doesn't belong.",
+      "open_items": ""
     },
     {
       "id": "context-quality",
@@ -328,7 +338,9 @@
           "tags": [],
           "group": null
         }
-      ]
+      ],
+      "why": "Context is where the assignment connects to a professional scenario, the final project, and the student's life outside the course. It is the assignment's motivational layer.",
+      "open_items": "**From the F26 revision doc (Revision 3), pending fall data:** add a length discipline to compliance — Context is **under 200 words** telling students what they're doing this week and why (orient + provide context to the task ahead). Lets students understand \"here's the scenario/scope of the problem I'm working within.\" Promote into *What compliance looks like* if the revision program confirms."
     },
     {
       "id": "course-structure",
@@ -360,7 +372,9 @@
         }
       ],
       "context": [],
-      "recommended": []
+      "recommended": [],
+      "why": "Fourteen units is the structural primitive that lets the same course run across different academic calendars without renaming, merging, or recutting the content. Compressed-calendar adaptations repackage the 14 units; they do not redesign them. From the student's side, a consistent one-week unit rhythm keeps workload legible and predictable — what <i>the Online Skeptic</i> needs to plan their time.",
+      "open_items": "Standard workload estimates per unit are not yet defined. See Standards Pipeline (Appendix C)."
     },
     {
       "id": "criterion-level-lo-mapping",
@@ -399,7 +413,9 @@
         }
       ],
       "context": [],
-      "recommended": []
+      "recommended": [],
+      "why": "Criterion-level mapping makes the assessment architecture legible. Students can tell which work goes towards which outcome, and instructors can see whether an outcome is concentrated in one criterion or distributed across many. When every outcome has a visible home on the rubric, the grade is never a black box — students can see exactly where each outcome is earned (*No Surprises*).",
+      "open_items": "- On hold (Laura, 12/2): whether the outcome-mapping checks are Required (and who owns this standard) waits for the data review of the revision spec."
     },
     {
       "id": "cross-unit-resource-reuse",
@@ -436,7 +452,9 @@
         }
       ],
       "context": [],
-      "recommended": []
+      "recommended": [],
+      "why": "A single source of truth keeps versions aligned (changes to the original propagate); explicit labeling helps students recognize the recurring resource and not assume they have to re-engage with new material. Duplication produces two pages with the same content that drift apart and confuse students about which is current.",
+      "open_items": ""
     },
     {
       "id": "discussion-guidelines",
@@ -502,7 +520,9 @@
           "tags": [],
           "group": null
         }
-      ]
+      ],
+      "why": "Discussions exist to surface what only peer interaction can produce — perspective, debate, feedback on original work. When a discussion prompt has a single right answer (\"name three types of X\"), it's an assignment disguised as a discussion, and students recognize it as busywork. The three-purpose taxonomy is the operational definition of \"subjective and open-ended\": if the prompt doesn't fit one of the three purposes, it doesn't belong in a discussion.",
+      "open_items": ""
     },
     {
       "id": "discussion-responses",
@@ -546,7 +566,9 @@
         }
       ],
       "context": [],
-      "recommended": []
+      "recommended": [],
+      "why": "Required peer responses produce superficial engagement — students post the minimum and move on. Specific response prompts (\"challenge or build on a peer's framework choice\"; \"share a similar experience from a different industry\") give students something to actually do.",
+      "open_items": ""
     },
     {
       "id": "emphasis-as-semantic",
@@ -597,7 +619,9 @@
           "tags": []
         }
       ],
-      "recommended": []
+      "recommended": [],
+      "why": "Screen readers can be configured to announce emphasized text. When emphasis carries meaning (\"**warning:** this changes the gradebook\"), the announcement adds information. When emphasis is decorative (every other word bolded for visual interest), the announcement adds noise and the emphasis loses meaning for sighted users too.",
+      "open_items": ""
     },
     {
       "id": "emphasis-discipline",
@@ -647,7 +671,9 @@
           "tags": []
         }
       ],
-      "recommended": []
+      "recommended": [],
+      "why": "Bold and italics carry meaning (see Accessibility hub: Emphasis as Semantic). This standard adds the usage convention specific to Rize content: a bolded phrase signals *this is a thing in the course* or *this is a key term*; an italicized phrase signals voice, technical vocabulary, or an external title. Mixing the two — bolding what should be italicized, or italicizing a course content reference — produces inconsistent visual cues that students and reviewers can't decode.",
+      "open_items": ""
     },
     {
       "id": "exam-use",
@@ -695,7 +721,9 @@
           "tags": []
         }
       ],
-      "recommended": []
+      "recommended": [],
+      "why": "An exam makes a claim: *this measures what you've learned — one shot, under constraint.* That's the right claim in a course whose students are headed for a real proctored exam (SoA, CFP Board), where practicing the format is part of the preparation. It's the wrong claim in a formative Pathways course, where assessment exists to drive review and build confidence — a one-shot instrument there just converts a learning moment into a penalty. Pillars fields carry their own assessment cultures; exams there follow the field's norms rather than Pathways defaults.",
+      "open_items": "- On hold (Laura, 12/2): whether \"Exams sit in the Exams assignment group\" is Required (platform) or Default waits until Laura checks Psyque.\n- In Pillars, exam use is justified by field norms — the interim Pillars standards will make this concrete."
     },
     {
       "id": "exemplars",
@@ -760,7 +788,9 @@
           "tags": [],
           "group": null
         }
-      ]
+      ],
+      "why": "In the absence of live instructions, students can’t ask “in the moment” questions about execution that occur in the classroom environment, so IDs need to predict the sticking points of an assignment and provide concrete models for students to use. \n\nAn annotated exemplar is a teaching artifact that lets students calibrate their own work against a concrete standard. Annotation is the design difference between showing a deliverable and modeling the standard the deliverable meets.",
+      "open_items": "**From the F26 revision doc (Revision 8), pending fall data:** sharpen placement into a requirement — an exemplar is **required for final-project stages and the course's highest-stakes assignments**; everywhere else it's the best clarity-per-hour you can buy. Promote into the Standard if the revision program confirms. *(Rev 8 originally said \"benchmark assignments\" — that category retired with the F26 skills remap. Nearest S27 analog if a sharper trigger is wanted: assignments whose rubric criteria carry multiple mapped skills.)*"
     },
     {
       "id": "external-over-custom",
@@ -813,7 +843,9 @@
           "tags": [],
           "group": null
         }
-      ]
+      ],
+      "why": "Quality external sources are often better than ID-authored equivalents, and ID time is better spent on integration and scaffolding than on content creation. The treatment gradient is an effort discipline: every level up costs ID time that assignment design needs more. When evaluating candidate resources, test *clarity, relevance, reputability, density of information — in that order.* A clearer source from a less prestigious author beats a dense, authoritative one students can't follow.",
+      "open_items": "**From the F26 revision doc (Revision 5) + the resource linking & blocks test, pending fall data:** (1) the navigation-help trigger — any resource over **1000 words or ~10 minutes of viewing** needs orientation scaffolding (which sections to read, what to look for); content-team videos exempt for now (no good container). (2) *Where* that framing lives — resource page vs. inline in the step vs. a resource card — is in test; see [Resource linking & blocks](https://app.notion.com/p/3980538d03838136a67bd97490a2879e). Promote what the data confirms.\n\n*(Absorbed the retired Resource Tiers standard, 2026-07-09.)*"
     },
     {
       "id": "final-project-how-it-scales",
@@ -945,7 +977,9 @@
           ],
           "group": "**400 — Capstone.** In design and scope, the project should:"
         }
-      ]
+      ],
+      "why": "A 100-level student following a guided template and a 400-level student deploying a live product are both producing portfolio-worthy work. The difference is the weight of the choices they're making and the independence they're exercising. The standard is not “the deliverable is bigger” — the standard is “the student is doing more of the thinking.”",
+      "open_items": ""
     },
     {
       "id": "final-project-milestones-and-feedback-cadence",
@@ -1004,7 +1038,9 @@
         }
       ],
       "context": [],
-      "recommended": []
+      "recommended": [],
+      "why": "Iterative feedback turns the final project from a one-shot high-stakes event into a scaffolded learning experience. Spacing exists to protect time for students receiving feedback and producing a revised version. \n\nThe underlying intent is about a week of calendar time between a draft and the next submission that requires feedback incorporation, especially when a prior stage is graded. Restating the rule in units (our scheduling primitive) makes it scale across calendar deployments: one unit between stages is one week in a standard 14-week deployment but only about half a week in an accelerated 8-week deployment — which is why 8-week deployments carry the additional calendar-week rule. A draft and a final in the same calendar week give students no real time to incorporate feedback, no matter how many units sit between them.",
+      "open_items": ""
     },
     {
       "id": "final-project-what-it-is",
@@ -1071,7 +1107,9 @@
           "tags": [],
           "group": null
         }
-      ]
+      ],
+      "why": "The final project is the artifact that gives the course its professional credibility. It’s what a student points to in a job interview, and what we point to when defending the claim that the course teaches what it says it teaches. Students should leave the course genuinely excited about—and proud of—what they produced.\n\nFinal-project outputs that depend on the individual student's research, choices, or scenario are also our most durable AI-resistance mechanism — work rooted in a student's own decisions is harder to generate from a generic prompt than work that asks for a generic answer.",
+      "open_items": ""
     },
     {
       "id": "format-variance-rubric-anchors",
@@ -1115,7 +1153,9 @@
           "tags": [],
           "group": null
         }
-      ]
+      ],
+      "why": "The criterion \"Strong visual communication\" means different things on a slide deck (visual hierarchy, contrast, restraint), a document (typography, white space, integrated figures), and a video (pacing, framing, on-screen text). A criterion that applies the same descriptor across formats either undergrades the format that needs different things or invites inconsistent grading across student submissions.",
+      "open_items": ""
     },
     {
       "id": "heading-hierarchy",
@@ -1153,7 +1193,9 @@
         }
       ],
       "context": [],
-      "recommended": []
+      "recommended": [],
+      "why": "Screen readers use heading structure to let students navigate a page — \"jump to the next section,\" \"list all headings on this page.\" A heading hierarchy with skipped levels or styled-as-heading text that isn't actually structural makes the page unnavigable for screen reader users.",
+      "open_items": ""
     },
     {
       "id": "hyperlink-text",
@@ -1191,7 +1233,9 @@
         }
       ],
       "context": [],
-      "recommended": []
+      "recommended": [],
+      "why": "Screen readers can be configured to read links out of context — for example, listing every link on a page. Link text has to make sense on its own. \"Click here\" tells a screen reader user nothing about where the link goes; \"Download the annual report\" or \"Review the USDA Food Access Atlas\" tells them what they need to know.",
+      "open_items": ""
     },
     {
       "id": "image-alt-text",
@@ -1250,7 +1294,9 @@
           "tags": [],
           "group": null
         }
-      ]
+      ],
+      "why": "A screen reader user encountering an image without alt text hears the file name read aloud — meaningless. The same user encountering a decorative image with descriptive alt text hears extraneous noise that disrupts the page's flow. The standard is to declare the image's role explicitly — informational with descriptive alt, or decorative with empty alt — rather than leaving the question implicit.",
+      "open_items": ""
     },
     {
       "id": "image-quality",
@@ -1295,7 +1341,9 @@
           "tags": [],
           "group": null
         }
-      ]
+      ],
+      "why": "Images that render too small at standard zoom levels are inaccessible to students with low vision, even when alt text is present. Low-resolution images that pixelate at higher zoom levels create the same problem. The 558-pixel minimum is the resolution threshold the platform's content area requires for readable display across devices and zoom levels.",
+      "open_items": ""
     },
     {
       "id": "learning-outcome-assessment-frequency",
@@ -1333,7 +1381,9 @@
         }
       ],
       "context": [],
-      "recommended": []
+      "recommended": [],
+      "why": "This is a strict accreditation requirement. A learning outcome measured only once is a learning outcome we can’t defend. \n\nAdditionally, two-point measurement gives students multiple opportunities to demonstrate mastery and gives instructors multiple data points to evaluate it.",
+      "open_items": ""
     },
     {
       "id": "lists",
@@ -1371,7 +1421,9 @@
         }
       ],
       "context": [],
-      "recommended": []
+      "recommended": [],
+      "why": "Screen readers announce list structure (\"list with 5 items\") so users with screen readers know when they're entering a sequence and when they leave it. Manual dashes or numbers typed at the start of paragraphs render visually like a list but are read as a wall of disconnected sentences. The editor's list tools produce the semantic markup screen readers depend on.",
+      "open_items": ""
     },
     {
       "id": "no-group-work",
@@ -1421,7 +1473,9 @@
           "tags": [],
           "group": null
         }
-      ]
+      ],
+      "why": "The platform does not support group assignments or shared submissions. The design implications follow: grades cannot depend on another student's contribution; collaborative pedagogy must be structured as parallel individual work with peer touchpoints.",
+      "open_items": ""
     },
     {
       "id": "no-surprises",
@@ -1458,7 +1512,9 @@
           "tags": []
         }
       ],
-      "recommended": []
+      "recommended": [],
+      "why": "Students should only be assessed on work the activity told them they'd be assessed on. The rubric is where that contract gets enforced — if a criterion grades something Steps never asked for, students are being judged on a hidden requirement; if an LO is attached to the activity but doesn't appear in the rubric, the LO is decorative rather than measured. Both failures break trust in the design.",
+      "open_items": ""
     },
     {
       "id": "onboarding-unit",
@@ -1494,7 +1550,9 @@
         }
       ],
       "context": [],
-      "recommended": []
+      "recommended": [],
+      "why": "Students arrive at Rize from many different institutional contexts and bring different assumptions about how the LMS works, what the policies are, and where to go when something breaks. A consistent first-unit onboarding ensures that nobody starts the actual content while still unsure how to submit a file or where to ask a question. \n\n*The onboarding goal is to minimize assumptions* about students’ starting points, give them an early win, and provide a clear runway into the content.",
+      "open_items": ""
     },
     {
       "id": "one-primary-deliverable-per-assignment",
@@ -1541,7 +1599,9 @@
         }
       ],
       "context": [],
-      "recommended": []
+      "recommended": [],
+      "why": "\"Assignments within assignments\" is the symptom students name when they encounter scope creep: an assignment that asks for three documents, a video, and a reflection feels like four assignments stacked together. One primary deliverable, with supporting work either folded into Steps (drafts, evidence, working notes) or split into separate assignments with their own scoping. *Respect the learners*' ability to plan their time: scope they can see is scope they can plan around.",
+      "open_items": ""
     },
     {
       "id": "outcome-alignment-on-rubric-criteria",
@@ -1590,7 +1650,9 @@
         }
       ],
       "context": [],
-      "recommended": []
+      "recommended": [],
+      "why": "The artifact that does the assessing is where the alignment record needs to live. In portfolio courses, the rubric measures; rubric criteria carry the outcomes. In cert-prep courses, the question measures; the question carries the outcomes. Tagging outcomes at the activity level creates a parallel record that drifts from the actual assessment and degrades traceability. If an outcome doesn't fit any criterion or any question, the rubric or the question set needs redesign.",
+      "open_items": "- On hold (Laura, 12/2): whether the outcome-mapping checks are Required (and who owns this standard) waits for the data review of the revision spec."
     },
     {
       "id": "paid-materials-approval",
@@ -1634,7 +1696,9 @@
         }
       ],
       "context": [],
-      "recommended": []
+      "recommended": [],
+      "why": "Students and partner colleges need time to procure materials without late-stage cost surprises. Paid materials affect enrollment decisions and partner agreements.",
+      "open_items": ""
     },
     {
       "id": "pdf-accessibility",
@@ -1679,7 +1743,9 @@
         }
       ],
       "context": [],
-      "recommended": []
+      "recommended": [],
+      "why": "PDFs are commonly inaccessible — scanned-image PDFs are unreadable to screen readers, and even text-based PDFs frequently have broken reading order, untagged tables, and missing alt text on figures. A web-native alternative (a resource page in the platform, a link to an HTML version of the source) is almost always more accessible.",
+      "open_items": ""
     },
     {
       "id": "peer-review-grading",
@@ -1722,7 +1788,9 @@
           "tags": []
         }
       ],
-      "recommended": []
+      "recommended": [],
+      "why": "Peer feedback is a real pedagogical good — students learn by giving feedback and by receiving it. But peer feedback varies wildly in quality, and tying a student's grade to whether their peers happened to write a thoughtful review punishes them for someone else's effort (or lack of it). Separating the peer-review *task* (effort-based, low-stakes) from the work being reviewed (graded on its own merit) keeps grading fair and predictable.",
+      "open_items": ""
     },
     {
       "id": "performance-level-descriptors",
@@ -1780,7 +1848,9 @@
           "tags": [],
           "group": null
         }
-      ]
+      ],
+      "why": "*While all rubrics are, by definition, subjective, students should quickly understand what they need to do to achieve a certain grade on a criterion.* \"Names at least three differences\" works; \"shows sophisticated understanding\" doesn't — two graders won't agree on *sophisticated*, and a student can't check their own work against it. A rubric that says \"good submission\" at Meets and \"great submission\" at Exceeds has told the student nothing about how to move between them. Descriptors are where the rubric stops being a grading tool and starts being a teaching tool.\n\n*Addresses recurring student feedback: \"Grading felt arbitrary.\" See the [testing observation](https://drive.google.com/file/d/1aaHjRDMkW1IYcxM92TezLLQJWSjiJMzw/view?usp=sharing) (11:51–14:08) for how a student walks through a rubric and which moves confuse them.*",
+      "open_items": "None\n\n*(Observability rule elevated from the F26 revision doc, Revision 7 — 2026-07-09. Its traceability half was already covered by No Surprises.)*"
     },
     {
       "id": "point-allocation",
@@ -1844,7 +1914,9 @@
         }
       ],
       "context": [],
-      "recommended": []
+      "recommended": [],
+      "why": "Points are the contract the course makes with the student about where their time should go. A point distribution that doesn't match the work — a light-touch discussion worth the same as a multi-hour synthesis, or a major project component buried under a stack of low-stakes points — breaks that contract and students stop trusting the design. *Harder, more time-intensive assignments are worth more grade points than shorter, simpler ones.*\n\n*Role play the student:* If you were planning your week from the points alone, would you allocate your effort where the course needs you to?",
+      "open_items": ""
     },
     {
       "id": "practice-exam",
@@ -1916,7 +1988,9 @@
         }
       ],
       "context": [],
-      "recommended": []
+      "recommended": [],
+      "why": "The final exam is the highest-weighted deliverable in the course and the first time students use Honorlock. The practice gives students a chance to troubleshoot setup problems (webcam, browser guard, the work-upload screen). It’s intentionally kept low-stakes, but graded so that students are more likely to complete it. This helps to m*inimize assumptions* about what students arrive knowing about technology, give them an early win, and provide a clear runway into the final.",
+      "open_items": "- Unit 11 assumes the 14-week schedule; Pillars has no 8-week schedule yet."
     },
     {
       "id": "quiz-policies",
@@ -1966,7 +2040,9 @@
         }
       ],
       "context": [],
-      "recommended": []
+      "recommended": [],
+      "why": "Quizzes earn their place by being fast feedback for students and low overhead for instructors. Auto-grading is what makes that possible. A quiz that requires manual grading at scale stops being a formative check and becomes an instructor backlog.",
+      "open_items": ""
     },
     {
       "id": "quiz-question-design",
@@ -2017,7 +2093,9 @@
           "tags": [],
           "group": null
         }
-      ]
+      ],
+      "why": "The two-attempts policy only does pedagogical work if students learn something between attempts. Negative response text plus a pointer to the resource where the concept is taught turns the second attempt from a guessing rerun into a focused review. IDs may go further — per-answer explanations, distractor analysis, \"why this answer was tempting\" framing — but those moves are not required.",
+      "open_items": ""
     },
     {
       "id": "quiz-structure",
@@ -2067,7 +2145,9 @@
           "tags": []
         }
       ],
-      "recommended": []
+      "recommended": [],
+      "why": "A quiz is a contained learning artifact. The student arrives, reads what the quiz covers and what to review beforehand, attempts the questions, and gets formative feedback. The framing exists to set them up; the questions do the assessment work.",
+      "open_items": ""
     },
     {
       "id": "references-in-course-content",
@@ -2114,7 +2194,9 @@
           "tags": []
         }
       ],
-      "recommended": []
+      "recommended": [],
+      "why": "A bold descriptive name does three things at once: students can scan and identify what's being referenced; the formatting signals *this is a thing in the course, not just a phrase*; the convention works whether the reference is plain text or a hyperlink. Hyperlinks carry their own constraint — see Accessibility hub: Hyperlink Text.",
+      "open_items": ""
     },
     {
       "id": "resource-naming",
@@ -2157,7 +2239,9 @@
           "tags": []
         }
       ],
-      "recommended": []
+      "recommended": [],
+      "why": "A descriptive name gives students and IDs a durable handle. *Required Reading* repeats the platform's affordance and tells students nothing about what they're reading or why; the descriptive name does both.",
+      "open_items": ""
     },
     {
       "id": "resource-page-consistency",
@@ -2194,7 +2278,9 @@
         }
       ],
       "context": [],
-      "recommended": []
+      "recommended": [],
+      "why": "The Online Skeptic shouldn't have to re-learn how to read a resource page at every unit. Consistency is a respect-for-time discipline: students who recognize the structure of a custom page from earlier units can scan to the section they need rather than reading top-to-bottom every time.",
+      "open_items": ""
     },
     {
       "id": "resource-step-integration",
@@ -2249,7 +2335,9 @@
         }
       ],
       "context": [],
-      "recommended": []
+      "recommended": [],
+      "why": "This rule prevents steps that point at resources that don’t exist (phantom references) that break student trust. It also prevents superfluous resources from cluttering the unit page. Resources in a unit need to earn their place.",
+      "open_items": ""
     },
     {
       "id": "resource-sufficiency",
@@ -2313,7 +2401,9 @@
           "tags": []
         }
       ],
-      "recommended": []
+      "recommended": [],
+      "why": "*A student who reviews the assignment instructions and required resources should be able to get 100% on the assignment, with effort—* this is the resource-sufficiency commitment. Optional resource can extend or enrich, but every additional item on a unit page is one more thing students have to decide whether to engage with. *Respect the learners’ attention* by including what helps, marking what’s optional, and respecting their time.",
+      "open_items": "Whether allowing optional resources improves or harms student outcomes is being flagged for the Standards Pipeline. The current position may tighten further if evidence supports it."
     },
     {
       "id": "rich-text-spacing",
@@ -2357,7 +2447,9 @@
         }
       ],
       "context": [],
-      "recommended": []
+      "recommended": [],
+      "why": "Inconsistent spacing — double or triple line breaks, sequences of empty paragraphs, whitespace-only text blocks — accumulates in the data layer, drifts across schema changes, and produces unpredictable visual rhythm across rendering contexts. The platform's rendering layer handles the visual hierarchy when the structural markup is clean; manual spacing tricks fight the renderer and break consistency across courses.",
+      "open_items": ""
     },
     {
       "id": "right-sized-rubric",
@@ -2414,7 +2506,9 @@
         }
       ],
       "context": [],
-      "recommended": []
+      "recommended": [],
+      "why": "Finer-grained scales work for substantive deliverables; the 6-level scale lets instructors distinguish “student did everything well” from “student did everything excellently” and gives students room to see growth between strong and outstanding work. Lighter-grained scales allow for more flexibility with tasks requiring participation and engagement.",
+      "open_items": "Exam and Problem Set standards are pending — to be synthesized from Pillars builds. See Standards Pipeline.\n\nEarlier course content may carry rubrics on other scales (Gentle, Fair, Simple, or Custom variants in the platform). These are legacy. New content uses 6-level or 3-level only. Future scale experiments (e.g., 4-level competency-based) are flagged in the Standards Pipeline."
     },
     {
       "id": "rubric-criteria",
@@ -2458,7 +2552,9 @@
           "tags": [],
           "group": null
         }
-      ]
+      ],
+      "why": "A rubric's job is to break the assignment into the distinct things it's actually assessing — not to look balanced or hit a target count.  The quality/mechanics criterion holds students to a professional standard appropriate to the deliverable; *the objective is to hold students to a professional standard, not to harshly penalize typos.*",
+      "open_items": ""
     },
     {
       "id": "show-your-work-exams",
@@ -2502,7 +2598,9 @@
         }
       ],
       "context": [],
-      "recommended": []
+      "recommended": [],
+      "why": "The toggle drives a dedicated work-capture screen in the exam UI. The platform requires that once Show Your Work begins, it continues through the end of the exam, so a SYW section anywhere but last forces every later question into SYW mode. Platform mechanics live in the Build Guide.",
+      "open_items": "- On hold (Laura, 12/2): the level of the placement check (Required or Default) and this standard's blank status wait until Laura checks Psyque's current state.\n- **Interim:** toggle verified in Rize Future only (reference build: CHEMY I); production rollout pending. Eleven published exams predate the toggle — prompts say \"show your work\" with no toggle — and need conversion.\n- The toggle currently removes the Question Type option entirely; if that platform behavior changes, revisit the \"sole work-submission mechanism\" language."
     },
     {
       "id": "single-topic-unit-coherence",
@@ -2557,7 +2655,9 @@
           "tags": []
         }
       ],
-      "recommended": []
+      "recommended": [],
+      "why": "*The Online Skeptic processes one thing at a time.* A unit titled \"Organizational Structures\" that also contains an unrelated career task and an off-topic quiz forces the student into cognitive context-switches that fragment attention and inflate the perceived workload of the unit. The goal is to keep the unit about *one thing*.",
+      "open_items": ""
     },
     {
       "id": "sizing-instructions",
@@ -2591,7 +2691,9 @@
         }
       ],
       "context": [],
-      "recommended": []
+      "recommended": [],
+      "why": "A floor tells students where done begins, but not where it ends. Open-ended sizing (\"at least 300 words\") invites padding from students who overshoot and anxiety from students who don't know when to stop. A two-ended range defines what done looks like — *clarity about the ask is the first job of the copy*.",
+      "open_items": ""
     },
     {
       "id": "skill-mapping-with-rubrics",
@@ -2643,7 +2745,9 @@
         }
       ],
       "context": [],
-      "recommended": []
+      "recommended": [],
+      "why": "A skill is never really completed. The remap treats skills as proficiency built through repeated, graded practice. The rubric criterion is the closest assessment surface to the student's real work, so that's where skills attach. Grades on skill-mapped criteria feed skill proficiency in MyCareer — which means the criteria IDs write are what makes skills credible to students and, eventually, employers.",
+      "open_items": "- Rubric architecture & language review with Zak may adjust how criteria reference skills and outcomes; this standard's mechanics (rubric-row mapping, F/R reading, review duties) are expected to hold.\n- \"Skill XP\" naming and L0–L3 threshold mechanics are Product-owned and intentionally not specified here."
     },
     {
       "id": "source-citations",
@@ -2687,7 +2791,9 @@
         }
       ],
       "context": [],
-      "recommended": []
+      "recommended": [],
+      "why": "Provides academic credibility for ID-authored content. Students who want to dig deeper, or instructors who want to verify, can trace the information back to its inputs. For external resources, the link to the source already does that job. Citations also signal the content is real and verifiable — the same *Make It Real* impulse behind the portfolio final project.",
+      "open_items": ""
     },
     {
       "id": "steps-quality",
@@ -2748,7 +2854,9 @@
           "tags": []
         }
       ],
-      "recommended": []
+      "recommended": [],
+      "why": "A student who knows what they're submitting and why it matters should be able to follow Steps to produce the deliverable — using only the provided resources, with effort.",
+      "open_items": ""
     },
     {
       "id": "table-accessibility",
@@ -2793,7 +2901,9 @@
         }
       ],
       "context": [],
-      "recommended": []
+      "recommended": [],
+      "why": "Screen readers announce table structure to help users navigate cell-by-cell. A table without a header row reads as a grid of values without context; a table used for visual layout (e.g., to put text in two columns) reads as confusing nonsense. The title and alt text give screen reader users the same orienting context sighted users get from glancing at the table.",
+      "open_items": ""
     },
     {
       "id": "templates",
@@ -2835,7 +2945,9 @@
           "tags": []
         }
       ],
-      "recommended": []
+      "recommended": [],
+      "why": "Templates let students skip the cosmetic setup work — margins, sections, headings — and concentrate cognitive effort on the actual learning goal. *Respect the learners*' time: when the assignment is about content, students should not spend hours formatting a document before they can start producing the content.",
+      "open_items": ""
     },
     {
       "id": "three-heading-structure",
@@ -2872,7 +2984,9 @@
           "tags": []
         }
       ],
-      "recommended": []
+      "recommended": [],
+      "why": "*Within 15 seconds, a student should be able to understand what they will do, why they will do it, and how they'll get a good grade.* A consistent three-part structure across every unit is what makes that promise scalable.",
+      "open_items": ""
     },
     {
       "id": "total-points",
@@ -2908,7 +3022,9 @@
         }
       ],
       "context": [],
-      "recommended": []
+      "recommended": [],
+      "why": "Every course uses a fixed 1000-point scale, so each activity's weight reads directly as a percentage and stays comparable across courses.",
+      "open_items": ""
     },
     {
       "id": "turn-in-quality",
@@ -2966,7 +3082,9 @@
           "tags": []
         }
       ],
-      "recommended": []
+      "recommended": [],
+      "why": "Scope transparency starts here. Students scan Turn In first to decide how to budget their time; vague or incomplete Turn Ins force them to read the whole assignment to find out what's actually expected.",
+      "open_items": ""
     },
     {
       "id": "unit-activity-cap",
@@ -3009,7 +3127,9 @@
         }
       ],
       "context": [],
-      "recommended": []
+      "recommended": [],
+      "why": "Stacked units fragment student attention and inflate perceived workload. Two graded items let a unit carry a primary assignment plus a complementary quiz, discussion, or career milestone without too much context-switching. \n\nThe cap is an Operations request and a workload-discipline guardrail.",
+      "open_items": "**From the F26 revision doc (Revision 9), pending fall data:** sharpen the cap's shape and the check — cap a unit at **one core graded item plus one secondary**, ideally thematically related; balance by points and by distinct context-switches, not by feel — minimize within-week variance. Promote into the Standard/compliance if the revision program confirms."
     },
     {
       "id": "unit-naming",
@@ -3046,7 +3166,9 @@
         }
       ],
       "context": [],
-      "recommended": []
+      "recommended": [],
+      "why": "The platform supports flexible deployment across academic calendars — a 14-week semester course, an 8-week compressed course, an asynchronous-paced cohort. Calling the structural primitive a *Week* anchors the course to one calendar; when the same course is deployed against a compressed schedule, every reference to \"next week\" becomes wrong. *Unit* stays stable across deployments.",
+      "open_items": "- Negative student feedback on \"Unit\" vs. \"week\" language (2026-07) — this standard is likely getting reworked in the coming months; the deadline rule below survives either way. Source: student feedback via Laura.\n\n---"
     },
     {
       "id": "video-and-audio-accessibility",
@@ -3091,7 +3213,9 @@
         }
       ],
       "context": [],
-      "recommended": []
+      "recommended": [],
+      "why": "Captions and transcripts make video and audio content available to students who are deaf or hard of hearing, students in environments where they can't play sound, and students who prefer reading to watching. Alt text on video thumbnails serves the same purpose as alt text on still images — it orients screen reader users before they choose to engage with the video.",
+      "open_items": ""
     }
   ]
 }

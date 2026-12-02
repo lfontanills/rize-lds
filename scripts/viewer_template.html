@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rize Learning Design Standards</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a working reference tool, calm and exact, like a well-set field manual.
+   IDEA: an inspection checklist you tune to the course in front of you.
+   PICTURE: the filtered checklist itself, live counts on top.
+   COLOUR and TYPE: white and ink, slate for secondary text, warm yellow only for Required; Manrope.
+   LAYOUT: compact controls band, object links, then cards in one readable column. */
+:root{color-scheme:light dark;
+  --bg:light-dark(#ffffff,#101418);--ink:light-dark(#101418,#e9edf1);--soft:light-dark(#55606b,#a3adb7);
+  --line:light-dark(#e3e7eb,#262d34);--card:light-dark(#ffffff,#151a20);--band:light-dark(#f6f7f8,#0c1014);
+  --req:#ffd84a;--reqink:#3a2f00;--def:light-dark(#dfe6ee,#2b3440);--rec:light-dark(#eef1f4,#1d232a);--flag:#c2410c}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Manrope,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:980px;margin:0 auto;padding:0 max(4vw,16px)}
+header.top{background:var(--band);border-bottom:1px solid var(--line);padding:28px 0 18px}
+h1{font-size:clamp(30px,4vw,44px);line-height:1.05;margin:0 0 8px;font-weight:800;text-wrap:balance}
+.lede{color:var(--soft);margin:0 0 18px;max-width:68ch}
+.lede b{color:var(--ink)}
+.figs{display:flex;flex-wrap:wrap;gap:8px 22px;margin:0 0 18px;align-items:baseline}
+.figs .n{font-size:28px;font-weight:800;line-height:1}
+.figs .reqfig{background:var(--req);color:var(--reqink);padding:4px 10px;border-radius:6px}
+.figs span.l{color:var(--soft);font-size:14px;margin-left:6px}
+.row{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;margin:8px 0}
+.lbl{width:92px;font-size:14px;color:var(--soft);font-weight:600}
+.seg{display:flex;flex-wrap:wrap;gap:6px}
+.seg button,select,input[type=search],.opt{font:600 15px/1 Manrope,sans-serif;min-height:44px;padding:0 14px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
+.seg button{cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.seg button:disabled{opacity:.35;cursor:not-allowed}
+input[type=search]{flex:1 1 260px;font-weight:500;font-size:16px}
+select{font-size:16px}
+.opt{display:inline-flex;align-items:center;gap:8px;font-weight:500;cursor:pointer}
+button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #2563eb;outline-offset:2px}
+nav.objs{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--line)}
+nav.objs .wrap{display:flex;gap:6px;overflow-x:auto;padding-block:10px}
+nav.objs a{flex:none;font-size:14px;font-weight:600;color:var(--ink);text-decoration:none;padding:6px 10px;border-radius:999px;background:var(--rec)}
+main{padding:10px 0 60px}
+h2.obj{font-size:24px;margin:34px 0 8px;font-weight:800}
+h2.obj small{font-size:14px;color:var(--soft);font-weight:600;margin-left:8px}
+article{border:1px solid var(--line);background:var(--card);border-radius:12px;padding:18px 20px;margin:12px 0}
+article h3{font-size:19px;margin:0 0 4px;font-weight:800}
+.meta{font-size:13px;color:var(--soft);margin:0 0 10px;display:flex;flex-wrap:wrap;gap:4px 14px}
+.meta .fl{color:var(--flag);font-weight:700}
+.sum{font-size:15px;color:var(--soft);border-left:3px solid var(--line);padding-left:12px;margin:0 0 12px}
+.sum p{margin:0 0 6px}
+ul.ck{list-style:none;margin:0;padding:0}
+ul.ck>li{display:grid;grid-template-columns:96px minmax(0,1fr);gap:12px;padding:9px 0;border-top:1px solid var(--line)}
+.lv{font-size:12px;font-weight:800;border-radius:6px;padding:4px 8px;height:max-content;text-align:center}
+.lv.required{background:var(--req);color:var(--reqink)}
+.lv.default{background:var(--def)}
+.tag{display:inline-block;font-size:12px;font-weight:700;border-radius:999px;padding:1px 8px;margin-left:6px;background:var(--rec);color:var(--soft);white-space:nowrap}
+.tag.auto{color:var(--ink)}
+ul.sub{margin:6px 0 0;padding-left:18px}
+.xref{font-size:15px;margin:8px 0 0;color:var(--soft)}
+details{margin-top:10px;border-top:1px solid var(--line);padding-top:8px}
+summary{cursor:pointer;font-weight:700;font-size:14px}
+details ul{padding-left:18px;margin:8px 0}
+.grp{font-weight:700;margin:10px 0 2px;font-size:14px}
+table{border-collapse:collapse;width:100%;font-size:14px;margin:10px 0}
+th,td{border:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
+.scroll{overflow-x:auto}
+code{font-size:14px;overflow-wrap:anywhere}
+.empty{padding:40px 0;color:var(--soft)}
+footer{color:var(--soft);font-size:13px;padding:0 0 40px}
+@media(max-width:600px){.lbl{width:100%}ul.ck>li{grid-template-columns:1fr;gap:4px}.lv{justify-self:start}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <h1>Learning Design Standards</h1>
+  <p class="lede">Describe your course to see only the checks that apply. <b>Required</b>: every course does this. <b>Default</b>: do this unless you have a good reason; deviations go through Learning &amp; AI. <b>Recommended</b>: good practice, not checked. <b>⚙</b> a script can check it.</p>
+  <div class="figs" id="figs"></div>
+  <div class="row"><span class="lbl">Program</span><div class="seg" data-f="prog"><button data-v="pathways">Pathways</button><button data-v="pillars-project">Pillars, project</button><button data-v="pillars-exam">Pillars, exam</button></div></div>
+  <div class="row"><span class="lbl">Schedule</span><div class="seg" data-f="sch"><button data-v="14w">14-week</button><button data-v="8w">8-week</button></div></div>
+  <div class="row"><span class="lbl">Course</span><div class="seg" data-f="course"><button data-v="standard">Standard</button><button data-v="capstone">Capstone</button></div></div>
+  <div class="row"><span class="lbl">Level</span><div class="seg" data-f="lvl"><button data-v="any">Any</button><button data-v="100">100</button><button data-v="200">200</button><button data-v="300">300</button><button data-v="400">400</button></div></div>
+  <div class="row"><span class="lbl">Building</span><select id="obj" aria-label="What you're building"></select></div>
+  <div class="row"><span class="lbl">Show</span><div class="seg" data-f="show"><button data-v="all">Everything</button><button data-v="rd">Required + Default</button><button data-v="r">Required only</button></div></div>
+  <div class="row"><span class="lbl">Checks</span><div class="seg" data-f="meth"><button data-v="all">All</button><button data-v="auto">⚙ Scriptable</button><button data-v="review">Needs a reviewer</button></div></div>
+  <div class="row"><input type="search" id="q" placeholder="Search standards" aria-label="Search standards"><label class="opt"><input type="checkbox" id="why"> Show why and open items</label></div>
+</div></header>
+<nav class="objs" aria-label="Objects"><div class="wrap" id="nav"></div></nav>
+<main><div class="wrap" id="list"></div></main>
+<footer><div class="wrap">Generated from the rize-lds repo (__BUILT__). ⚑ marks a standard that is Under Evaluation, Interim or has no status yet.</div></footer>
+<script>
+{
+const D = __DATA__;
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const inl = s => esc(s)
+  .replace(/\[([^\]]+)\]\((https?:[^)\s]+)\)/g, (m,t,u) => `<a href="${u}">${t}</a>`)
+  .replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>")
+  .replace(/(^|[^*\w])\*([^*\s][^*]*?)\*(?!\w)/g, "$1<em>$2</em>")
+  .replace(/`([^`]+)`/g, "<code>$1</code>");
+function table(s){
+  const rows = s.trim().split("\n").filter(r => !/^\|?\s*:?-{2,}/.test(r)).map(r => r.trim().replace(/^\||\|$/g,"").split("|").map(c => c.trim()));
+  return `<div class="scroll"><table><thead><tr>${rows[0].map(c=>`<th>${inl(c)}</th>`).join("")}</tr></thead><tbody>${rows.slice(1).map(r=>`<tr>${r.map(c=>`<td>${inl(c)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`;
+}
+function blocks(src){
+  return String(src||"").split(/\n{2,}/).map(b => {
+    const t = b.trim(); if (!t) return "";
+    if (t.startsWith("|")) return table(t);
+    if (/^#{1,6} /.test(t)) return `<p><strong>${inl(t.replace(/^#+ /,""))}</strong></p>`;
+    if (/^[-*] /.test(t)) return `<ul>${t.split(/\n(?=[-*] )/).map(i => `<li>${inl(i.replace(/^[-*] /,"").replace(/\n\s+/g," "))}</li>`).join("")}</ul>`;
+    return `<p>${inl(t)}</p>`;
+  }).join("");
+}
+const st = {prog:"pathways", sch:"14w", course:"standard", lvl:"any", show:"all", meth:"all", obj:"all"};
+try { Object.assign(st, JSON.parse(localStorage.getItem("lds-viewer") || "{}")); } catch(e) {}
+const $ = id => document.getElementById(id);
+const pillars = () => st.prog !== "pathways";
+const sel = $("obj");
+sel.innerHTML = `<option value="all">Everything</option>` + Object.entries(D.objects).map(([k,o]) => `<option value="${k}">${esc(o.name)}</option>`).join("");
+const PROG = new Set(["pathways","pillars","pillars-project","pillars-exam","mba"]);
+function fits(tags){
+  for (const t of tags || []){
+    if (PROG.has(t) && !(t === st.prog || (t === "pillars" && pillars()))) return false;
+    if (t === "8w" && st.sch !== "8w") return false;
+    if (t === "14w" && st.sch !== "14w") return false;
+    if (t === "capstone" && st.course !== "capstone") return false;
+    if (/^\d00$/.test(t) && st.lvl !== "any" && st.lvl !== t) return false;
+  }
+  return true;
+}
+const NAMES = {"8w":"8-week only","14w":"14-week only","capstone":"Capstone","pathways":"Pathways only","pillars":"Pillars only","pillars-project":"Pillars project only","pillars-exam":"Pillars exam only"};
+const scope = tags => (tags||[]).map(t => `<span class="tag">${esc(NAMES[t] || (/^\d00$/.test(t) ? t + "-level" : t))}</span>`).join("");
+const meth = m => m === "auto" ? `<span class="tag auto" title="A script can check this">⚙</span>` : m === "auto+review" ? `<span class="tag auto" title="A script checks it's there; a reviewer judges it">⚙ + review</span>` : "";
+function render(){
+  for (const g of document.querySelectorAll(".seg[data-f]")) for (const b of g.querySelectorAll("button")) b.setAttribute("aria-pressed", st[g.dataset.f] === b.dataset.v);
+  document.querySelector('[data-f=sch] [data-v="8w"]').disabled = pillars();
+  document.querySelector('[data-f=course] [data-v="capstone"]').disabled = pillars();
+  if (pillars()) { st.sch = "14w"; st.course = "standard"; }
+  sel.value = st.obj;
+  const q = $("q").value.trim().toLowerCase(), showWhy = $("why").checked;
+  const prog = pillars() ? "Pillars" : "Pathways";
+  let html = "", nav = "", cur = null, nStd = 0, nR = 0, nD = 0, nRec = 0, nA = 0;
+  const shown = D.standards.filter(s => s.applies_to.includes(prog) && (st.obj === "all" || s.applies_to_objects.includes(st.obj)));
+  const order = Object.keys(D.objects);
+  const key = s => st.obj === "all" ? s.applies_to_objects[0] : st.obj;
+  shown.sort((a,b) => order.indexOf(key(a)) - order.indexOf(key(b)) || a.title.localeCompare(b.title));
+  const groups = {};
+  for (const s of shown){
+    let checks = s.checks.filter(c => fits(c.tags)).sort((a,b) => (a.level === "required" ? 0 : 1) - (b.level === "required" ? 0 : 1));
+    if (st.show === "r") checks = checks.filter(c => c.level === "required");
+    if (st.meth === "auto") checks = checks.filter(c => c.method !== "review");
+    if (st.meth === "review") checks = checks.filter(c => c.method !== "auto");
+    const recs = st.show === "all" && st.meth === "all" ? s.recommended.filter(r => fits(r.tags)) : [];
+    const ctx = st.meth === "all" ? s.context.filter(c => fits(c.tags)) : [];
+    if (!checks.length && !recs.length) continue;
+    const hay = [s.title, s.summary, ...checks.map(c=>c.text), ...recs.map(r=>r.text)].join(" ").toLowerCase();
+    if (q && !hay.includes(q)) continue;
+    nStd++; for (const c of checks){ c.level === "required" ? nR++ : nD++; if (c.method !== "review") nA++; } nRec += recs.length;
+    const g = key(s);
+    if (g !== cur){ cur = g; groups[g] = 0; html += `<h2 class="obj" id="o-${g}">${esc(D.objects[g].name)}<small>${esc(D.objects[g].covers)}</small></h2>`; }
+    groups[g]++;
+    const owners = [].concat(s.owner).map(o => D.owners[o]?.name || o).join(" and ");
+    const flag = ["Under Evaluation","Interim"].includes(s.status) || !s.status ? `<span class="fl">⚑ ${esc(s.status || "No status yet")}</span>` : `<span>${esc(s.status)}</span>`;
+    const li = c => `<li><span class="lv ${c.level}">${c.level === "required" ? "Required" : "Default"}</span><div>${inl(c.text)}${meth(c.method)}${scope(c.tags)}${c.notes.length ? `<ul class="sub">${c.notes.map(n => `<li>${inl(n)}</li>`).join("")}</ul>` : ""}</div></li>`;
+    let rec = "", grp;
+    for (const r of recs){ if (r.group !== grp){ if (grp !== undefined) rec += "</ul>"; grp = r.group; rec += (grp ? `<p class="grp">${inl(grp.replace(/\*\*/g,""))}</p>` : "") + "<ul>"; } rec += `<li>${inl(r.text)}${scope(r.tags)}</li>`; }
+    if (recs.length) rec += "</ul>";
+    html += `<article id="${esc(s.id)}"><h3>${esc(s.title)}</h3>
+      <p class="meta"><span>Owner: ${esc(owners)}</span>${flag}${(s.themes||[]).includes("ai-aware") ? "<span>AI-aware</span>" : ""}</p>
+      ${s.summary ? `<div class="sum">${blocks(s.summary)}</div>` : ""}
+      <ul class="ck">${checks.map(li).join("")}</ul>
+      ${ctx.map(c => c.text.startsWith("|") ? table(c.text) : `<p class="xref">→ ${inl(c.text)}${scope(c.tags)}</p>`).join("")}
+      ${recs.length ? `<details><summary>Recommended (${recs.length})</summary>${rec}</details>` : ""}
+      ${showWhy && s.why ? `<details open><summary>Why</summary>${blocks(s.why)}</details>` : ""}
+      ${showWhy && s.open_items ? `<details open><summary>Open items</summary>${blocks(s.open_items)}</details>` : ""}
+    </article>`;
+  }
+  $("list").innerHTML = html || `<p class="empty">No standards match. Try clearing the search or the filters.</p>`;
+  $("nav").innerHTML = Object.entries(groups).map(([g,n]) => `<a href="#o-${g}">${esc(D.objects[g].name)} ${n}</a>`).join("");
+  $("figs").innerHTML = `<div><span class="n">${nStd}</span><span class="l">standards</span></div><div><span class="n reqfig">${nR}</span><span class="l">Required</span></div><div><span class="n">${nD}</span><span class="l">Default</span></div><div><span class="n">${nRec}</span><span class="l">Recommended</span></div><div><span class="n">${nA}</span><span class="l">⚙ scriptable</span></div>`;
+  try { localStorage.setItem("lds-viewer", JSON.stringify(st)); } catch(e) {}
+}
+for (const g of document.querySelectorAll(".seg[data-f]")) g.addEventListener("click", e => {
+  const b = e.target.closest("button"); if (!b || b.disabled) return; st[g.dataset.f] = b.dataset.v; render();
+});
+sel.addEventListener("change", () => { st.obj = sel.value; render(); });
+$("q").addEventListener("input", render); $("why").addEventListener("change", render);
+render();
+}
+</script>
+</body>
+</html>

@@ -73,7 +73,13 @@ def parse(f, fm):
             group = line.strip()
     sm = re.search(r"(?m)^# Standard\n\n((?:>.*\n?)+)", body)
     summary = re.sub(r"(?m)^> ?", "", sm.group(1)).strip() if sm else ""
-    return {"summary": summary, "checks": checks, "context": context, "recommended": recs}
+    why = secs.get("Why", "").strip()
+    om = re.search(r"(?ms)^# Open Item\(s\)\n(.*?)(?=^# |\Z)", body)
+    open_items = om.group(1).strip() if om else ""
+    if open_items in ("None", ""):
+        open_items = ""
+    return {"summary": summary, "checks": checks, "context": context, "recommended": recs,
+            "why": why, "open_items": open_items}
 
 warnings = []
 for f, fm in stds:
