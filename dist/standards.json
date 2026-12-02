@@ -1,6 +1,65 @@
 {
-  "count": 64,
+  "count": 68,
   "standards": [
+    {
+      "id": "act-structure",
+      "title": "Act Structure",
+      "section": "§1 Course Architecture",
+      "owner": "learning-and-ai",
+      "status": "Interim",
+      "classification": "Design Standard",
+      "applies_to": [
+        "Pillars"
+      ],
+      "applies_to_objects": [
+        "course-plan",
+        "unit"
+      ],
+      "source": "Workbench Pillars layer, LD-PIL-07 (sources/workbench/standards.md); not in Notion",
+      "summary": "All Pillars courses use a three-act structure governing unit sequencing and assessment pacing. The act structure is fixed; unit-by-unit content decisions belong to the ID and PC.",
+      "checks": [
+        {
+          "level": "default",
+          "text": "All Pillars courses use a three-act structure governing unit sequencing and assessment pacing.",
+          "method": "review",
+          "tags": [
+            "pillars"
+          ],
+          "notes": []
+        },
+        {
+          "level": "default",
+          "text": "Midterm checkpoint in Act 2 (default Unit 7).",
+          "method": "auto",
+          "tags": [
+            "pillars"
+          ],
+          "notes": []
+        },
+        {
+          "level": "default",
+          "text": "Cumulative Review (Unit 13) + Final Exam (Unit 14) — Exam-Primary.",
+          "method": "auto",
+          "tags": [
+            "pillars-exam"
+          ],
+          "notes": []
+        },
+        {
+          "level": "default",
+          "text": "Final Project Proposal (default Unit 10) + Draft (Unit 11) + Submission (Unit 13) + Async Fair (Unit 14) — Project-Primary.",
+          "method": "auto",
+          "tags": [
+            "pillars-project"
+          ],
+          "notes": []
+        }
+      ],
+      "context": [],
+      "recommended": [],
+      "why": "The act structure provides consistent scaffolding across Rize's Pillars catalog while preserving disciplinary flexibility.",
+      "open_items": "- Act boundaries (exact unit ranges) and the Pathways act map come with the July 2026 course-template pass."
+    },
     {
       "id": "activity-mix",
       "title": "Activity Mix",
@@ -28,9 +87,36 @@
         },
         {
           "level": "default",
-          "text": "The course includes a final project.",
+          "text": "Courses need a final assessment. This is either an exam or a project.",
           "method": "auto",
           "tags": [],
+          "notes": []
+        },
+        {
+          "level": "default",
+          "text": "Midterm exam and final exam are required.",
+          "method": "auto",
+          "tags": [
+            "pillars-exam"
+          ],
+          "notes": []
+        },
+        {
+          "level": "default",
+          "text": "Final project arc (Proposal, Draft, Submission, Async Fair) is required.",
+          "method": "auto",
+          "tags": [
+            "pillars-project"
+          ],
+          "notes": []
+        },
+        {
+          "level": "default",
+          "text": "Midterm checkpoint is required; format is flexible.",
+          "method": "auto",
+          "tags": [
+            "pillars-project"
+          ],
           "notes": []
         },
         {
@@ -335,9 +421,7 @@
           "level": "default",
           "text": "Under 200 words telling students what they’re doing this week and why (orient + providing context to the task ahead).",
           "method": "auto+review",
-          "tags": [
-            "pathways"
-          ],
+          "tags": [],
           "notes": []
         },
         {
@@ -364,6 +448,41 @@
         }
       ],
       "why": "Context is the assignment's motivational layer: where the task connects to something the student recognizes as real and to where the course is headed. In Pathways that connection is a professional scenario, the final project and the student’s life outside the course. In Pillars it is the question, problem, or phenomenon the field cares about, and the course's arc toward its culminating assessment, whether that is a final project or a final exam. Either way, the Online Skeptic reads Context to decide whether the work is worth their time.",
+      "open_items": ""
+    },
+    {
+      "id": "course-classification",
+      "title": "Course Classification",
+      "section": "§1 Course Architecture",
+      "owner": "learning-and-ai",
+      "status": "Interim",
+      "classification": "Design Standard",
+      "applies_to": [
+        "Pillars"
+      ],
+      "applies_to_objects": [
+        "course-plan"
+      ],
+      "source": "Workbench Pillars layer, LD-PIL-02 (sources/workbench/standards.md); not in Notion",
+      "summary": "All Pillars courses are classified as either **Exam-Primary** or **Project-Primary** before course plan work begins. Classification determines which template, build sequence, and assessment standards apply.",
+      "checks": [
+        {
+          "level": "default",
+          "text": "All Pillars courses are classified as either Exam-Primary or Project-Primary before course plan work begins.",
+          "method": "review",
+          "tags": [
+            "pillars"
+          ],
+          "notes": [
+            "Rule 1. What do the majority of universities running this course use as the primary summative assessment? If the answer is clear, that is the classification.",
+            "Rule 2 (tiebreaker). Would a student walk away with something to put in a portfolio, or proof that they passed? Portfolio piece → Project-Primary. Proof of passing → Exam-Primary.",
+            "When rules conflict: For Pillars, where seamless integration with partner institutions is the top priority, default to Rule 1 and adjust learning outcomes to match."
+          ]
+        }
+      ],
+      "context": [],
+      "recommended": [],
+      "why": "Classification drives every downstream decision. Rule 1 prioritizes partner institution alignment; Rule 2 is the pedagogical tiebreaker when university norms are genuinely mixed.",
       "open_items": ""
     },
     {
@@ -790,6 +909,15 @@
             "pillars"
           ],
           "notes": []
+        },
+        {
+          "level": "default",
+          "text": "Students should encounter every concept at exam-or-greater depth in problem sets before the exam tests it.",
+          "method": "review",
+          "tags": [
+            "pillars-exam"
+          ],
+          "notes": []
         }
       ],
       "context": [
@@ -829,6 +957,24 @@
           "text": "Every final-project stage has an exemplar.",
           "method": "review",
           "tags": [],
+          "notes": []
+        },
+        {
+          "level": "default",
+          "text": "Exam-primary courses: for each distinct question type in the exam, provide worked examples.",
+          "method": "review",
+          "tags": [
+            "pillars-exam"
+          ],
+          "notes": []
+        },
+        {
+          "level": "default",
+          "text": "Worked examples must be reviewed by an SME or PC before publication.",
+          "method": "review",
+          "tags": [
+            "pillars-exam"
+          ],
           "notes": []
         },
         {
@@ -1485,10 +1631,162 @@
           "notes": []
         }
       ],
-      "context": [],
+      "context": [
+        {
+          "text": "In Exam-Primary courses, timed exams count toward the 2x requirement in addition to assignments.",
+          "method": null,
+          "tags": [
+            "pillars-exam"
+          ]
+        }
+      ],
       "recommended": [],
       "why": "This is a strict accreditation requirement. A learning outcome measured only once is a learning outcome we can’t defend. \n\nAdditionally, two-point measurement gives students multiple opportunities to demonstrate mastery and gives instructors multiple data points to evaluate it.",
       "open_items": ""
+    },
+    {
+      "id": "learning-outcomes",
+      "title": "Learning Outcomes",
+      "section": "§1 Course Architecture",
+      "owner": "learning-and-ai",
+      "status": "Interim",
+      "classification": "Design Standard",
+      "applies_to": [
+        "Pillars"
+      ],
+      "applies_to_objects": [
+        "course-plan"
+      ],
+      "source": "Workbench Pillars layer, LD-PIL-03, 04, 05, 20 (sources/workbench/standards.md); not in Notion",
+      "summary": "Every Pillars course has exactly one PLO. CLOs are the discrete, observable skills that add up to the PLO. In Exam-Primary courses, KLOs (Knowledge-Level Objectives) are discrete, observable units of knowledge derived from CLOs.",
+      "checks": [
+        {
+          "level": "default",
+          "text": "Every Pillars course has exactly one PLO.",
+          "method": "auto",
+          "tags": [
+            "pillars"
+          ],
+          "notes": []
+        },
+        {
+          "level": "default",
+          "text": "Project-primary PLO: Create or Evaluate level.",
+          "method": "review",
+          "tags": [
+            "pillars-project"
+          ],
+          "notes": []
+        },
+        {
+          "level": "default",
+          "text": "Exam-primary PLO: Apply level or higher.",
+          "method": "review",
+          "tags": [
+            "pillars-exam"
+          ],
+          "notes": []
+        },
+        {
+          "level": "default",
+          "text": "Maximum 8 CLOs per course.",
+          "method": "auto",
+          "tags": [
+            "pillars"
+          ],
+          "notes": []
+        },
+        {
+          "level": "default",
+          "text": "CLOs start with Apply, Analyze, Evaluate, or Create level Bloom's verbs.",
+          "method": "auto+review",
+          "tags": [
+            "pillars"
+          ],
+          "notes": []
+        },
+        {
+          "level": "default",
+          "text": "Every topic should connect to at least one CLO.",
+          "method": "review",
+          "tags": [
+            "pillars"
+          ],
+          "notes": []
+        },
+        {
+          "level": "default",
+          "text": "Every CLO must visibly contribute to the PLO.",
+          "method": "review",
+          "tags": [
+            "pillars"
+          ],
+          "notes": []
+        },
+        {
+          "level": "default",
+          "text": "In Exam-Primary courses, all CLOs must be assessable by a timed exam unless a supplemental assignment is explicitly included to cover the exception.",
+          "method": "review",
+          "tags": [
+            "pillars-exam"
+          ],
+          "notes": [
+            "Lab technique CLOs — require a lab add-on or science interactive component.",
+            "Communication CLOs — require a written assignment or presentation.",
+            "Computational tool CLOs — require a software-based assignment."
+          ]
+        },
+        {
+          "level": "default",
+          "text": "Each KLO must be independently teachable and independently assessable.",
+          "method": "review",
+          "tags": [
+            "pillars-exam"
+          ],
+          "notes": [
+            "Format: [Bloom's verb] + [object] + [scope]."
+          ]
+        },
+        {
+          "level": "default",
+          "text": "KLOs are documented in the LO Map sheet of the course plan.",
+          "method": "auto",
+          "tags": [
+            "pillars-exam"
+          ],
+          "notes": []
+        },
+        {
+          "level": "default",
+          "text": "Each KLO is assessed by at least one auto-gradable exam question.",
+          "method": "auto",
+          "tags": [
+            "pillars-exam"
+          ],
+          "notes": []
+        }
+      ],
+      "context": [],
+      "recommended": [
+        {
+          "text": "In math and science courses where students perform calculations across scenarios, Apply is appropriate.",
+          "method": null,
+          "tags": [
+            "pillars-exam"
+          ],
+          "group": null
+        },
+        {
+          "text": "Avoid \"Demonstrate command of...\", \"Explore / Examine...\", and references to specific tools or platforms that may go out of date.",
+          "method": null,
+          "tags": [
+            "pillars-project"
+          ],
+          "group": null
+        }
+      ],
+      "why": "The PLO is the anchor for the entire course. A well-formed PLO makes CLO writing straightforward and ensures the final assessment has a clear, defensible purpose. CLOs define the observable skills the course is building. Requiring them to roll up to the PLO prevents CLO proliferation and keeps the course focused. Exam-Primary courses cannot backwards-design from CLOs that the exam cannot assess.",
+      "open_items": "- Learning outcomes are governance-triggering; confirm whether this standard's owner is Learning & AI or Academic Operations."
     },
     {
       "id": "lists",
@@ -2144,6 +2442,55 @@
       "context": [],
       "recommended": [],
       "why": "You cannot scaffold problem sets, design exam coverage, or sequence assignments without knowing what students are learning from.",
+      "open_items": ""
+    },
+    {
+      "id": "problem-set-structure",
+      "title": "Problem Set Structure",
+      "section": "§2 Activities & Assessments",
+      "owner": "learning-and-ai",
+      "status": "Interim",
+      "classification": "Design Standard",
+      "applies_to": [
+        "Pillars"
+      ],
+      "applies_to_objects": [
+        "problem-set"
+      ],
+      "source": "Workbench Pillars layer, LD-PIL-19 (sources/workbench/standards.md); not in Notion",
+      "summary": "Problem sets are a Pillars-specific assignment subtype requiring three components: a Learn assignment page (instruction layer), a downloadable problem set file (work product layer), and a grading guide / answer key (instructor-facing only).",
+      "checks": [
+        {
+          "level": "default",
+          "text": "Answer keys with specific point breakdowns are required.",
+          "method": "review",
+          "tags": [
+            "pillars"
+          ],
+          "notes": []
+        },
+        {
+          "level": "default",
+          "text": "Steps do not restate or preview the problems.",
+          "method": "review",
+          "tags": [
+            "pillars"
+          ],
+          "notes": []
+        }
+      ],
+      "context": [],
+      "recommended": [
+        {
+          "text": "The purpose of Steps in problem sets is to orient students to the format and requirements of the problem set, integrate resources at point of need, and remind students to show their work.",
+          "method": null,
+          "tags": [
+            "pillars"
+          ],
+          "group": null
+        }
+      ],
+      "why": "Problem sets need to be downloadable documents so students can work offline, print, or annotate on iPad. Answer keys with specific point breakdowns are required because rubrics are not appropriate for this assignment type — correct answers are verifiable and partial credit is determined by work shown, not by holistic judgment.",
       "open_items": ""
     },
     {
@@ -3418,6 +3765,15 @@
           "text": "A unit with more than two graded activities is flagged.",
           "method": "auto",
           "tags": [],
+          "notes": []
+        },
+        {
+          "level": "default",
+          "text": "Maximum two activities per unit.",
+          "method": "auto",
+          "tags": [
+            "pillars"
+          ],
           "notes": []
         },
         {

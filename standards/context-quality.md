@@ -29,7 +29,7 @@ Context is the assignment's motivational layer: where the task connects to somet
 ## What compliance looks like
 
 - **Default.** Context answers "what am I doing, and why does it matter?" It does not teach, instruct, or list requirements. {review}
-- **Default.** Under 200 words telling students what they’re doing this week and why (orient + providing context to the task ahead). {auto; review; pathways}
+- **Default.** Under 200 words telling students what they’re doing this week and why (orient + providing context to the task ahead). {auto; review}
 - **Default.** Context does not summarize the assigned reading or preview the Steps. {review}
 
 ## Recommended

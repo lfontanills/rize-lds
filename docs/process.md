@@ -96,11 +96,13 @@ Go one source at a time. Each pass ends in new tagged checks, flags, or "no chan
   - Resource Sufficiency's optional categories: Prerequisite refresher and Professional documentation stay; Cross-unit reference is cut.
 - **Kate's Pillars changes ✅ 2026-12-02.** Laura: "Kate's doc, which is the current source of truth for pillars." Review doc: [Step 4 cross-reference: Kate's Pillars changes](https://claude.ai/artifact/NcQt9vkMv8xCymWRvd1fgx). Rulings: `sources/rulings/2026-12-02-kate-pillars.md`; frozen source: `sources/kate-pillars/`.
   - New standard Reading Guides; Turn In ↔ Steps check; Context Quality's Why, "real framing" line and no-summarizing check. Kate's "sentence connects…" line stays cut. Practice Exam unchanged.
-- **LD-PIL layer, in progress** (Laura: "a: Kate first, LD-PIL fills gaps"). Going slowly: one or two LD-PIL standards per short review doc. Rulings: `sources/rulings/2026-12-02-ld-pil.md`; frozen source: `sources/workbench/`.
+- **LD-PIL layer ✅ 2026-12-02** (Laura: "a: Kate first, LD-PIL fills gaps"). Rulings: `sources/rulings/2026-12-02-ld-pil.md`; frozen source: `sources/workbench/`.
   - Review 1 ✅ LD-PIL-10, LD-PIL-15 (quizzes and exams): [review doc](https://claude.ai/artifact/17Tp9JVYC9cNNknEsH3Hbu).
   - Review 2 ✅ LD-PIL-17, LD-PIL-11 (peer review, career milestones): [review doc](https://claude.ai/artifact/TiVeZnFapE9zcubpbdy3NA). LD-PIL-17 dropped: "that standard shouldn't exist and was a mistake."
   - Review 3 ✅ LD-PIL-12, LD-PIL-14 (primary resource; exemplars, templates, quick-reference): [review doc](https://claude.ai/artifact/AqpafmzkqAy5E5GWwqzZUE). New standard Primary Instructional Resource; Exemplars and Templates extended to Pillars; quick-reference checks in Resource Sufficiency. LD-PIL-14's worked-example numbers wait in the mixed list.
   - Triage ✅ [what looks random or overly specific](https://claude.ai/artifact/69WFUWWc6jv1KDptwRZR1Z). Dropped: LD-PIL-07A, 08, 13, 16, 21, LD-PIL-09's exam-primary part, WB-PSET-SIZE, WB-EXAM-POOL, Appendix B. Left: the mixed list (keep the rule, drop the numbers: LD-PIL-07, 09, 14, 18, 19, 20, WB-EXAM-CEILING) and the solid list (LD-PIL-02 to 06, 12). LD-GEN-01 to 03 and LD-PIL-01 go to a principles page at step 5.
+  - Mixed and solid lists ✅ (Laura: "agree with suggestions on mixed and solid list, implement and move on"). New standards: Course Classification, Learning Outcomes, Act Structure, Problem Set Structure (all Interim, Pillars). Pillars checks added to Activity Mix, Unit Activity Cap, Exemplars, Exam Use; Context's 200-word cap now covers both programs; LO Assessment Frequency counts exams for Pillars exam-primary.
+  - **To confirm:** four lines Claude drafted to drop the numbers: "Project-primary PLO: Create or Evaluate level.", "Exam-primary PLO: Apply level or higher.", "Each KLO is assessed by at least one auto-gradable exam question.", "Exam-primary courses: for each distinct question type in the exam, provide worked examples."; and Learning Outcomes' owner (Learning & AI or Ac Ops).
   - Background: Workbench's `standards/standards.md`: 22 LD-PIL standards, 3 LD-GEN principles, 3 Workbench rules, plus `dev/docs/pillars-port-conflicts.md`. One Catalog area at a time, as in step 3; each rule folds into a Catalog standard as `pillars`-tagged checks or becomes a new standard; Kate wins conflicts. This replaces source 1 above.
 
 ### 5. Release
@@ -124,24 +126,21 @@ Items that came up early and belong to a later step:
 - **(Step 4)** The AI Assignment rule and the list of items removed in F26: Ac Ops content, or a repo rule?
 - **(Step 4)** Kate's Pillars project-template conflict (C18), unverified.
 - **(Step 4, July template work)** The CM Tracker's owner.
-- **(Step 4)** No problem-set standards exist yet. Right-Sized Rubric says exam and problem-set standards are pending in the Standards Pipeline.
+- **(Step 4)** Problem Set Structure exists now (12/2, from LD-PIL-19). Right-Sized Rubric still says exam and problem-set standards are pending in the Standards Pipeline.
 - **(When Matt confirms)** Swap the placeholder object names for Psyque's exact document type names: a find-and-replace across `objects.yaml` and the standards' frontmatter.
 - **(Step 4)** The July act-map rationale says "Points concentrate late in the course by design," which conflicts with sunsetting "back-loaded" and "final project units are worth more."
-- **(Step 4)** Activity Mix's "The course includes a final project": rewrite when Pillars folds in. Every course needs a final assessment, either an exam or a project.
-- **(Step 4)** Learning Outcome Assessment Frequency: the checks say "appears in the rubric", but Pillars courses can also assess outcomes through exams. Rework the checks, and drop the May 29 rubric-scale changelog.
+- **(Step 4)** Learning Outcome Assessment Frequency: its Required checks still say "appears in the rubric". A Pillars context line now says exams count (12/2), and the May 29 changelog is gone. Reword the checks if needed.
 - **(Later, separate piece)** "Human / peer review" checks for student-eye judgments, such as Context Quality's "Why does this matter to me?" and Assignment Guidelines' Clarity / Utility / Fun tests. Recommended for now.
 - **(Laura checks Psyque, then step 4's Psyque pass)**
   - Show Your Work's placement level (Required or Default), and its blank status.
   - Exam Use's "Exams sit in the Exams assignment group" level.
   - Both are marked "On hold" in their Open items.
   - Build Guide format rules: resource page structure and template file formats. They were cut from Resource Page Consistency and Templates on 12/2.
-- **(Step 4)** Quiz Question Design's KLO/CLO sentence: fix with the Pillars layer.
+- **(Laura: wording)** Quiz Question Design's KLO/CLO sentence calls Pillars "cert-exam-prep" and maps Pillars quiz questions to KLOs, but KLOs are exam-primary only (Learning Outcomes, 12/2).
 - **(Later)** Discussion Responses' "Responses are optional by default." vs the revision spec's "an 'optional' reply is a reply that doesn't happen." Parked by Laura, 12/2.
-- **(Pillars layer pass)** Unit Activity Cap's review check is now Pathways-only (one core + one secondary). Pillars keeps only the auto flag for more than two graded activities until the Pillars layer folds in.
 - **(Step 4, data review)** Criterion-Level LO Mapping and Outcome Alignment on Rubric Criteria: are the outcome-mapping checks Required, and who owns them (Engineering or Ac Ops)? Default and marked "On hold" until then.
 - **⏰ Reminder for Laura:** import the new skills model, then revisit Skill Mapping with Rubrics. Its checks stay Default, owned by Product, until then. Assignment Guidelines' "Key skills are named…" goes with it.
 - **(Step 4, Notion guidance pages)** Skill Mapping's workflow pointer to "Skill Mapping Guidance for IDs" was cut on 12/2.
-- **(LD-PIL pass, LD-PIL-18)** Whether Revision 5's long-reading trigger and Revision 3's 200-word Context cap extend to Pillars. Pathways-only until then.
 - **(Psyque pass)** How career milestones are built: universal docs placed by reference, never edited or copied, no due week, the same doc in 14W and 8W (LD-PIL-11's S27 update). Product's job; check whether Psyque enforces it.
 - **(Build Guides / Psyque pass)** Kate's "Configuring Honorlock for Exams" build guide; Practice Exam's "forthcoming" link points to it.
 - **(July template pass)** Kate's "fixed components at a glance (for F26 Pathways)": 1,000 points, act map, final-project stages and points, skills on rubric criteria.

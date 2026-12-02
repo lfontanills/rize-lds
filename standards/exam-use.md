@@ -36,6 +36,7 @@ An exam makes a claim: *this measures what you've learned — one shot, under co
 - **Default.** Midterm and final exams: open or closed note — must be documented in the course plan before unit build begins. {review; pillars}
 - **Default.** Midterm and final exams: cumulative or cover a defined, substantial content window — not a single-unit knowledge check. {review; pillars}
 - **Default.** Midterm and final exams: point value must be significantly higher than any individual quiz in the course. {auto; review; pillars}
+- **Default.** Students should encounter every concept at exam-or-greater depth in problem sets before the exam tests it. {review; pillars-exam}
 
 No single-attempt quizzes, anywhere, in any product. See Quiz Policies.
 

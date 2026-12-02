@@ -30,6 +30,8 @@ Additionally, two-point measurement gives students multiple opportunities to dem
 - **Required.** Every PLO appears in the rubric of at least two graded assignments or project components. “Project components” includes individually-graded project stages (a graded draft counts as one touchpoint, a graded final submission as another). {auto}
 - **Required.** Every CLO appears in the rubric of at least two graded assignments or project components. {auto}
 
+In Exam-Primary courses, timed exams count toward the 2x requirement in addition to assignments. {pillars-exam}
+
 ## See also
 
 - [Final Project: What It Is](https://app.notion.com/p/36e0538d03838072ad6bd3eb6fb207e4)
@@ -41,7 +43,3 @@ Additionally, two-point measurement gives students multiple opportunities to dem
 # Open Item(s)
 
 None
-
-# Changelog
-
-May 29 2026: Assessments using either the 6-level or 3-level rubric can now count toward the 2x requirement, provided the rubric criterion meaningfully measures the outcome. (See §4 Right-Sized Rubric for scale selection.)
