@@ -20,7 +20,7 @@ What applies to the thing you're building. A standard that governs more than one
 | [Point Allocation](../standards/point-allocation.md) | §1 | Stable | Pathways |
 | [Total Points](../standards/total-points.md) | §1 | Stable | Pathways |
 
-## Unit (5)
+## Unit (4)
 
 *A unit and what sits in it*
 
@@ -30,7 +30,6 @@ What applies to the thing you're building. A standard that governs more than one
 | [Resource Sufficiency](../standards/resource-sufficiency.md) | §3 | Stable | Pathways, Pillars |
 | [Single-Topic Unit Coherence](../standards/single-topic-unit-coherence.md) | §1 | Stable | Pathways, Pillars |
 | [Unit Activity Cap](../standards/unit-activity-cap.md) | §1 | Under Evaluation | Pathways, Pillars |
-| [Unit Naming](../standards/unit-naming.md) | §6 | Stable | Pathways, Pillars |
 
 ## Assignment (12)
 
@@ -131,7 +130,7 @@ What applies to the thing you're building. A standard that governs more than one
 | [Rubric Criteria](../standards/rubric-criteria.md) | §4 | Under Evaluation | Pathways, Pillars |
 | [Skill Mapping with Rubrics](../standards/skill-mapping-with-rubrics.md) | §4 | Interim | Pathways |
 
-## Every page (12)
+## Every page (13)
 
 *Any student-facing content (accessibility and formatting rules)*
 
@@ -148,4 +147,5 @@ What applies to the thing you're building. A standard that governs more than one
 | [References in Course Content](../standards/references-in-course-content.md) | §6 | Stable | Pathways, Pillars |
 | [Rich-Text Spacing](../standards/rich-text-spacing.md) | §6 | Stable | Pathways, Pillars |
 | [Table Accessibility](../standards/table-accessibility.md) | §5 | Stable | Pathways, Pillars, MBA |
+| [Unit Naming](../standards/unit-naming.md) | §6 | Stable | Pathways, Pillars |
 | [Video and Audio Accessibility](../standards/video-and-audio-accessibility.md) | §5 | Stable | Pathways, Pillars, MBA |

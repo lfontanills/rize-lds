@@ -224,9 +224,10 @@
 - The unit's title accurately describes the topic that all graded items in the unit address.
 - Every graded item in the unit connects to the unit's named topic.
 - Career milestones, when present, either relate to the unit's content or are placed in a unit where they thematically fit.
-- Resources support the unit's graded work, not tangential content.
 
 > Every unit is organized around a single topic or skill, expressed operationally as one major activity plus one minor activity. See Unit Activity Cap.
+
+> Resources support the unit's graded work, not tangential content. See Resource Sufficiency.
 
 
 ## Unit Activity Cap
@@ -235,22 +236,10 @@
 
 **Default**: do this unless you have a good reason; deviations go through Learning & AI.
 
-- No non-onboarding unit contains more than two substantive graded activities. ⚙ + review
+- A unit with more than two graded activities is flagged. ⚙
+- No non-onboarding unit contains more than two substantive graded activities.
   - Unit 1 onboarding items (Academic Operations bundle) are counted separately from the cap.
   - When a unit would otherwise need a third activity, the ID consolidates two items, moves one to an adjacent unit, or converts one to extra credit.
-
-
-## Unit Naming
-
-*Owner: Learning & AI · Status: Stable · Applies to: Pathways, Pillars · Governs: Unit*
-
-**Default**: do this unless you have a good reason; deviations go through Learning & AI.
-
-- Course copy refers to *Units* — "in Unit 7," "you'll return to this in Unit 9." ⚙
-  - No "next week," "Week 7," "last week's reading."
-- No calendar dates or absolute times in student copy — deadlines live in the LMS, not the page. ⚙
-
-> Applies to step descriptions, resource pages, syllabus copy, and any course content referencing temporal or structural position.
 
 
 # Assignment
@@ -311,3 +300,19 @@
 **Recommended**: good practice, not checked.
 
 - Alt text is concise (typically under 150 characters);
+
+
+## Unit Naming
+
+*Owner: Learning & AI · Status: Stable · Applies to: Pathways, Pillars · Governs: Every page*
+
+**Required**: every course does this.
+
+- No calendar dates or absolute times in student copy — deadlines live in the LMS, not the page. ⚙
+
+**Default**: do this unless you have a good reason; deviations go through Learning & AI.
+
+- Course copy refers to *Units* — "in Unit 7," "you'll return to this in Unit 9." ⚙
+  - No "next week," "Week 7," "last week's reading."
+
+> Applies to step descriptions, resource pages, syllabus copy, and any course content referencing temporal or structural position.

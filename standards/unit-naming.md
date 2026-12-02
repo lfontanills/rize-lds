@@ -10,7 +10,7 @@ applies_to:
 - Pillars
 cross_cuts: []
 applies_to_objects:
-- unit
+- every-page
 pipeline_links: []
 notion_url: https://app.notion.com/p/3720538d03838077bccafee2c3fef3b3
 notion_last_edited: '2026-07-30T15:01:00.167Z'
@@ -28,7 +28,7 @@ The platform supports flexible deployment across academic calendars — a 14-wee
 
 - **Default.** Course copy refers to *Units* — "in Unit 7," "you'll return to this in Unit 9." {auto}
   - Note: No "next week," "Week 7," "last week's reading."
-- **Default.** No calendar dates or absolute times in student copy — deadlines live in the LMS, not the page. {auto}
+- **Required.** No calendar dates or absolute times in student copy — deadlines live in the LMS, not the page. {auto}
 
 Applies to step descriptions, resource pages, syllabus copy, and any course content referencing temporal or structural position.
 

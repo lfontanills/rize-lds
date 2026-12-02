@@ -1677,18 +1677,16 @@
           "method": "review",
           "tags": [],
           "notes": []
-        },
-        {
-          "level": "default",
-          "text": "Resources support the unit's graded work, not tangential content.",
-          "method": "review",
-          "tags": [],
-          "notes": []
         }
       ],
       "context": [
         {
           "text": "Every unit is organized around a single topic or skill, expressed operationally as one major activity plus one minor activity. See Unit Activity Cap.",
+          "method": null,
+          "tags": []
+        },
+        {
+          "text": "Resources support the unit's graded work, not tangential content. See Resource Sufficiency.",
           "method": null,
           "tags": []
         }
@@ -1946,8 +1944,15 @@
       "checks": [
         {
           "level": "default",
+          "text": "A unit with more than two graded activities is flagged.",
+          "method": "auto",
+          "tags": [],
+          "notes": []
+        },
+        {
+          "level": "default",
           "text": "No non-onboarding unit contains more than two substantive graded activities.",
-          "method": "auto+review",
+          "method": "review",
           "tags": [],
           "notes": [
             "Unit 1 onboarding items (Academic Operations bundle) are counted separately from the cap.",
@@ -1972,7 +1977,7 @@
       ],
       "cross_cuts": [],
       "applies_to_objects": [
-        "unit"
+        "every-page"
       ],
       "pipeline_links": [],
       "notion_url": "https://app.notion.com/p/3720538d03838077bccafee2c3fef3b3",
@@ -1988,7 +1993,7 @@
           ]
         },
         {
-          "level": "default",
+          "level": "required",
           "text": "No calendar dates or absolute times in student copy — deadlines live in the LMS, not the page.",
           "method": "auto",
           "tags": [],

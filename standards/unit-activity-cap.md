@@ -33,7 +33,8 @@ The cap is an Operations request and a workload-discipline guardrail.
 
 ## What compliance looks like
 
-- **Default.** No non-onboarding unit contains more than two substantive graded activities. {auto; review}
+- **Default.** A unit with more than two graded activities is flagged. {auto}
+- **Default.** No non-onboarding unit contains more than two substantive graded activities. {review}
   - Note: Unit 1 onboarding items (Academic Operations bundle) are counted separately from the cap.
   - Note: When a unit would otherwise need a third activity, the ID consolidates two items, moves one to an adjacent unit, or converts one to extra credit.
 

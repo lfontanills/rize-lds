@@ -31,9 +31,10 @@ notion_last_edited: '2026-07-09T21:31:36.797Z'
 - **Default.** The unit's title accurately describes the topic that all graded items in the unit address. {review}
 - **Default.** Every graded item in the unit connects to the unit's named topic. {review}
 - **Default.** Career milestones, when present, either relate to the unit's content or are placed in a unit where they thematically fit. {review}
-- **Default.** Resources support the unit's graded work, not tangential content. {review}
 
 Every unit is organized around a single topic or skill, expressed operationally as one major activity plus one minor activity. See Unit Activity Cap.
+
+Resources support the unit's graded work, not tangential content. See Resource Sufficiency.
 
 ## Cross-cuts
 
