@@ -29,7 +29,7 @@ What applies to the thing you're building. A standard that governs more than one
 | [Onboarding Unit](../standards/onboarding-unit.md) | §1 | Stable | Pathways |
 | [Resource Sufficiency](../standards/resource-sufficiency.md) | §3 | Stable | Pathways, Pillars |
 | [Single-Topic Unit Coherence](../standards/single-topic-unit-coherence.md) | §1 | Stable | Pathways, Pillars |
-| [Unit Activity Cap](../standards/unit-activity-cap.md) | §1 | Under Evaluation | Pathways, Pillars |
+| [Unit Activity Cap](../standards/unit-activity-cap.md) | §1 | Stable | Pathways, Pillars |
 
 ## Assignment (12)
 
@@ -40,11 +40,11 @@ What applies to the thing you're building. A standard that governs more than one
 | [Activity Naming](../standards/activity-naming.md) | §6 | Stable | Pathways, Pillars |
 | [Assignment Guidelines](../standards/assignment-guidelines.md) | §2 | Stable | Pathways |
 | [Assignment Submission Limits](../standards/assignment-submission-limits.md) | §2 | Stable | Pathways, Pillars |
-| [Context Quality](../standards/context-quality.md) | §2 | Under Evaluation | Pathways, Pillars |
+| [Context Quality](../standards/context-quality.md) | §2 | Stable | Pathways, Pillars |
 | [No Group Work](../standards/no-group-work.md) | §2 | Stable | Pathways, Pillars |
 | [No Surprises](../standards/no-surprises.md) | §4 | Stable | Pathways, Pillars |
 | [One Primary Deliverable Per Assignment](../standards/one-primary-deliverable-per-assignment.md) | §2 | Under Evaluation | Pathways, Pillars |
-| [Resource-Step Integration](../standards/resource-step-integration.md) | §3 | Under Evaluation | Pathways, Pillars |
+| [Resource-Step Integration](../standards/resource-step-integration.md) | §3 | Stable | Pathways, Pillars |
 | [Sizing Instructions](../standards/sizing-instructions.md) | §6 | Interim | Pathways, Pillars |
 | [Steps Quality](../standards/steps-quality.md) | §2 | Under Evaluation | Pathways, Pillars |
 | [Three-Heading Structure](../standards/three-heading-structure.md) | §2 | Stable | Pathways, Pillars |
@@ -57,7 +57,7 @@ What applies to the thing you're building. A standard that governs more than one
 | Standard | Section | Status | Applies to |
 |---|---|---|---|
 | [Activity Naming](../standards/activity-naming.md) | §6 | Stable | Pathways, Pillars |
-| [Context Quality](../standards/context-quality.md) | §2 | Under Evaluation | Pathways, Pillars |
+| [Context Quality](../standards/context-quality.md) | §2 | Stable | Pathways, Pillars |
 | [Discussion Guidelines](../standards/discussion-guidelines.md) | §2 | Stable | Pathways, Pillars |
 | [Discussion Responses](../standards/discussion-responses.md) | §2 | Stable | Pathways, Pillars |
 | [One Primary Deliverable Per Assignment](../standards/one-primary-deliverable-per-assignment.md) | §2 | Under Evaluation | Pathways, Pillars |
@@ -108,11 +108,11 @@ What applies to the thing you're building. A standard that governs more than one
 | Standard | Section | Status | Applies to |
 |---|---|---|---|
 | [Cross-Unit Resource Reuse](../standards/cross-unit-resource-reuse.md) | §3 | Stable | Pathways, Pillars |
-| [Exemplars](../standards/exemplars.md) | §3 | Under Evaluation | Pathways |
-| [External over Custom](../standards/external-over-custom.md) | §3 | Under Evaluation | Pathways, Pillars |
+| [Exemplars](../standards/exemplars.md) | §3 | Stable | Pathways |
+| [External over Custom](../standards/external-over-custom.md) | §3 | Stable | Pathways, Pillars |
 | [Resource Naming](../standards/resource-naming.md) | §6 | Stable | Pathways, Pillars |
 | [Resource Page Consistency](../standards/resource-page-consistency.md) | §3 | Stable | Pathways, Pillars |
-| [Resource-Step Integration](../standards/resource-step-integration.md) | §3 | Under Evaluation | Pathways, Pillars |
+| [Resource-Step Integration](../standards/resource-step-integration.md) | §3 | Stable | Pathways, Pillars |
 | [Sizing Instructions](../standards/sizing-instructions.md) | §6 | Interim | Pathways, Pillars |
 | [Source Citations](../standards/source-citations.md) | §3 | Stable | Pathways, Pillars |
 | [Templates](../standards/templates.md) | §3 | Stable | Pathways |

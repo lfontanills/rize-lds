@@ -211,6 +211,7 @@
 **Default**: do this unless you have a good reason; deviations go through Learning & AI.
 
 - The required resources, together with the assignment instructions, cover what students need to do the work successfully.
+- If material supports finishing the assignment, call it required. Save 'optional' for genuine extras. *(pathways only)*
 - Optional resources, when included, fall into one of three acceptable categories:
   - **Cross-unit reference.** A resource required in a previous unit, supporting (but not required for) the current assignment.
   - **Prerequisite refresher.** A concept from a prerequisite course students should already know but may need to revisit.
@@ -241,15 +242,16 @@
 
 ## Unit Activity Cap
 
-*Owner: Academic Operations and Learning & AI · Status: Under Evaluation ⚑ · Applies to: Pathways, Pillars · Governs: Unit*
+*Owner: Academic Operations and Learning & AI · Status: Stable · Applies to: Pathways, Pillars · Governs: Unit*
 
 > No unit contains more than two substantive graded activities. Onboarding items in Unit 1 are excluded from the count — Unit 1's onboarding bundle is a structural exception.
 
 **Default**: do this unless you have a good reason; deviations go through Learning & AI.
 
 - A unit with more than two graded activities is flagged. ⚙
-- No non-onboarding unit contains more than two substantive graded activities. Unit 1 onboarding items (Academic Operations bundle) are counted separately from the cap. When a unit would otherwise need a third activity, the ID consolidates two items, moves one to an adjacent unit, or converts one to extra credit.
 - Cap a unit at one core graded item plus one secondary, ideally thematically related. *(pathways only)*
+  - Unit 1 onboarding items (Academic Operations bundle) are counted separately from the cap.
+  - When a unit would otherwise need a third activity, the ID consolidates two items, moves one to an adjacent unit, or converts one to extra credit.
 - Balance by points and by distinct context-switches, not by feel — minimize within-week variance. *(pathways only)*
 
 
@@ -322,7 +324,7 @@
 
 ## Context Quality
 
-*Owner: Learning & AI · Status: Under Evaluation ⚑ · Applies to: Pathways, Pillars · Governs: Assignment, Discussion*
+*Owner: Learning & AI · Status: Stable · Applies to: Pathways, Pillars · Governs: Assignment, Discussion*
 
 > Context answers "what am I doing, and why does it matter?" It does not teach, instruct, or list requirements.
 
@@ -382,11 +384,16 @@
 - Turn In names a single primary deliverable.
 - If the assignment produces supporting artifacts (a research log, an outline, evidence files), those are listed as Steps, not as separate Turn Ins.
 - If the assignment genuinely requires multiple equally-weighted deliverables, it is split into separate assignments with separate Turn Ins and rubrics.
+  - Practically, students will need to create multi-component final projects. The challenge for IDs is to make sure the task list and deliverables are clear.
+
+**Recommended**: good practice, not checked.
+
+- A student should be able to read the turn in and estimate how long the assignment will take them. *(pathways only)*
 
 
 ## Resource-Step Integration
 
-*Owner: Learning & AI · Status: Under Evaluation ⚑ · Applies to: Pathways, Pillars · Governs: Assignment, Resource*
+*Owner: Learning & AI · Status: Stable · Applies to: Pathways, Pillars · Governs: Assignment, Resource*
 
 > Every required resource on a unit's page is referenced in at least one step of an activity in that unit. Every step that references a resource references one that exists in this unit, or in another unit via explicit cross-reference (see *Cross-Unit Resource Reuse*).
 
@@ -624,7 +631,7 @@
 
 ## Exemplars
 
-*Owner: Learning & AI · Status: Under Evaluation ⚑ · Applies to: Pathways · Governs: Resource*
+*Owner: Learning & AI · Status: Stable · Applies to: Pathways · Governs: Resource*
 
 > Exemplars illustrate successful application of the skills an assignment assesses. Every exemplar represents A-level work, is placed at the assignment where students need it most (midterm projects, final project stages, multi-step or complex tasks), and is annotated.
 >
@@ -635,6 +642,7 @@
 
 **Default**: do this unless you have a good reason; deviations go through Learning & AI.
 
+- Every final-project stage has an exemplar. *(pathways only)*
 - The exemplar represents A-level work (>93% on rubric, or equivalent).
 - Annotation is present, calibrated to the sub-type — full annotation for Parallel Exemplars; brief framing and key-feature callouts for Process Walkthroughs. ⚙ + review
 - When the exemplar uses a different scenario, brand, or case study than the student's assignment, a scenario-gap note explains the difference so students don't copy surface details.
@@ -642,13 +650,14 @@
 
 **Recommended**: good practice, not checked.
 
+- Every assignment is better with a completed sample that shows what “done” looks like. *(pathways only)*
 - For Parallel Exemplars especially, a "What grade would this get?" section that walks through rubric scoring helps students calibrate. This isn't required, but it's the strongest pattern we've seen.
 - Exemplars from real-world sources are strongly encouraged.
 
 
 ## External over Custom
 
-*Owner: Learning & AI · Status: Under Evaluation ⚑ · Applies to: Pathways, Pillars · Governs: Resource*
+*Owner: Learning & AI · Status: Stable · Applies to: Pathways, Pillars · Governs: Resource*
 
 > Use quality external resources when they exist, with the **lightest treatment that works**: a bare link where the source speaks for itself; a link plus navigation help (what to focus on, what to skip — page numbers, section names, timestamps) where students would get lost. ID-created (formerly *Rize Remix*) custom content is appropriate only when no suitable external resource exists, when synthesis across multiple sources adds clear value, when tight assignment alignment requires custom content, or when a template or quick-reference tool would genuinely help students.
 

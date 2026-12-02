@@ -28,7 +28,7 @@
 | 1 | Port | ✅ Done 2026-11-30 | — |
 | 2 | Structure | ✅ Done 2026-12-01 | — |
 | 3 | Architecture | ✅ Done 2026-12-02 | — |
-| 4 | Cross-reference | Next | ~3–4 h |
+| 4 | Cross-reference | In progress (branch `step-4-revision-spec`) | ~3–4 h |
 | 5 | Release | | ~1 h |
 
 ### 1. Port ✅
@@ -88,6 +88,14 @@ Go one source at a time. Each pass ends in new tagged checks, flags, or "no chan
 
 **Done when** no flags are open and every addition traces to its source.
 
+**Progress:**
+- **Revision spec (Pathways Revision Ruleset) ✅ 2026-12-02**, except one open item (below). Fall 2026 data confirmed the revisions. Review doc: [Step 4 cross-reference: Pathways Revision Ruleset](https://claude.ai/artifact/FycKoEW8fvQeJxurC6pt3Z). Rulings: `sources/rulings/2026-12-02-revision-spec.md`; frozen source: `sources/revision-spec/id-revision-ruleset.md`.
+  - Added for Pathways (Default, tagged `pathways`): Context under 200 words; the 1,000-word / 10-minute scaffolding trigger (External over Custom); one core + one secondary per unit and balanced weekly load (replaces Unit Activity Cap's old review check); exemplars for every final-project stage; "call it required, save 'optional' for genuine extras"; the multi-component final-project line on One Primary Deliverable.
+  - Already covered, no change: Revisions 6, 7, 10. Unit overviews (Revision 1) dropped.
+  - Five standards moved to Stable: Context Quality, External over Custom, Unit Activity Cap, Resource-Step Integration, Exemplars.
+  - **Open:** Resource Sufficiency's three optional categories: which survive Laura's "Save 'optional' for genuine extras" ruling.
+  - **To confirm:** the new Exemplars check wording, "Every final-project stage has an exemplar." (drafted by Claude).
+
 ### 5. Release
 
 - Rewrite the README.
@@ -111,7 +119,6 @@ Items that came up early and belong to a later step:
 - **(Step 4, July template work)** The CM Tracker's owner.
 - **(Step 4)** No problem-set standards exist yet. Right-Sized Rubric says exam and problem-set standards are pending in the Standards Pipeline.
 - **(When Matt confirms)** Swap the placeholder object names for Psyque's exact document type names: a find-and-replace across `objects.yaml` and the standards' frontmatter.
-- **(Step 4)** Context Quality: Laura will add the revision spec doc, which may have more or better Context guidance. The standard keeps its current check until then.
 - **(Step 4)** Point Allocation's "Career milestone point carveouts are accounted for in the course template." was cut on 12/2. Revisit it with the July template work.
 - **(Step 4)** The July act-map rationale says "Points concentrate late in the course by design," which conflicts with sunsetting "back-loaded" and "final project units are worth more."
 - **(Step 4)** Activity Mix's "The course includes a final project": rewrite when Pillars folds in. Every course needs a final assessment, either an exam or a project.
@@ -123,7 +130,9 @@ Items that came up early and belong to a later step:
   - Both are marked "On hold" in their Open items.
   - Build Guide format rules: resource page structure and template file formats. They were cut from Resource Page Consistency and Templates on 12/2.
 - **(Step 4)** Quiz Question Design's KLO/CLO sentence: fix with the Pillars layer.
-- **(Step 4, data review of the revision spec)** Criterion-Level LO Mapping and Outcome Alignment on Rubric Criteria: are the outcome-mapping checks Required, and who owns them (Engineering or Ac Ops)? Default and marked "On hold" until then.
+- **(Later)** Discussion Responses' "Responses are optional by default." vs the revision spec's "an 'optional' reply is a reply that doesn't happen." Parked by Laura, 12/2.
+- **(Pillars layer pass)** Unit Activity Cap's review check is now Pathways-only (one core + one secondary). Pillars keeps only the auto flag for more than two graded activities until the Pillars layer folds in.
+- **(Step 4, data review)** Criterion-Level LO Mapping and Outcome Alignment on Rubric Criteria: are the outcome-mapping checks Required, and who owns them (Engineering or Ac Ops)? Default and marked "On hold" until then.
 - **⏰ Reminder for Laura:** import the new skills model, then revisit Skill Mapping with Rubrics. Its checks stay Default, owned by Product, until then. Assignment Guidelines' "Key skills are named…" goes with it.
 - **(Step 4, Notion guidance pages)** Skill Mapping's workflow pointer to "Skill Mapping Guidance for IDs" was cut on 12/2.
 - **(Step 5)** Rewrite the README.

@@ -2,7 +2,7 @@
 title: External over Custom
 section: §3 Resources
 owner: learning-and-ai
-status: Under Evaluation
+status: Stable
 classification: Design Standard
 applies_to:
 - Pathways

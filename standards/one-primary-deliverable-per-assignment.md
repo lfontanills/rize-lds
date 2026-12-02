@@ -29,6 +29,11 @@ notion_last_edited: '2026-07-09T21:30:19.028Z'
 - **Default.** Turn In names a single primary deliverable. {review}
 - **Default.** If the assignment produces supporting artifacts (a research log, an outline, evidence files), those are listed as Steps, not as separate Turn Ins. {review}
 - **Default.** If the assignment genuinely requires multiple equally-weighted deliverables, it is split into separate assignments with separate Turn Ins and rubrics. {review}
+  - Practically, students will need to create multi-component final projects. The challenge for IDs is to make sure the task list and deliverables are clear.
+
+## Recommended
+
+- A student should be able to read the turn in and estimate how long the assignment will take them. {pathways}
 
 ## See also
 

@@ -2,7 +2,7 @@
 title: Exemplars
 section: §3 Resources
 owner: learning-and-ai
-status: Under Evaluation
+status: Stable
 classification: Design Standard
 applies_to:
 - Pathways
@@ -31,6 +31,7 @@ An annotated exemplar is a teaching artifact that lets students calibrate their 
 
 ## What compliance looks like
 
+- **Default.** Every final-project stage has an exemplar. {review; pathways}
 - **Default.** The exemplar represents A-level work (>93% on rubric, or equivalent). {review}
 - **Default.** Annotation is present, calibrated to the sub-type — full annotation for Parallel Exemplars; brief framing and key-feature callouts for Process Walkthroughs. {auto; review}
 - **Default.** When the exemplar uses a different scenario, brand, or case study than the student's assignment, a scenario-gap note explains the difference so students don't copy surface details. {review}
@@ -38,6 +39,7 @@ An annotated exemplar is a teaching artifact that lets students calibrate their 
 
 ## Recommended
 
+- Every assignment is better with a completed sample that shows what “done” looks like. {pathways}
 - For Parallel Exemplars especially, a "What grade would this get?" section that walks through rubric scoring helps students calibrate. This isn't required, but it's the strongest pattern we've seen.
 - Exemplars from real-world sources are strongly encouraged.
 
@@ -50,4 +52,4 @@ An annotated exemplar is a teaching artifact that lets students calibrate their 
 
 # Open Item(s)
 
-**From the F26 revision doc (Revision 8), pending fall data:** sharpen placement into a requirement — an exemplar is **required for final-project stages and the course's highest-stakes assignments**; everywhere else it's the best clarity-per-hour you can buy. Promote into the Standard if the revision program confirms. *(Rev 8 originally said "benchmark assignments" — that category retired with the F26 skills remap. Nearest S27 analog if a sharper trigger is wanted: assignments whose rubric criteria carry multiple mapped skills.)*
+None

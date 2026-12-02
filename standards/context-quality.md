@@ -2,7 +2,7 @@
 title: Context Quality
 section: §2 Activities & Assessments
 owner: learning-and-ai
-status: Under Evaluation
+status: Stable
 classification: Design Standard
 applies_to:
 - Pathways

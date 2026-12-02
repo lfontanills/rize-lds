@@ -26,6 +26,7 @@ notion_last_edited: '2026-07-09T21:51:23.913Z'
 ## What compliance looks like
 
 - **Default.** The required resources, together with the assignment instructions, cover what students need to do the work successfully. {review}
+- **Default.** If material supports finishing the assignment, call it required. Save 'optional' for genuine extras. {review; pathways}
 - **Default.** Optional resources, when included, fall into one of three acceptable categories: {review}
   - **Cross-unit reference.** A resource required in a previous unit, supporting (but not required for) the current assignment.
   - **Prerequisite refresher.** A concept from a prerequisite course students should already know but may need to revisit.

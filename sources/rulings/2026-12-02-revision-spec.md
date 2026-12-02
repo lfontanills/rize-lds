@@ -14,3 +14,13 @@ Step 4, source 1 of the cross-reference: the Pathways Revision Ruleset. Frozen c
   - External over Custom: "Any resource over 1000 words or ~10 minutes of viewing needs some scaffolding on the resource page." Sub-line: "Exceptions: Content-team-made videos don’t currently have a good container for this, so skip for now." Part (2) of its open item (where the framing lives) stays open: still in test.
   - Unit Activity Cap: "Cap a unit at one core graded item plus one secondary, ideally thematically related." and "Balance by points and by distinct context-switches, not by feel — minimize within-week variance."
 - External over Custom's remaining open item now reads "*Where* navigation framing lives" (was "*Where* that framing lives"), since part (1) it referred back to was promoted. Open items aren't checks; flagged for Laura's review.
+
+## Decisions A–G (Laura, 12/2)
+
+- A. Unit overviews (Revision 1): "let's just kill unit overviews for now. If they come back later, fine, if not, not." Nothing added.
+- B. One Primary Deliverable (Revision 2): "practically, students will need to create multi-component final projects. The challenge for IDs is to make sure the task list and deliverables are clear." Added as a sub-line on the "multiple equally-weighted deliverables" check. Revision 2's "A student should be able to read the turn in and estimate how long the assignment will take them." is Recommended (student-eye judgment, per the 12/1 ruling).
+- C. Resource Sufficiency (Revision 4), Laura's wording: "If material supports finishing the assignment, call it required. Save 'optional' for genuine extras." New Default check. Which of the three optional categories survive: pending Laura.
+- D. Context Quality, External over Custom, Unit Activity Cap, Resource-Step Integration and Exemplars move from Under Evaluation to Stable (fall 2026 data).
+- E. Exemplars (Revision 8): required for final-project stages only, Default; "Can recommend for other units at ID discretion." New check text (drafted by Claude from this ruling, for Laura to confirm): "Every final-project stage has an exemplar." Recommended, from the Ruleset: "Every assignment is better with a completed sample that shows what “done” looks like."
+- F. Unit Activity Cap: "the new one is better (one core + one secondary)". The old review check "No non-onboarding unit contains more than two substantive graded activities." is replaced; its onboarding exclusion and its fix ("When a unit would otherwise need a third activity…") ride as sub-lines on the new check. The auto flag for more than two graded activities stays.
+- G. Discussion Responses' "Responses are optional by default." vs Revision 4's aside on optional replies: "park for now".

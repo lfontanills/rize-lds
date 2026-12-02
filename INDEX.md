@@ -19,7 +19,7 @@
 | [Point Allocation](standards/point-allocation.md) | Stable | Design Standard | Pathways |
 | [Single-Topic Unit Coherence](standards/single-topic-unit-coherence.md) | Stable | Design Standard | Pathways, Pillars |
 | [Total Points](standards/total-points.md) | Stable | Platform Requirement | Pathways |
-| [Unit Activity Cap](standards/unit-activity-cap.md) | Under Evaluation | Design Standard | Pathways, Pillars |
+| [Unit Activity Cap](standards/unit-activity-cap.md) | Stable | Design Standard | Pathways, Pillars |
 
 ## §2 Activities & Assessments
 
@@ -27,7 +27,7 @@
 |---|---|---|---|
 | [Assignment Guidelines](standards/assignment-guidelines.md) | Stable | Design Standard | Pathways |
 | [Assignment Submission Limits](standards/assignment-submission-limits.md) | Stable | Platform Requirement | Pathways, Pillars |
-| [Context Quality](standards/context-quality.md) | Under Evaluation | Design Standard | Pathways, Pillars |
+| [Context Quality](standards/context-quality.md) | Stable | Design Standard | Pathways, Pillars |
 | [Discussion Guidelines](standards/discussion-guidelines.md) | Stable | Design Standard | Pathways, Pillars |
 | [Discussion Responses](standards/discussion-responses.md) | Stable | Design Standard | Pathways, Pillars |
 | [Exam Use](standards/exam-use.md) | Interim | Design Standard | Pathways, Pillars |
@@ -47,11 +47,11 @@
 | Standard | Status | Classification | Applies to |
 |---|---|---|---|
 | [Cross-Unit Resource Reuse](standards/cross-unit-resource-reuse.md) | Stable | Design Standard | Pathways, Pillars |
-| [Exemplars](standards/exemplars.md) | Under Evaluation | Design Standard | Pathways |
-| [External over Custom](standards/external-over-custom.md) | Under Evaluation | Design Standard | Pathways, Pillars |
+| [Exemplars](standards/exemplars.md) | Stable | Design Standard | Pathways |
+| [External over Custom](standards/external-over-custom.md) | Stable | Design Standard | Pathways, Pillars |
 | [Resource Page Consistency](standards/resource-page-consistency.md) | Stable | Design Standard | Pathways, Pillars |
 | [Resource Sufficiency](standards/resource-sufficiency.md) | Stable | Design Standard | Pathways, Pillars |
-| [Resource-Step Integration](standards/resource-step-integration.md) | Under Evaluation | Design Standard | Pathways, Pillars |
+| [Resource-Step Integration](standards/resource-step-integration.md) | Stable | Design Standard | Pathways, Pillars |
 | [Source Citations](standards/source-citations.md) | Stable | Design Standard | Pathways, Pillars |
 | [Templates](standards/templates.md) | Stable | Design Standard | Pathways |
 
