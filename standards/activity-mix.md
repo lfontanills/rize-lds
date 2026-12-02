@@ -29,7 +29,9 @@ Different activity types do different jobs. Assignments assess skill application
 
 If discussions are included, each discussion prompt calls for genuine engagement — opinion, perspective, peer feedback. See Discussion Guidelines.
 
-If quizzes are included, each quiz has a clear formative or knowledge-check purpose. Quizzes are fully optional — a course can run with no quizzes at all. See Quiz Policies.
+If quizzes are included, each quiz has a clear formative or knowledge-check purpose.
+
+Quizzes are fully optional — a course can run with no quizzes at all. See Quiz Policies. {pathways; pillars-project}
 
 ## See also
 

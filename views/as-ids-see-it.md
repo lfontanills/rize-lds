@@ -22,7 +22,9 @@
 
 → If discussions are included, each discussion prompt calls for genuine engagement — opinion, perspective, peer feedback. See Discussion Guidelines.
 
-→ If quizzes are included, each quiz has a clear formative or knowledge-check purpose. Quizzes are fully optional — a course can run with no quizzes at all. See Quiz Policies.
+→ If quizzes are included, each quiz has a clear formative or knowledge-check purpose.
+
+→ Quizzes are fully optional — a course can run with no quizzes at all. See Quiz Policies. *(pathways, pillars-project only)*
 
 
 ## Backwards Design
@@ -252,6 +254,8 @@
   - Unit 1 onboarding items (Academic Operations bundle) are counted separately from the cap.
   - When a unit would otherwise need a third activity, the ID consolidates two items, moves one to an adjacent unit, or converts one to extra credit.
 - Balance by points and by distinct context-switches, not by feel — minimize within-week variance. *(pathways only)*
+
+→ Progress quizzes are exempt from the two-activity-per-unit cap. See Quiz Policies. *(pillars-exam only)*
 
 
 # Assignment
@@ -516,6 +520,12 @@
 
 - In Pathways, `exam` documents exist only in cert-prep courses (ASM, CFP); everything else uses `quiz`. ⚙ *(pathways only)*
 - Exams sit in the **Exams** assignment group; summative feedback — comments never reference a "next attempt." ⚙ + review
+- Midterm and final exams: timed. ⚙ *(pillars only)*
+- Final exam only: HonorLock proctored. ⚙ *(pillars only)*
+- Midterm exam: Unproctored. Treat as a high-stakes practice run, not a security checkpoint. ⚙ *(pillars only)*
+- Midterm and final exams: open or closed note — must be documented in the course plan before unit build begins. *(pillars only)*
+- Midterm and final exams: cumulative or cover a defined, substantial content window — not a single-unit knowledge check. *(pillars only)*
+- Midterm and final exams: point value must be significantly higher than any individual quiz in the course. ⚙ + review *(pillars only)*
 
 → No single-attempt quizzes, anywhere, in any product. See Quiz Policies.
 
@@ -531,6 +541,12 @@
 - Students get two attempts (or unlimited) on every quiz. Single-attempt quizzes are not used. ⚙
 - Quizzes are untimed unless the course is preparing students for a timed certification exam (documented in the framing). ⚙
 - All questions use auto-gradable types. ⚙
+- Quizzes in Exam-Primary courses must include retrieval practice from prior units, not only current unit content. *(pillars-exam only)*
+- At minimum, every third unit must include a progress quiz drawing 1–2 questions from prior units alongside current unit content. *(pillars-exam only)*
+
+**Recommended**: good practice, not checked.
+
+- More frequent interleaving is encouraged where the content sequence supports it. *(pillars-exam only)*
 
 
 ## Quiz Question Design

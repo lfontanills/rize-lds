@@ -31,6 +31,12 @@ Quizzes earn their place by being fast feedback for students and low overhead fo
 - **Default.** Students get two attempts (or unlimited) on every quiz. Single-attempt quizzes are not used. {auto}
 - **Default.** Quizzes are untimed unless the course is preparing students for a timed certification exam (documented in the framing). {auto}
 - **Default.** All questions use auto-gradable types. {auto}
+- **Default.** Quizzes in Exam-Primary courses must include retrieval practice from prior units, not only current unit content. {review; pillars-exam}
+- **Default.** At minimum, every third unit must include a progress quiz drawing 1–2 questions from prior units alongside current unit content. {review; pillars-exam}
+
+## Recommended
+
+- More frequent interleaving is encouraged where the content sequence supports it. {pillars-exam}
 
 ## See also
 

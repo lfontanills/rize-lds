@@ -96,7 +96,9 @@ Go one source at a time. Each pass ends in new tagged checks, flags, or "no chan
   - Resource Sufficiency's optional categories: Prerequisite refresher and Professional documentation stay; Cross-unit reference is cut.
 - **Kate's Pillars changes ✅ 2026-12-02.** Laura: "Kate's doc, which is the current source of truth for pillars." Review doc: [Step 4 cross-reference: Kate's Pillars changes](https://claude.ai/artifact/NcQt9vkMv8xCymWRvd1fgx). Rulings: `sources/rulings/2026-12-02-kate-pillars.md`; frozen source: `sources/kate-pillars/`.
   - New standard Reading Guides; Turn In ↔ Steps check; Context Quality's Why, "real framing" line and no-summarizing check. Kate's "sentence connects…" line stays cut. Practice Exam unchanged.
-- **Next: the LD-PIL layer** (Laura: "a: Kate first, LD-PIL fills gaps"). Workbench's `standards/standards.md`: 22 LD-PIL standards, 3 LD-GEN principles, 4 Workbench rules, plus `dev/docs/pillars-port-conflicts.md`. One Catalog area at a time, as in step 3; each rule folds into a Catalog standard as `pillars`-tagged checks or becomes a new standard; Kate wins conflicts. This replaces source 1 above.
+- **LD-PIL layer, in progress** (Laura: "a: Kate first, LD-PIL fills gaps"). Going slowly: one or two LD-PIL standards per short review doc. Rulings: `sources/rulings/2026-12-02-ld-pil.md`; frozen source: `sources/workbench/`.
+  - Review 1 ✅ LD-PIL-10, LD-PIL-15 (quizzes and exams): [review doc](https://claude.ai/artifact/17Tp9JVYC9cNNknEsH3Hbu).
+  - Background: Workbench's `standards/standards.md`: 22 LD-PIL standards, 3 LD-GEN principles, 4 Workbench rules, plus `dev/docs/pillars-port-conflicts.md`. One Catalog area at a time, as in step 3; each rule folds into a Catalog standard as `pillars`-tagged checks or becomes a new standard; Kate wins conflicts. This replaces source 1 above.
 
 ### 5. Release
 

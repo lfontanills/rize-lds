@@ -36,6 +36,8 @@ The cap is an Operations request and a workload-discipline guardrail.
   - When a unit would otherwise need a third activity, the ID consolidates two items, moves one to an adjacent unit, or converts one to extra credit.
 - **Default.** Balance by points and by distinct context-switches, not by feel — minimize within-week variance. {review; pathways}
 
+Progress quizzes are exempt from the two-activity-per-unit cap. See Quiz Policies. {pillars-exam}
+
 ## See also
 
 - [Activity Mix](https://app.notion.com/p/36e0538d038380f59149d4d57c8af0a7)

@@ -48,9 +48,17 @@
           "tags": []
         },
         {
-          "text": "If quizzes are included, each quiz has a clear formative or knowledge-check purpose. Quizzes are fully optional — a course can run with no quizzes at all. See Quiz Policies.",
+          "text": "If quizzes are included, each quiz has a clear formative or knowledge-check purpose.",
           "method": null,
           "tags": []
+        },
+        {
+          "text": "Quizzes are fully optional — a course can run with no quizzes at all. See Quiz Policies.",
+          "method": null,
+          "tags": [
+            "pathways",
+            "pillars-project"
+          ]
         }
       ],
       "recommended": [],
@@ -727,6 +735,60 @@
           "text": "Exams sit in the **Exams** assignment group; summative feedback — comments never reference a \"next attempt.\"",
           "method": "auto+review",
           "tags": [],
+          "notes": []
+        },
+        {
+          "level": "default",
+          "text": "Midterm and final exams: timed.",
+          "method": "auto",
+          "tags": [
+            "pillars"
+          ],
+          "notes": []
+        },
+        {
+          "level": "default",
+          "text": "Final exam only: HonorLock proctored.",
+          "method": "auto",
+          "tags": [
+            "pillars"
+          ],
+          "notes": []
+        },
+        {
+          "level": "default",
+          "text": "Midterm exam: Unproctored. Treat as a high-stakes practice run, not a security checkpoint.",
+          "method": "auto",
+          "tags": [
+            "pillars"
+          ],
+          "notes": []
+        },
+        {
+          "level": "default",
+          "text": "Midterm and final exams: open or closed note — must be documented in the course plan before unit build begins.",
+          "method": "review",
+          "tags": [
+            "pillars"
+          ],
+          "notes": []
+        },
+        {
+          "level": "default",
+          "text": "Midterm and final exams: cumulative or cover a defined, substantial content window — not a single-unit knowledge check.",
+          "method": "review",
+          "tags": [
+            "pillars"
+          ],
+          "notes": []
+        },
+        {
+          "level": "default",
+          "text": "Midterm and final exams: point value must be significantly higher than any individual quiz in the course.",
+          "method": "auto+review",
+          "tags": [
+            "pillars"
+          ],
           "notes": []
         }
       ],
@@ -2092,10 +2154,37 @@
           "method": "auto",
           "tags": [],
           "notes": []
+        },
+        {
+          "level": "default",
+          "text": "Quizzes in Exam-Primary courses must include retrieval practice from prior units, not only current unit content.",
+          "method": "review",
+          "tags": [
+            "pillars-exam"
+          ],
+          "notes": []
+        },
+        {
+          "level": "default",
+          "text": "At minimum, every third unit must include a progress quiz drawing 1–2 questions from prior units alongside current unit content.",
+          "method": "review",
+          "tags": [
+            "pillars-exam"
+          ],
+          "notes": []
         }
       ],
       "context": [],
-      "recommended": [],
+      "recommended": [
+        {
+          "text": "More frequent interleaving is encouraged where the content sequence supports it.",
+          "method": null,
+          "tags": [
+            "pillars-exam"
+          ],
+          "group": null
+        }
+      ],
       "why": "Quizzes earn their place by being fast feedback for students and low overhead for instructors. Auto-grading is what makes that possible. A quiz that requires manual grading at scale stops being a formative check and becomes an instructor backlog.",
       "open_items": ""
     },
@@ -3295,7 +3384,15 @@
           "notes": []
         }
       ],
-      "context": [],
+      "context": [
+        {
+          "text": "Progress quizzes are exempt from the two-activity-per-unit cap. See Quiz Policies.",
+          "method": null,
+          "tags": [
+            "pillars-exam"
+          ]
+        }
+      ],
       "recommended": [],
       "why": "Stacked units fragment student attention and inflate perceived workload. Two graded items let a unit carry a primary assignment plus a complementary quiz, discussion, or career milestone without too much context-switching. \n\nThe cap is an Operations request and a workload-discipline guardrail.",
       "open_items": ""
