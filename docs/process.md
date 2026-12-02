@@ -99,7 +99,8 @@ Go one source at a time. Each pass ends in new tagged checks, flags, or "no chan
 - **LD-PIL layer, in progress** (Laura: "a: Kate first, LD-PIL fills gaps"). Going slowly: one or two LD-PIL standards per short review doc. Rulings: `sources/rulings/2026-12-02-ld-pil.md`; frozen source: `sources/workbench/`.
   - Review 1 ✅ LD-PIL-10, LD-PIL-15 (quizzes and exams): [review doc](https://claude.ai/artifact/17Tp9JVYC9cNNknEsH3Hbu).
   - Review 2 ✅ LD-PIL-17, LD-PIL-11 (peer review, career milestones): [review doc](https://claude.ai/artifact/TiVeZnFapE9zcubpbdy3NA). LD-PIL-17 dropped: "that standard shouldn't exist and was a mistake."
-  - Background: Workbench's `standards/standards.md`: 22 LD-PIL standards, 3 LD-GEN principles, 4 Workbench rules, plus `dev/docs/pillars-port-conflicts.md`. One Catalog area at a time, as in step 3; each rule folds into a Catalog standard as `pillars`-tagged checks or becomes a new standard; Kate wins conflicts. This replaces source 1 above.
+  - Triage ✅ [what looks random or overly specific](https://claude.ai/artifact/69WFUWWc6jv1KDptwRZR1Z). Dropped: LD-PIL-07A, 08, 13, 16, 21, LD-PIL-09's exam-primary part, WB-PSET-SIZE, WB-EXAM-POOL, Appendix B. Left: the mixed list (keep the rule, drop the numbers: LD-PIL-07, 09, 14, 18, 19, 20, WB-EXAM-CEILING) and the solid list (LD-PIL-02 to 06, 12). LD-GEN-01 to 03 and LD-PIL-01 go to a principles page at step 5.
+  - Background: Workbench's `standards/standards.md`: 22 LD-PIL standards, 3 LD-GEN principles, 3 Workbench rules, plus `dev/docs/pillars-port-conflicts.md`. One Catalog area at a time, as in step 3; each rule folds into a Catalog standard as `pillars`-tagged checks or becomes a new standard; Kate wins conflicts. This replaces source 1 above.
 
 ### 5. Release
 
@@ -140,12 +141,13 @@ Items that came up early and belong to a later step:
 - **⏰ Reminder for Laura:** import the new skills model, then revisit Skill Mapping with Rubrics. Its checks stay Default, owned by Product, until then. Assignment Guidelines' "Key skills are named…" goes with it.
 - **(Step 4, Notion guidance pages)** Skill Mapping's workflow pointer to "Skill Mapping Guidance for IDs" was cut on 12/2.
 - **(LD-PIL pass, LD-PIL-18)** Whether Revision 5's long-reading trigger and Revision 3's 200-word Context cap extend to Pillars. Pathways-only until then.
-- **(Tell Samuel / Workbench)** LD-PIL-17 is dropped. Workbench still builds peer-review discussions from it (templates, a staggered-due-date script check, a Unit 14 ruling).
+- **(Tell Samuel / Workbench)** Dropped from the standards (12/2), so Workbench should stop citing them as LDS: LD-PIL-07A, 08, 13, 16, 17, 21, LD-PIL-09's exam-primary part, WB-PSET-SIZE, WB-EXAM-POOL, Appendix B. LD-PIL-17 is dropped. Workbench still builds peer-review discussions from it (templates, a staggered-due-date script check, a Unit 14 ruling).
 - **(Psyque pass)** How career milestones are built: universal docs placed by reference, never edited or copied, no due week, the same doc in 14W and 8W (LD-PIL-11's S27 update). Product's job; check whether Psyque enforces it.
 - **(Build Guides / Psyque pass)** Kate's "Configuring Honorlock for Exams" build guide; Practice Exam's "forthcoming" link points to it.
 - **(July template pass)** Kate's "fixed components at a glance (for F26 Pathways)": 1,000 points, act map, final-project stages and points, skills on rubric criteria.
 - **(Ask Kate)** "Need to update with updates Zak guidance" under §4 Grading & Rubrics in her doc: what it refers to.
 - **(Later)** Kate's idea: an AI-language standard or pattern.
+- **(Step 5)** A short principles page: LD-GEN-01 Online Skeptic, LD-GEN-02 Clarity > Relevance > Fun, LD-GEN-03 Every Action is Earned, LD-PIL-01 (Pillars student; Sequence test).
 - **(Step 5)** Rewrite the README.
 
 ## Housekeeping (for Claude)
