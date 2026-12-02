@@ -28,7 +28,7 @@
 | 1 | Port | ✅ Done 2026-11-30 | — |
 | 2 | Structure | ✅ Done 2026-12-01 | — |
 | 3 | Architecture | ✅ Done 2026-12-02 | — |
-| 4 | Cross-reference | In progress (branch `step-4-revision-spec`) | ~3–4 h |
+| 4 | Cross-reference | In progress (branch `step-4-pillars`, on top of `step-4-revision-spec`) | ~3–4 h |
 | 5 | Release | | ~1 h |
 
 ### 1. Port ✅
@@ -94,6 +94,9 @@ Go one source at a time. Each pass ends in new tagged checks, flags, or "no chan
   - Already covered, no change: Revisions 6, 7, 10. Unit overviews (Revision 1) dropped.
   - Five standards moved to Stable: Context Quality, External over Custom, Unit Activity Cap, Resource-Step Integration, Exemplars.
   - Resource Sufficiency's optional categories: Prerequisite refresher and Professional documentation stay; Cross-unit reference is cut.
+- **Kate's Pillars changes ✅ 2026-12-02.** Laura: "Kate's doc, which is the current source of truth for pillars." Review doc: [Step 4 cross-reference: Kate's Pillars changes](https://claude.ai/artifact/NcQt9vkMv8xCymWRvd1fgx). Rulings: `sources/rulings/2026-12-02-kate-pillars.md`; frozen source: `sources/kate-pillars/`.
+  - New standard Reading Guides; Turn In ↔ Steps check; Context Quality's Why, "real framing" line and no-summarizing check. Kate's "sentence connects…" line stays cut. Practice Exam unchanged.
+- **Next: the LD-PIL layer** (Laura: "a: Kate first, LD-PIL fills gaps"). Workbench's `standards/standards.md`: 22 LD-PIL standards, 3 LD-GEN principles, 4 Workbench rules, plus `dev/docs/pillars-port-conflicts.md`. One Catalog area at a time, as in step 3; each rule folds into a Catalog standard as `pillars`-tagged checks or becomes a new standard; Kate wins conflicts. This replaces source 1 above.
 
 ### 5. Release
 
@@ -134,6 +137,11 @@ Items that came up early and belong to a later step:
 - **(Step 4, data review)** Criterion-Level LO Mapping and Outcome Alignment on Rubric Criteria: are the outcome-mapping checks Required, and who owns them (Engineering or Ac Ops)? Default and marked "On hold" until then.
 - **⏰ Reminder for Laura:** import the new skills model, then revisit Skill Mapping with Rubrics. Its checks stay Default, owned by Product, until then. Assignment Guidelines' "Key skills are named…" goes with it.
 - **(Step 4, Notion guidance pages)** Skill Mapping's workflow pointer to "Skill Mapping Guidance for IDs" was cut on 12/2.
+- **(LD-PIL pass, LD-PIL-18)** Whether Revision 5's long-reading trigger and Revision 3's 200-word Context cap extend to Pillars. Pathways-only until then.
+- **(Build Guides / Psyque pass)** Kate's "Configuring Honorlock for Exams" build guide; Practice Exam's "forthcoming" link points to it.
+- **(July template pass)** Kate's "fixed components at a glance (for F26 Pathways)": 1,000 points, act map, final-project stages and points, skills on rubric criteria.
+- **(Ask Kate)** "Need to update with updates Zak guidance" under §4 Grading & Rubrics in her doc: what it refers to.
+- **(Later)** Kate's idea: an AI-language standard or pattern.
 - **(Step 5)** Rewrite the README.
 
 ## Housekeeping (for Claude)

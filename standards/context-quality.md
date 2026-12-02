@@ -24,16 +24,17 @@ notion_last_edited: '2026-07-09T21:29:57.717Z'
 
 ## Why
 
-Context is where the assignment connects to a professional scenario, the final project, and the student's life outside the course. It is the assignment's motivational layer.
+Context is the assignment's motivational layer: where the task connects to something the student recognizes as real and to where the course is headed. In Pathways that connection is a professional scenario, the final project and the student’s life outside the course. In Pillars it is the question, problem, or phenomenon the field cares about, and the course's arc toward its culminating assessment, whether that is a final project or a final exam. Either way, the Online Skeptic reads Context to decide whether the work is worth their time.
 
 ## What compliance looks like
 
 - **Default.** Context answers "what am I doing, and why does it matter?" It does not teach, instruct, or list requirements. {review}
 - **Default.** Under 200 words telling students what they’re doing this week and why (orient + providing context to the task ahead). {auto; review; pathways}
+- **Default.** Context does not summarize the assigned reading or preview the Steps. {review}
 
 ## Recommended
 
-- A scenario or professional framing is present (the assignment simulates a real-world situation; it's not framed as a generic academic exercise).
+- A real framing is present. Pathways: a professional scenario the assignment simulates. Pillars: a real-world, disciplinary, or intellectual stake appropriate to the field. In neither product is the task framed as a generic academic exercise.
 - A student can answer "Why does this matter to me?" after reading Context alone.
 
 ## See also

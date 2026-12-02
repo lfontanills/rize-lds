@@ -89,7 +89,8 @@ for f, fm in stds:
     owners = fm.get("owner") if isinstance(fm.get("owner"), list) else [fm.get("owner")]
     if not all(o in OWNERS for o in owners):
         errors.append(f"{f.name}: converted standard needs an owner from owners.yaml")
-    src = norm((ROOT / "sources/notion" / f.name).read_text()) + " " + norm(RULINGS)
+    nsrc = ROOT / "sources/notion" / f.name  # standards born after the port (not in Notion) check against rulings only
+    src = (norm(nsrc.read_text()) if nsrc.exists() else "") + " " + norm(RULINGS)
     for kind in ("checks", "context", "recommended"):
         for x in parsed[kind]:
             if kind == "checks" and not x["method"]:

@@ -101,7 +101,7 @@ What applies to the thing you're building. A standard that governs more than one
 | [Activity Naming](../standards/activity-naming.md) | §6 | Stable | Pathways, Pillars |
 | [Right-Sized Rubric](../standards/right-sized-rubric.md) | §4 | Stable | Pathways, Pillars |
 
-## Resource (9)
+## Resource (10)
 
 *Resource pages and linked resources*
 
@@ -110,6 +110,7 @@ What applies to the thing you're building. A standard that governs more than one
 | [Cross-Unit Resource Reuse](../standards/cross-unit-resource-reuse.md) | §3 | Stable | Pathways, Pillars |
 | [Exemplars](../standards/exemplars.md) | §3 | Stable | Pathways |
 | [External over Custom](../standards/external-over-custom.md) | §3 | Stable | Pathways, Pillars |
+| [Reading Guides](../standards/reading-guides.md) | §3 | Interim | Pillars |
 | [Resource Naming](../standards/resource-naming.md) | §6 | Stable | Pathways, Pillars |
 | [Resource Page Consistency](../standards/resource-page-consistency.md) | §3 | Stable | Pathways, Pillars |
 | [Resource-Step Integration](../standards/resource-step-integration.md) | §3 | Stable | Pathways, Pillars |
