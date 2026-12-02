@@ -146,13 +146,6 @@
           "method": "auto",
           "tags": [],
           "notes": []
-        },
-        {
-          "level": "default",
-          "text": "Key skills are named in the assignment so students can articulate what they're practicing.",
-          "method": "review",
-          "tags": [],
-          "notes": []
         }
       ],
       "context": [
@@ -187,6 +180,12 @@
         },
         {
           "text": "The assignment simulates a real professional task; the deliverable is something a student could plausibly produce on the job.",
+          "method": null,
+          "tags": [],
+          "group": "**Utility**"
+        },
+        {
+          "text": "Key skills are named in the assignment so students can articulate what they're practicing.",
           "method": null,
           "tags": [],
           "group": "**Utility**"
@@ -482,20 +481,19 @@
         },
         {
           "level": "default",
-          "text": "The prompt gives students clear requirements for what goes in their posts",
-          "method": "review",
-          "tags": [],
-          "notes": []
-        },
-        {
-          "level": "default",
           "text": "Discussions list any resources students should review before posting",
           "method": "auto",
           "tags": [],
           "notes": []
         }
       ],
-      "context": [],
+      "context": [
+        {
+          "text": "The prompt gives students clear requirements for what goes in their posts. See Turn In Quality.",
+          "method": null,
+          "tags": []
+        }
+      ],
       "recommended": [
         {
           "text": "…whether questions are for general consideration or need to be answered in order.",
@@ -2282,8 +2280,8 @@
         },
         {
           "level": "default",
-          "text": "Discussions: Turn In specifies the initial post length and whether responses are required (and how many, if so).",
-          "method": "auto+review",
+          "text": "Discussions: Turn In specifies the initial post length",
+          "method": "auto",
           "tags": [],
           "notes": []
         },
@@ -2300,6 +2298,11 @@
       "context": [
         {
           "text": "One primary deliverable per assignment (see One Primary Deliverable).",
+          "method": null,
+          "tags": []
+        },
+        {
+          "text": "…whether responses are required (and how many, if so). See Discussion Responses.",
           "method": null,
           "tags": []
         }

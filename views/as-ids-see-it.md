@@ -267,7 +267,6 @@
 
 - Grading criteria are observable in the deliverable — what the rubric assesses is visible in what students produce.
 - The assignment maps to at least 1 CLO via the rubric (See §4) ⚙
-- Key skills are named in the assignment so students can articulate what they're practicing.
 
 > Deliverables are clearly defined (format, length, citations if required) and listed in Turn In. See Turn In Quality.
 
@@ -286,6 +285,7 @@
 
 - students can see how this assignment connects to the rest of the course and to professional work.
 - The assignment simulates a real professional task; the deliverable is something a student could plausibly produce on the job.
+- Key skills are named in the assignment so students can articulate what they're practicing.
 - The assignment references skills from prior units (calls back) or signals what later units will build on (calls forward), when that scaffolding is real.
 
 **Fun**
@@ -415,11 +415,13 @@
 **Default**: do this unless you have a good reason; deviations go through Learning & AI.
 
 - Every deliverable is listed by name, with format (document, slide deck, video, link) and length or count where applicable (word count, page count, slide count, time). ⚙ + review
-- Discussions: Turn In specifies the initial post length and whether responses are required (and how many, if so). ⚙ + review
+- Discussions: Turn In specifies the initial post length ⚙
 - No restatement of Steps.
   - If a Step says "compare three frameworks," Turn In says "1 comparison document, 2–3 pages" — not "three frameworks compared.”
 
 > One primary deliverable per assignment (see One Primary Deliverable).
+
+> …whether responses are required (and how many, if so). See Discussion Responses.
 
 
 # Discussion
@@ -434,8 +436,9 @@
 - The prompt fits exactly one of: Personal Share, Subjective Debate, or Invitation for Feedback on Creative Work.
 - Comprehension checks, vague reflections, and unstructured peer review prompts ("share your work and comment") are not used.
   - These belong as quizzes, assignments, or structured peer-review touchpoints.
-- The prompt gives students clear requirements for what goes in their posts
 - Discussions list any resources students should review before posting ⚙
+
+> The prompt gives students clear requirements for what goes in their posts. See Turn In Quality.
 
 **Recommended**: good practice, not checked.
 

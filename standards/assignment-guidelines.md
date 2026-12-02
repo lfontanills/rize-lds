@@ -28,7 +28,6 @@ An engaging assignment is worthless if students can't tell what to do; a clear a
 
 - **Default.** Grading criteria are observable in the deliverable — what the rubric assesses is visible in what students produce. {review}
 - **Default.** The assignment maps to at least 1 CLO via the rubric (See §4) {auto}
-- **Default.** Key skills are named in the assignment so students can articulate what they're practicing. {review}
 
 Deliverables are clearly defined (format, length, citations if required) and listed in Turn In. See Turn In Quality.
 
@@ -45,6 +44,7 @@ Steps and rubric align — see §4 No Surprises.
 
 - students can see how this assignment connects to the rest of the course and to professional work.
 - The assignment simulates a real professional task; the deliverable is something a student could plausibly produce on the job.
+- Key skills are named in the assignment so students can articulate what they're practicing.
 - The assignment references skills from prior units (calls back) or signals what later units will build on (calls forward), when that scaffolding is real.
 
 **Fun**
