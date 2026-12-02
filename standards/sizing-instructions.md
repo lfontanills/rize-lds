@@ -1,14 +1,12 @@
 ---
 title: Sizing Instructions
 section: §6 Formatting & Style
-subsection: []
 owner: learning-and-ai
 status: Interim
 classification: Design Standard
 applies_to:
 - Pathways
 - Pillars
-cross_cuts: []
 applies_to_objects:
 - assignment
 - discussion
@@ -31,10 +29,6 @@ A floor tells students where done begins, but not where it ends. Open-ended sizi
 ## What compliance looks like
 
 - **Default.** Every word, sentence, paragraph, or item count in student copy has both a lower and an upper bound. "At least N," "a minimum of," and "N or more" do not appear in student-facing sizing language. {auto}
-
-## Cross-cuts
-
-- None
 
 ## See also
 

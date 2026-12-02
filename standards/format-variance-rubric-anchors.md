@@ -1,14 +1,12 @@
 ---
 title: Format-Variance Rubric Anchors
 section: §4 Grading & Rubrics
-subsection: []
 owner: learning-and-ai
 status: Stable
 classification: Design Standard
 applies_to:
 - Pathways
 - Pillars
-cross_cuts: []
 applies_to_objects:
 - rubric
 pipeline_links: []
@@ -32,10 +30,6 @@ The criterion "Strong visual communication" means different things on a slide de
 ## Recommended
 
 - A student choosing format A and a student choosing format B can each identify what "Meets Standard" looks like for their specific submission.
-
-## Cross-cuts
-
-- None
 
 ## See also
 

@@ -1,13 +1,11 @@
 ---
 title: Activity Mix
 section: §1 Course Architecture
-subsection: []
 owner: learning-and-ai
 status: Stable
 classification: Design Standard
 applies_to:
 - Pathways
-cross_cuts: []
 applies_to_objects:
 - course-plan
 pipeline_links: []
@@ -32,10 +30,6 @@ Different activity types do different jobs. Assignments assess skill application
 If discussions are included, each discussion prompt calls for genuine engagement — opinion, perspective, peer feedback. See Discussion Guidelines.
 
 If quizzes are included, each quiz has a clear formative or knowledge-check purpose. Quizzes are fully optional — a course can run with no quizzes at all. See Quiz Policies.
-
-## Cross-cuts
-
-- None
 
 ## See also
 

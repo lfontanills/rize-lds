@@ -1,18 +1,12 @@
 ---
 title: Three-Heading Structure
 section: §2 Activities & Assessments
-subsection:
-- Assignments
-- Discussions
 owner: learning-and-ai
 status: Stable
 classification: Design Standard
 applies_to:
 - Pathways
 - Pillars
-cross_cuts:
-- Formatting & Style
-- Accessibility
 applies_to_objects:
 - assignment
 - discussion
@@ -34,11 +28,6 @@ notion_last_edited: '2026-07-09T21:30:58.594Z'
 - **Default.** All three sections appear in every assignment and every discussion, in the order above. {auto}
 
 Turn In, Context, and Steps each hold only the content their own standard specifies — see Turn In Quality, Context Quality, Steps Quality.
-
-## Cross-cuts
-
-- Formatting & Style
-- Accessibility
 
 ## See also
 

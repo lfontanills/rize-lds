@@ -1,15 +1,12 @@
 ---
 title: Exam Use
 section: §2 Activities & Assessments
-subsection:
-- Quizzes & Exams
 owner: learning-and-ai
 status: Interim
 classification: Design Standard
 applies_to:
 - Pathways
 - Pillars
-cross_cuts: []
 applies_to_objects:
 - quiz
 - exam

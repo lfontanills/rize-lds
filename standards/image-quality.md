@@ -1,7 +1,6 @@
 ---
 title: Image Quality
 section: §5 Accessibility
-subsection: []
 owner: engineering
 status: Stable
 classification: Platform Requirement
@@ -9,7 +8,6 @@ applies_to:
 - Pathways
 - Pillars
 - MBA
-cross_cuts: []
 applies_to_objects:
 - every-page
 pipeline_links: []
@@ -33,10 +31,6 @@ Images that render too small at standard zoom levels are inaccessible to student
 ## Recommended
 
 - Images embedded at sizes much larger than necessary (a 4000-pixel image rendered at 600 pixels) waste bandwidth without accessibility benefit. Size to the rendering context.
-
-## Cross-cuts
-
-- None
 
 ## See also
 

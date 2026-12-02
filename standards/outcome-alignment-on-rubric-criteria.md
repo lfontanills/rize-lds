@@ -1,14 +1,12 @@
 ---
 title: Outcome Alignment on Rubric Criteria
 section: §4 Grading & Rubrics
-subsection: []
 owner: engineering
 status: Under Evaluation
 classification: Platform Requirement
 applies_to:
 - Pathways
 - Pillars
-cross_cuts: []
 applies_to_objects:
 - rubric
 pipeline_links:
@@ -33,10 +31,6 @@ The artifact that does the assessing is where the alignment record needs to live
 - **Default.** **Project courses:** every PLO and every CLO the activity assesses appears on at least one rubric criterion. {auto}
 - **Default.** **Cert-exam-prep courses:** every KLO the assessment covers appears on at least one question. Outcomes are not recorded at the activity level. {auto}
 - **Default.** If an outcome doesn't fit cleanly into a criterion (portfolio) or a question (cert-prep), the rubric or question set is revised — the outcome is not orphaned at the activity level. {review}
-
-## Cross-cuts
-
-- None
 
 ## See also
 

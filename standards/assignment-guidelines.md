@@ -1,14 +1,11 @@
 ---
 title: Assignment Guidelines
 section: §2 Activities & Assessments
-subsection:
-- Assignments
 owner: learning-and-ai
 status: Stable
 classification: Design Standard
 applies_to:
 - Pathways
-cross_cuts: []
 applies_to_objects:
 - assignment
 pipeline_links: []
@@ -53,10 +50,6 @@ Steps and rubric align — see §4 No Surprises.
 - The assignment opens space for student choice — topic, audience, format, or scenario.
 - The work touches something real: a place the student knows, a person they can interview, a community problem, a tool they'll actually use.
 - The format varies meaningfully across the course (text, video, design, code, presentation). Not every assignment needs to be a written document.
-
-## Cross-cuts
-
-- None
 
 ## See also
 

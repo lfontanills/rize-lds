@@ -1,15 +1,12 @@
 ---
 title: External over Custom
 section: §3 Resources
-subsection:
-- Resource Selection
 owner: learning-and-ai
 status: Under Evaluation
 classification: Design Standard
 applies_to:
 - Pathways
 - Pillars
-cross_cuts: []
 applies_to_objects:
 - resource
 pipeline_links:
@@ -36,10 +33,6 @@ Quality external sources are often better than ID-authored equivalents, and ID t
 
 - Before authoring a new resource, the ID searched for quality external sources (textbooks, professional sites, .edu / .gov).
 - Candidate resources were evaluated against clarity, relevance, reputability, and density — in that order.
-
-## Cross-cuts
-
-- None
 
 ## See also
 

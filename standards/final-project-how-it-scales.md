@@ -1,13 +1,11 @@
 ---
 title: 'Final Project: How It Scales'
 section: §1 Course Architecture
-subsection: []
 owner: learning-and-ai
 status: Stable
 classification: Design Standard
 applies_to:
 - Pathways
-cross_cuts: []
 applies_to_objects:
 - course-plan
 pipeline_links: []
@@ -59,10 +57,6 @@ A 100-level student following a guided template and a 400-level student deployin
 - carry no scaffolding beyond scope discipline: conservative and stretch versions defined up front, the MVP as the last pivot point. Structure comes from professional project management, not from the course. {400}
 - be reverse-engineered from employment — scoped from the student's target roles and real job postings, demonstrating the competencies those employers ask for, integrating skills from across the program. {400}
 - generate employer-facing proof: a multi-component portfolio piece the student uses in actual applications — "I can do this job; here's the project that proves it." {400}
-
-## Cross-cuts
-
-- None
 
 ## See also
 

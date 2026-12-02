@@ -1,14 +1,13 @@
 ---
 title: 'Final Project: What It Is'
 section: §1 Course Architecture
-subsection: []
 owner: learning-and-ai
 status: Stable
 classification: Design Standard
 applies_to:
 - Pathways
-cross_cuts:
-- AI-Aware Design
+themes:
+- ai-aware
 applies_to_objects:
 - course-plan
 pipeline_links: []
@@ -37,10 +36,6 @@ Final-project outputs that depend on the individual student's research, choices,
 ## Recommended
 
 - …portfolio-worthy deliverable.
-
-## Cross-cuts
-
-- AI-Aware Design
 
 ## See also
 

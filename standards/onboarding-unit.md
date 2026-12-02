@@ -1,14 +1,11 @@
 ---
 title: Onboarding Unit
 section: §1 Course Architecture
-subsection: []
 owner: academic-operations
 status: Stable
 classification: Platform Requirement
 applies_to:
 - Pathways
-cross_cuts:
-- Cross-Team
 applies_to_objects:
 - unit
 pipeline_links: []
@@ -30,10 +27,6 @@ Students arrive at Rize from many different institutional contexts and bring dif
 
 - **Required.** Onboarding activities are present and accounted for. Refer to Academic Operations' current guidance. {review}
 - **Required.** Onboarding items total 50 points. {auto}
-
-## Cross-cuts
-
-- Cross-Team (Academic Operations)
 
 ## See also
 

@@ -1,13 +1,11 @@
 ---
 title: Total Points
 section: §1 Course Architecture
-subsection: []
 owner: engineering
 status: Stable
 classification: Platform Requirement
 applies_to:
 - Pathways
-cross_cuts: []
 applies_to_objects:
 - course-plan
 pipeline_links: []
@@ -27,10 +25,6 @@ Every course uses a fixed 1000-point scale, so each activity's weight reads dire
 
 - **Required.** The sum of all graded items in the course equals 1000. {auto}
 - **Required.** Extra credit does not count toward the 1000-point total {auto}
-
-## Cross-cuts
-
-- None
 
 ## See also
 

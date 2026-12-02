@@ -1,14 +1,12 @@
 ---
 title: Performance Level Descriptors
 section: §4 Grading & Rubrics
-subsection: []
 owner: learning-and-ai
 status: Stable
 classification: Design Standard
 applies_to:
 - Pathways
 - Pillars
-cross_cuts: []
 applies_to_objects:
 - rubric
 pipeline_links: []
@@ -36,10 +34,6 @@ notion_last_edited: '2026-07-09T22:02:05.603Z'
 ## Recommended
 
 - Descriptors are written for students, not just for instructors. A student should be able to read the rubric and identify which level their draft is currently at.
-
-## Cross-cuts
-
-- None
 
 ## See also
 

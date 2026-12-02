@@ -1,17 +1,12 @@
 ---
 title: Resource Page Consistency
 section: §3 Resources
-subsection:
-- Resource Construction
 owner: learning-and-ai
 status: Stable
 classification: Design Standard
 applies_to:
 - Pathways
 - Pillars
-cross_cuts:
-- Accessibility
-- Formatting & Style
 applies_to_objects:
 - resource
 pipeline_links: []
@@ -31,11 +26,6 @@ The Online Skeptic shouldn't have to re-learn how to read a resource page at eve
 
 - **Default.** Across the course, custom (Rize-authored) resource pages follow similar sectioning conventions (which headings appear, in what order, with what kinds of content under each). {review}
 - **Default.** Similar content types use similar formatting — if one resource uses a "Key Takeaways" callout, other similar resources in the same course do too. {review}
-
-## Cross-cuts
-
-- Accessibility
-- Formatting & Style
 
 ## See also
 

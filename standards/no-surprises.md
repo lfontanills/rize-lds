@@ -1,14 +1,12 @@
 ---
 title: No Surprises
 section: §4 Grading & Rubrics
-subsection: []
 owner: learning-and-ai
 status: Stable
 classification: Design Standard
 applies_to:
 - Pathways
 - Pillars
-cross_cuts: []
 applies_to_objects:
 - assignment
 - rubric
@@ -33,10 +31,6 @@ Students should only be assessed on work the activity told them they'd be assess
 - **Default.** For every rubric criterion, a reviewer can point at the specific Step (or Steps) that direct students to produce the thing the criterion assesses. {review}
 
 For every learning outcome listed on the activity, a reviewer can point at the specific rubric criterion (or criteria) that assesses it. See Outcome Alignment on Rubric Criteria.
-
-## Cross-cuts
-
-- None
 
 ## See also
 

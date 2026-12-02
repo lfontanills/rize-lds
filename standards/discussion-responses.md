@@ -1,15 +1,12 @@
 ---
 title: Discussion Responses
 section: §2 Activities & Assessments
-subsection:
-- Discussions
 owner: learning-and-ai
 status: Stable
 classification: Design Standard
 applies_to:
 - Pathways
 - Pillars
-cross_cuts: []
 applies_to_objects:
 - discussion
 pipeline_links: []
@@ -30,10 +27,6 @@ Required peer responses produce superficial engagement — students post the min
 - **Default.** Turn In states explicitly whether responses are required, optional, or not expected. {review}
 - **Default.** If responses are required, the rationale is a peer-review use case (or documented exception). {review}
 - **Default.** Response prompts are specific to the discussion's purpose, not generic ("respond to two peers" alone is not a prompt). {review}
-
-## Cross-cuts
-
-- None
 
 ## See also
 

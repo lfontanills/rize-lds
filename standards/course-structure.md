@@ -1,15 +1,12 @@
 ---
 title: Course Structure
 section: §1 Course Architecture
-subsection: []
 owner: engineering
 status: Stable
 classification: Platform Requirement
 applies_to:
 - Pathways
 - Pillars
-cross_cuts:
-- Formatting & Style
 applies_to_objects:
 - course-plan
 pipeline_links:
@@ -29,10 +26,6 @@ Fourteen units is the structural primitive that lets the same course run across 
 ## What compliance looks like
 
 - **Required.** The course plan contains exactly 14 units. A unit is a self-contained module of instruction, practice, and assessment, scoped to roughly one week of student work in a standard 14-week semester. {auto}
-
-## Cross-cuts
-
-- Formatting & Style — “Unit not Week” naming
 
 ## See also
 

@@ -1,16 +1,14 @@
 ---
 title: Discussion Guidelines
 section: §2 Activities & Assessments
-subsection:
-- Discussions
 owner: learning-and-ai
 status: Stable
 classification: Design Standard
 applies_to:
 - Pathways
 - Pillars
-cross_cuts:
-- AI-Aware Design
+themes:
+- ai-aware
 applies_to_objects:
 - discussion
 pipeline_links: []
@@ -42,10 +40,6 @@ The prompt gives students clear requirements for what goes in their posts. See T
 
 - …whether questions are for general consideration or need to be answered in order.
 - …the resources approach the topic from multiple perspectives where appropriate.
-
-## Cross-cuts
-
-- AI-Aware Design
 
 ## See also
 

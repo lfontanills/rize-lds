@@ -1,14 +1,11 @@
 ---
 title: Final Project Milestones and Feedback Cadence
 section: §1 Course Architecture
-subsection: []
 owner: learning-and-ai
 status: Stable
 classification: Design Standard
 applies_to:
 - Pathways
-cross_cuts:
-- Cross-Team
 applies_to_objects:
 - course-plan
 pipeline_links: []
@@ -33,10 +30,6 @@ The underlying intent is about a week of calendar time between a draft and the n
 - **Default.** In 8-week deployments, consecutive feedback-incorporating stages (especially draft → final) land in different calendar weeks. One unit of spacing alone does not satisfy this. {auto; 8w}
 - **Default.** Each stage after the first explicitly requires students to incorporate prior instructor feedback. This is stated in the assignment instructions. {review}
 - **Default.** The final-project draft is worth fewer points than the final submission. {auto}
-
-## Cross-cuts
-
-- Cross-Team (Academic Operations)
 
 ## See also
 

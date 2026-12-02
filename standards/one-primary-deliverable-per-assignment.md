@@ -1,16 +1,12 @@
 ---
 title: One Primary Deliverable Per Assignment
 section: §2 Activities & Assessments
-subsection:
-- Assignments
-- Discussions
 owner: learning-and-ai
 status: Under Evaluation
 classification: Design Standard
 applies_to:
 - Pathways
 - Pillars
-cross_cuts: []
 applies_to_objects:
 - assignment
 - discussion
@@ -33,10 +29,6 @@ notion_last_edited: '2026-07-09T21:30:19.028Z'
 - **Default.** Turn In names a single primary deliverable. {review}
 - **Default.** If the assignment produces supporting artifacts (a research log, an outline, evidence files), those are listed as Steps, not as separate Turn Ins. {review}
 - **Default.** If the assignment genuinely requires multiple equally-weighted deliverables, it is split into separate assignments with separate Turn Ins and rubrics. {review}
-
-## Cross-cuts
-
-- None
 
 ## See also
 

@@ -1,14 +1,12 @@
 ---
 title: Rubric Criteria
 section: §4 Grading & Rubrics
-subsection: []
 owner: learning-and-ai
 status: Under Evaluation
 classification: Design Standard
 applies_to:
 - Pathways
 - Pillars
-cross_cuts: []
 applies_to_objects:
 - rubric
 pipeline_links: []
@@ -32,10 +30,6 @@ A rubric's job is to break the assignment into the distinct things it's actually
 ## Recommended
 
 - We don’t prescribe a count, but in practice final project drafts and submissions tend to use up to five criteria, and most other assignments use fewer.
-
-## Cross-cuts
-
-- None
 
 ## See also
 

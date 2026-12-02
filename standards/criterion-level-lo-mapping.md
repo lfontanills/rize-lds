@@ -1,14 +1,12 @@
 ---
 title: Criterion-Level LO Mapping
 section: §4 Grading & Rubrics
-subsection: []
 owner: engineering
 status: Under Evaluation
 classification: Platform Requirement
 applies_to:
 - Pathways
 - Pillars
-cross_cuts: []
 applies_to_objects:
 - rubric
 pipeline_links:
@@ -29,10 +27,6 @@ Criterion-level mapping makes the assessment architecture legible. Students can 
 
 - **Default.** Each rubric criterion lists the specific outcome(s) it assesses. {auto}
 - **Default.** Outcomes appear on the criteria where they are genuinely being measured — not propagated to every criterion as a precaution. A reviewer can read a single criterion and identify which outcome(s) are being assessed there. {review}
-
-## Cross-cuts
-
-- None
 
 ## See also
 

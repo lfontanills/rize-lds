@@ -5,14 +5,12 @@
       "id": "activity-mix",
       "title": "Activity Mix",
       "section": "§1 Course Architecture",
-      "subsection": [],
       "owner": "learning-and-ai",
       "status": "Stable",
       "classification": "Design Standard",
       "applies_to": [
         "Pathways"
       ],
-      "cross_cuts": [],
       "applies_to_objects": [
         "course-plan"
       ],
@@ -61,7 +59,6 @@
       "id": "activity-naming",
       "title": "Activity Naming",
       "section": "§6 Formatting & Style",
-      "subsection": [],
       "owner": "learning-and-ai",
       "status": "Stable",
       "classification": "Design Standard",
@@ -69,7 +66,6 @@
         "Pathways",
         "Pillars"
       ],
-      "cross_cuts": [],
       "applies_to_objects": [
         "assignment",
         "discussion",
@@ -110,16 +106,12 @@
       "id": "assignment-guidelines",
       "title": "Assignment Guidelines",
       "section": "§2 Activities & Assessments",
-      "subsection": [
-        "Assignments"
-      ],
       "owner": "learning-and-ai",
       "status": "Stable",
       "classification": "Design Standard",
       "applies_to": [
         "Pathways"
       ],
-      "cross_cuts": [],
       "applies_to_objects": [
         "assignment"
       ],
@@ -221,9 +213,6 @@
       "id": "assignment-submission-limits",
       "title": "Assignment Submission Limits",
       "section": "§2 Activities & Assessments",
-      "subsection": [
-        "Assignments"
-      ],
       "owner": "engineering",
       "status": "Stable",
       "classification": "Platform Requirement",
@@ -231,7 +220,6 @@
         "Pathways",
         "Pillars"
       ],
-      "cross_cuts": [],
       "applies_to_objects": [
         "assignment"
       ],
@@ -255,14 +243,12 @@
       "id": "backwards-design",
       "title": "Backwards Design",
       "section": "§1 Course Architecture",
-      "subsection": [],
       "owner": "learning-and-ai",
       "status": "Stable",
       "classification": "Design Standard",
       "applies_to": [
         "Pathways"
       ],
-      "cross_cuts": [],
       "applies_to_objects": [
         "course-plan"
       ],
@@ -300,19 +286,12 @@
       "id": "context-quality",
       "title": "Context Quality",
       "section": "§2 Activities & Assessments",
-      "subsection": [
-        "Assignments",
-        "Discussions"
-      ],
       "owner": "learning-and-ai",
       "status": "Under Evaluation",
       "classification": "Design Standard",
       "applies_to": [
         "Pathways",
         "Pillars"
-      ],
-      "cross_cuts": [
-        "Formatting & Style"
       ],
       "applies_to_objects": [
         "assignment",
@@ -355,16 +334,12 @@
       "id": "course-structure",
       "title": "Course Structure",
       "section": "§1 Course Architecture",
-      "subsection": [],
       "owner": "engineering",
       "status": "Stable",
       "classification": "Platform Requirement",
       "applies_to": [
         "Pathways",
         "Pillars"
-      ],
-      "cross_cuts": [
-        "Formatting & Style"
       ],
       "applies_to_objects": [
         "course-plan"
@@ -391,7 +366,6 @@
       "id": "criterion-level-lo-mapping",
       "title": "Criterion-Level LO Mapping",
       "section": "§4 Grading & Rubrics",
-      "subsection": [],
       "owner": "engineering",
       "status": "Under Evaluation",
       "classification": "Platform Requirement",
@@ -399,7 +373,6 @@
         "Pathways",
         "Pillars"
       ],
-      "cross_cuts": [],
       "applies_to_objects": [
         "rubric"
       ],
@@ -432,9 +405,6 @@
       "id": "cross-unit-resource-reuse",
       "title": "Cross-Unit Resource Reuse",
       "section": "§3 Resources",
-      "subsection": [
-        "Resource Construction"
-      ],
       "owner": "learning-and-ai",
       "status": "Stable",
       "classification": "Design Standard",
@@ -442,7 +412,6 @@
         "Pathways",
         "Pillars"
       ],
-      "cross_cuts": [],
       "applies_to_objects": [
         "resource"
       ],
@@ -473,9 +442,6 @@
       "id": "discussion-guidelines",
       "title": "Discussion Guidelines",
       "section": "§2 Activities & Assessments",
-      "subsection": [
-        "Discussions"
-      ],
       "owner": "learning-and-ai",
       "status": "Stable",
       "classification": "Design Standard",
@@ -483,8 +449,8 @@
         "Pathways",
         "Pillars"
       ],
-      "cross_cuts": [
-        "AI-Aware Design"
+      "themes": [
+        "ai-aware"
       ],
       "applies_to_objects": [
         "discussion"
@@ -542,9 +508,6 @@
       "id": "discussion-responses",
       "title": "Discussion Responses",
       "section": "§2 Activities & Assessments",
-      "subsection": [
-        "Discussions"
-      ],
       "owner": "learning-and-ai",
       "status": "Stable",
       "classification": "Design Standard",
@@ -552,7 +515,6 @@
         "Pathways",
         "Pillars"
       ],
-      "cross_cuts": [],
       "applies_to_objects": [
         "discussion"
       ],
@@ -590,7 +552,6 @@
       "id": "emphasis-as-semantic",
       "title": "Emphasis as Semantic",
       "section": "§5 Accessibility",
-      "subsection": [],
       "owner": "academic-operations",
       "status": "Stable",
       "classification": "Compliance Requirement",
@@ -599,7 +560,6 @@
         "Pillars",
         "MBA"
       ],
-      "cross_cuts": [],
       "applies_to_objects": [
         "every-page"
       ],
@@ -643,16 +603,12 @@
       "id": "emphasis-discipline",
       "title": "Emphasis Discipline",
       "section": "§6 Formatting & Style",
-      "subsection": [],
       "owner": "learning-and-ai",
       "status": "Stable",
       "classification": "Design Standard",
       "applies_to": [
         "Pathways",
         "Pillars"
-      ],
-      "cross_cuts": [
-        "Accessibility"
       ],
       "applies_to_objects": [
         "every-page"
@@ -697,9 +653,6 @@
       "id": "exam-use",
       "title": "Exam Use",
       "section": "§2 Activities & Assessments",
-      "subsection": [
-        "Quizzes & Exams"
-      ],
       "owner": "learning-and-ai",
       "status": "Interim",
       "classification": "Design Standard",
@@ -707,7 +660,6 @@
         "Pathways",
         "Pillars"
       ],
-      "cross_cuts": [],
       "applies_to_objects": [
         "quiz",
         "exam"
@@ -749,16 +701,12 @@
       "id": "exemplars",
       "title": "Exemplars",
       "section": "§3 Resources",
-      "subsection": [
-        "Specialized Resources"
-      ],
       "owner": "learning-and-ai",
       "status": "Under Evaluation",
       "classification": "Design Standard",
       "applies_to": [
         "Pathways"
       ],
-      "cross_cuts": [],
       "applies_to_objects": [
         "resource"
       ],
@@ -818,9 +766,6 @@
       "id": "external-over-custom",
       "title": "External over Custom",
       "section": "§3 Resources",
-      "subsection": [
-        "Resource Selection"
-      ],
       "owner": "learning-and-ai",
       "status": "Under Evaluation",
       "classification": "Design Standard",
@@ -828,7 +773,6 @@
         "Pathways",
         "Pillars"
       ],
-      "cross_cuts": [],
       "applies_to_objects": [
         "resource"
       ],
@@ -875,14 +819,12 @@
       "id": "final-project-how-it-scales",
       "title": "Final Project: How It Scales",
       "section": "§1 Course Architecture",
-      "subsection": [],
       "owner": "learning-and-ai",
       "status": "Stable",
       "classification": "Design Standard",
       "applies_to": [
         "Pathways"
       ],
-      "cross_cuts": [],
       "applies_to_objects": [
         "course-plan"
       ],
@@ -1009,15 +951,11 @@
       "id": "final-project-milestones-and-feedback-cadence",
       "title": "Final Project Milestones and Feedback Cadence",
       "section": "§1 Course Architecture",
-      "subsection": [],
       "owner": "learning-and-ai",
       "status": "Stable",
       "classification": "Design Standard",
       "applies_to": [
         "Pathways"
-      ],
-      "cross_cuts": [
-        "Cross-Team"
       ],
       "applies_to_objects": [
         "course-plan"
@@ -1072,15 +1010,14 @@
       "id": "final-project-what-it-is",
       "title": "Final Project: What It Is",
       "section": "§1 Course Architecture",
-      "subsection": [],
       "owner": "learning-and-ai",
       "status": "Stable",
       "classification": "Design Standard",
       "applies_to": [
         "Pathways"
       ],
-      "cross_cuts": [
-        "AI-Aware Design"
+      "themes": [
+        "ai-aware"
       ],
       "applies_to_objects": [
         "course-plan"
@@ -1140,7 +1077,6 @@
       "id": "format-variance-rubric-anchors",
       "title": "Format-Variance Rubric Anchors",
       "section": "§4 Grading & Rubrics",
-      "subsection": [],
       "owner": "learning-and-ai",
       "status": "Stable",
       "classification": "Design Standard",
@@ -1148,7 +1084,6 @@
         "Pathways",
         "Pillars"
       ],
-      "cross_cuts": [],
       "applies_to_objects": [
         "rubric"
       ],
@@ -1186,7 +1121,6 @@
       "id": "heading-hierarchy",
       "title": "Heading Hierarchy",
       "section": "§5 Accessibility",
-      "subsection": [],
       "owner": "academic-operations",
       "status": "Stable",
       "classification": "Compliance Requirement",
@@ -1195,7 +1129,6 @@
         "Pillars",
         "MBA"
       ],
-      "cross_cuts": [],
       "applies_to_objects": [
         "every-page"
       ],
@@ -1226,7 +1159,6 @@
       "id": "hyperlink-text",
       "title": "Hyperlink Text",
       "section": "§5 Accessibility",
-      "subsection": [],
       "owner": "academic-operations",
       "status": "Stable",
       "classification": "Compliance Requirement",
@@ -1235,7 +1167,6 @@
         "Pillars",
         "MBA"
       ],
-      "cross_cuts": [],
       "applies_to_objects": [
         "every-page"
       ],
@@ -1266,7 +1197,6 @@
       "id": "image-alt-text",
       "title": "Image Alt Text",
       "section": "§5 Accessibility",
-      "subsection": [],
       "owner": "academic-operations",
       "status": "Stable",
       "classification": "Compliance Requirement",
@@ -1275,7 +1205,6 @@
         "Pillars",
         "MBA"
       ],
-      "cross_cuts": [],
       "applies_to_objects": [
         "every-page"
       ],
@@ -1327,7 +1256,6 @@
       "id": "image-quality",
       "title": "Image Quality",
       "section": "§5 Accessibility",
-      "subsection": [],
       "owner": "engineering",
       "status": "Stable",
       "classification": "Platform Requirement",
@@ -1336,7 +1264,6 @@
         "Pillars",
         "MBA"
       ],
-      "cross_cuts": [],
       "applies_to_objects": [
         "every-page"
       ],
@@ -1374,7 +1301,6 @@
       "id": "learning-outcome-assessment-frequency",
       "title": "Learning Outcome Assessment Frequency",
       "section": "§1 Course Architecture",
-      "subsection": [],
       "owner": "academic-operations",
       "status": "Stable",
       "classification": "Compliance Requirement",
@@ -1382,7 +1308,6 @@
         "Pathways",
         "Pillars"
       ],
-      "cross_cuts": [],
       "applies_to_objects": [
         "course-plan",
         "rubric"
@@ -1414,7 +1339,6 @@
       "id": "lists",
       "title": "Lists",
       "section": "§5 Accessibility",
-      "subsection": [],
       "owner": "academic-operations",
       "status": "Stable",
       "classification": "Compliance Requirement",
@@ -1423,7 +1347,6 @@
         "Pillars",
         "MBA"
       ],
-      "cross_cuts": [],
       "applies_to_objects": [
         "every-page"
       ],
@@ -1454,9 +1377,6 @@
       "id": "no-group-work",
       "title": "No Group Work",
       "section": "§2 Activities & Assessments",
-      "subsection": [
-        "Assignments"
-      ],
       "owner": "engineering",
       "status": "Stable",
       "classification": "Platform Requirement",
@@ -1464,7 +1384,6 @@
         "Pathways",
         "Pillars"
       ],
-      "cross_cuts": [],
       "applies_to_objects": [
         "assignment"
       ],
@@ -1508,7 +1427,6 @@
       "id": "no-surprises",
       "title": "No Surprises",
       "section": "§4 Grading & Rubrics",
-      "subsection": [],
       "owner": "learning-and-ai",
       "status": "Stable",
       "classification": "Design Standard",
@@ -1516,7 +1434,6 @@
         "Pathways",
         "Pillars"
       ],
-      "cross_cuts": [],
       "applies_to_objects": [
         "assignment",
         "rubric"
@@ -1547,15 +1464,11 @@
       "id": "onboarding-unit",
       "title": "Onboarding Unit",
       "section": "§1 Course Architecture",
-      "subsection": [],
       "owner": "academic-operations",
       "status": "Stable",
       "classification": "Platform Requirement",
       "applies_to": [
         "Pathways"
-      ],
-      "cross_cuts": [
-        "Cross-Team"
       ],
       "applies_to_objects": [
         "unit"
@@ -1587,10 +1500,6 @@
       "id": "one-primary-deliverable-per-assignment",
       "title": "One Primary Deliverable Per Assignment",
       "section": "§2 Activities & Assessments",
-      "subsection": [
-        "Assignments",
-        "Discussions"
-      ],
       "owner": "learning-and-ai",
       "status": "Under Evaluation",
       "classification": "Design Standard",
@@ -1598,7 +1507,6 @@
         "Pathways",
         "Pillars"
       ],
-      "cross_cuts": [],
       "applies_to_objects": [
         "assignment",
         "discussion"
@@ -1639,7 +1547,6 @@
       "id": "outcome-alignment-on-rubric-criteria",
       "title": "Outcome Alignment on Rubric Criteria",
       "section": "§4 Grading & Rubrics",
-      "subsection": [],
       "owner": "engineering",
       "status": "Under Evaluation",
       "classification": "Platform Requirement",
@@ -1647,7 +1554,6 @@
         "Pathways",
         "Pillars"
       ],
-      "cross_cuts": [],
       "applies_to_objects": [
         "rubric"
       ],
@@ -1690,16 +1596,12 @@
       "id": "paid-materials-approval",
       "title": "Paid Materials Approval",
       "section": "§1 Course Architecture",
-      "subsection": [],
       "owner": "academic-operations",
       "status": "Stable",
       "classification": "Compliance Requirement",
       "applies_to": [
         "Pathways",
         "Pillars"
-      ],
-      "cross_cuts": [
-        "Cross-Team"
       ],
       "applies_to_objects": [
         "course-plan"
@@ -1738,7 +1640,6 @@
       "id": "pdf-accessibility",
       "title": "PDF Accessibility",
       "section": "§5 Accessibility",
-      "subsection": [],
       "owner": "academic-operations",
       "status": "Stable",
       "classification": "Compliance Requirement",
@@ -1747,7 +1648,6 @@
         "Pillars",
         "MBA"
       ],
-      "cross_cuts": [],
       "applies_to_objects": [
         "every-page"
       ],
@@ -1785,7 +1685,6 @@
       "id": "peer-review-grading",
       "title": "Peer Review Grading",
       "section": "§4 Grading & Rubrics",
-      "subsection": [],
       "owner": "learning-and-ai",
       "status": "Stable",
       "classification": "Design Standard",
@@ -1793,7 +1692,6 @@
         "Pathways",
         "Pillars"
       ],
-      "cross_cuts": [],
       "applies_to_objects": [
         "rubric"
       ],
@@ -1830,7 +1728,6 @@
       "id": "performance-level-descriptors",
       "title": "Performance Level Descriptors",
       "section": "§4 Grading & Rubrics",
-      "subsection": [],
       "owner": "learning-and-ai",
       "status": "Stable",
       "classification": "Design Standard",
@@ -1838,7 +1735,6 @@
         "Pathways",
         "Pillars"
       ],
-      "cross_cuts": [],
       "applies_to_objects": [
         "rubric"
       ],
@@ -1890,15 +1786,11 @@
       "id": "point-allocation",
       "title": "Point Allocation",
       "section": "§1 Course Architecture",
-      "subsection": [],
       "owner": "learning-and-ai",
       "status": "Stable",
       "classification": "Design Standard",
       "applies_to": [
         "Pathways"
-      ],
-      "cross_cuts": [
-        "Cross-Team"
       ],
       "applies_to_objects": [
         "course-plan"
@@ -1958,9 +1850,6 @@
       "id": "practice-exam",
       "title": "Practice Exam",
       "section": "§2 Activities & Assessments",
-      "subsection": [
-        "Quizzes & Exams"
-      ],
       "owner": [
         "learning-and-ai",
         "academic-operations"
@@ -1969,9 +1858,6 @@
       "classification": "Design Standard",
       "applies_to": [
         "Pillars"
-      ],
-      "cross_cuts": [
-        "Cross-Team"
       ],
       "applies_to_objects": [
         "exam"
@@ -2036,9 +1922,6 @@
       "id": "quiz-policies",
       "title": "Quiz Policies",
       "section": "§2 Activities & Assessments",
-      "subsection": [
-        "Quizzes & Exams"
-      ],
       "owner": "learning-and-ai",
       "status": "Stable",
       "classification": "Design Standard",
@@ -2046,9 +1929,8 @@
         "Pathways",
         "Pillars"
       ],
-      "cross_cuts": [
-        "Accessibility",
-        "AI-Aware Design"
+      "themes": [
+        "ai-aware"
       ],
       "applies_to_objects": [
         "quiz"
@@ -2090,9 +1972,6 @@
       "id": "quiz-question-design",
       "title": "Quiz Question Design",
       "section": "§2 Activities & Assessments",
-      "subsection": [
-        "Quizzes & Exams"
-      ],
       "owner": "learning-and-ai",
       "status": "Stable",
       "classification": "Design Standard",
@@ -2100,7 +1979,6 @@
         "Pathways",
         "Pillars"
       ],
-      "cross_cuts": [],
       "applies_to_objects": [
         "quiz"
       ],
@@ -2145,9 +2023,6 @@
       "id": "quiz-structure",
       "title": "Quiz Structure",
       "section": "§2 Activities & Assessments",
-      "subsection": [
-        "Quizzes & Exams"
-      ],
       "owner": "learning-and-ai",
       "status": "Stable",
       "classification": "Design Standard",
@@ -2155,7 +2030,6 @@
         "Pathways",
         "Pillars"
       ],
-      "cross_cuts": [],
       "applies_to_objects": [
         "quiz"
       ],
@@ -2199,16 +2073,12 @@
       "id": "references-in-course-content",
       "title": "References in Course Content",
       "section": "§6 Formatting & Style",
-      "subsection": [],
       "owner": "learning-and-ai",
       "status": "Stable",
       "classification": "Design Standard",
       "applies_to": [
         "Pathways",
         "Pillars"
-      ],
-      "cross_cuts": [
-        "Accessibility"
       ],
       "applies_to_objects": [
         "every-page"
@@ -2250,7 +2120,6 @@
       "id": "resource-naming",
       "title": "Resource Naming",
       "section": "§6 Formatting & Style",
-      "subsection": [],
       "owner": "learning-and-ai",
       "status": "Stable",
       "classification": "Design Standard",
@@ -2258,7 +2127,6 @@
         "Pathways",
         "Pillars"
       ],
-      "cross_cuts": [],
       "applies_to_objects": [
         "resource"
       ],
@@ -2295,19 +2163,12 @@
       "id": "resource-page-consistency",
       "title": "Resource Page Consistency",
       "section": "§3 Resources",
-      "subsection": [
-        "Resource Construction"
-      ],
       "owner": "learning-and-ai",
       "status": "Stable",
       "classification": "Design Standard",
       "applies_to": [
         "Pathways",
         "Pillars"
-      ],
-      "cross_cuts": [
-        "Accessibility",
-        "Formatting & Style"
       ],
       "applies_to_objects": [
         "resource"
@@ -2339,18 +2200,12 @@
       "id": "resource-step-integration",
       "title": "Resource-Step Integration",
       "section": "§3 Resources",
-      "subsection": [
-        "Resource Construction"
-      ],
       "owner": "learning-and-ai",
       "status": "Under Evaluation",
       "classification": "Design Standard",
       "applies_to": [
         "Pathways",
         "Pillars"
-      ],
-      "cross_cuts": [
-        "Accessibility"
       ],
       "applies_to_objects": [
         "assignment",
@@ -2400,9 +2255,6 @@
       "id": "resource-sufficiency",
       "title": "Resource Sufficiency",
       "section": "§3 Resources",
-      "subsection": [
-        "Resource Selection"
-      ],
       "owner": "learning-and-ai",
       "status": "Stable",
       "classification": "Design Standard",
@@ -2410,7 +2262,6 @@
         "Pathways",
         "Pillars"
       ],
-      "cross_cuts": [],
       "applies_to_objects": [
         "unit"
       ],
@@ -2468,16 +2319,12 @@
       "id": "rich-text-spacing",
       "title": "Rich-Text Spacing",
       "section": "§6 Formatting & Style",
-      "subsection": [],
       "owner": "learning-and-ai",
       "status": "Stable",
       "classification": "Design Standard",
       "applies_to": [
         "Pathways",
         "Pillars"
-      ],
-      "cross_cuts": [
-        "Accessibility"
       ],
       "applies_to_objects": [
         "every-page"
@@ -2516,7 +2363,6 @@
       "id": "right-sized-rubric",
       "title": "Right-Sized Rubric",
       "section": "§4 Grading & Rubrics",
-      "subsection": [],
       "owner": "learning-and-ai",
       "status": "Stable",
       "classification": "Design Standard",
@@ -2524,7 +2370,6 @@
         "Pathways",
         "Pillars"
       ],
-      "cross_cuts": [],
       "applies_to_objects": [
         "exam",
         "problem-set",
@@ -2575,7 +2420,6 @@
       "id": "rubric-criteria",
       "title": "Rubric Criteria",
       "section": "§4 Grading & Rubrics",
-      "subsection": [],
       "owner": "learning-and-ai",
       "status": "Under Evaluation",
       "classification": "Design Standard",
@@ -2583,7 +2427,6 @@
         "Pathways",
         "Pillars"
       ],
-      "cross_cuts": [],
       "applies_to_objects": [
         "rubric"
       ],
@@ -2621,9 +2464,6 @@
       "id": "show-your-work-exams",
       "title": "Show Your Work (Exams)",
       "section": "§2 Activities & Assessments",
-      "subsection": [
-        "Quizzes & Exams"
-      ],
       "owner": "learning-and-ai",
       "status": null,
       "classification": "Design Standard",
@@ -2631,7 +2471,6 @@
         "Pathways",
         "Pillars"
       ],
-      "cross_cuts": [],
       "applies_to_objects": [
         "exam"
       ],
@@ -2669,17 +2508,12 @@
       "id": "single-topic-unit-coherence",
       "title": "Single-Topic Unit Coherence",
       "section": "§1 Course Architecture",
-      "subsection": [],
       "owner": "learning-and-ai",
       "status": "Stable",
       "classification": "Design Standard",
       "applies_to": [
         "Pathways",
         "Pillars"
-      ],
-      "cross_cuts": [
-        "Formatting & Style",
-        "Cross-Team"
       ],
       "applies_to_objects": [
         "unit"
@@ -2729,7 +2563,6 @@
       "id": "sizing-instructions",
       "title": "Sizing Instructions",
       "section": "§6 Formatting & Style",
-      "subsection": [],
       "owner": "learning-and-ai",
       "status": "Interim",
       "classification": "Design Standard",
@@ -2737,7 +2570,6 @@
         "Pathways",
         "Pillars"
       ],
-      "cross_cuts": [],
       "applies_to_objects": [
         "assignment",
         "discussion",
@@ -2765,14 +2597,12 @@
       "id": "skill-mapping-with-rubrics",
       "title": "Skill Mapping with Rubrics",
       "section": "§4 Grading & Rubrics",
-      "subsection": [],
       "owner": "product",
       "status": "Interim",
       "classification": "Design Standard",
       "applies_to": [
         "Pathways"
       ],
-      "cross_cuts": [],
       "applies_to_objects": [
         "rubric"
       ],
@@ -2819,9 +2649,6 @@
       "id": "source-citations",
       "title": "Source Citations",
       "section": "§3 Resources",
-      "subsection": [
-        "Resource Construction"
-      ],
       "owner": "learning-and-ai",
       "status": "Stable",
       "classification": "Design Standard",
@@ -2829,7 +2656,6 @@
         "Pathways",
         "Pillars"
       ],
-      "cross_cuts": [],
       "applies_to_objects": [
         "resource"
       ],
@@ -2867,20 +2693,12 @@
       "id": "steps-quality",
       "title": "Steps Quality",
       "section": "§2 Activities & Assessments",
-      "subsection": [
-        "Assignments",
-        "Discussions"
-      ],
       "owner": "learning-and-ai",
       "status": "Under Evaluation",
       "classification": "Design Standard",
       "applies_to": [
         "Pathways",
         "Pillars"
-      ],
-      "cross_cuts": [
-        "Formatting & Style",
-        "Accessibility"
       ],
       "applies_to_objects": [
         "assignment",
@@ -2936,7 +2754,6 @@
       "id": "table-accessibility",
       "title": "Table Accessibility",
       "section": "§5 Accessibility",
-      "subsection": [],
       "owner": "academic-operations",
       "status": "Stable",
       "classification": "Compliance Requirement",
@@ -2945,7 +2762,6 @@
         "Pillars",
         "MBA"
       ],
-      "cross_cuts": [],
       "applies_to_objects": [
         "every-page"
       ],
@@ -2983,16 +2799,12 @@
       "id": "templates",
       "title": "Templates",
       "section": "§3 Resources",
-      "subsection": [
-        "Specialized Resources"
-      ],
       "owner": "learning-and-ai",
       "status": "Stable",
       "classification": "Design Standard",
       "applies_to": [
         "Pathways"
       ],
-      "cross_cuts": [],
       "applies_to_objects": [
         "resource"
       ],
@@ -3029,20 +2841,12 @@
       "id": "three-heading-structure",
       "title": "Three-Heading Structure",
       "section": "§2 Activities & Assessments",
-      "subsection": [
-        "Assignments",
-        "Discussions"
-      ],
       "owner": "learning-and-ai",
       "status": "Stable",
       "classification": "Design Standard",
       "applies_to": [
         "Pathways",
         "Pillars"
-      ],
-      "cross_cuts": [
-        "Formatting & Style",
-        "Accessibility"
       ],
       "applies_to_objects": [
         "assignment",
@@ -3074,14 +2878,12 @@
       "id": "total-points",
       "title": "Total Points",
       "section": "§1 Course Architecture",
-      "subsection": [],
       "owner": "engineering",
       "status": "Stable",
       "classification": "Platform Requirement",
       "applies_to": [
         "Pathways"
       ],
-      "cross_cuts": [],
       "applies_to_objects": [
         "course-plan"
       ],
@@ -3112,19 +2914,12 @@
       "id": "turn-in-quality",
       "title": "Turn In Quality",
       "section": "§2 Activities & Assessments",
-      "subsection": [
-        "Assignments",
-        "Discussions"
-      ],
       "owner": "learning-and-ai",
       "status": "Under Evaluation",
       "classification": "Design Standard",
       "applies_to": [
         "Pathways",
         "Pillars"
-      ],
-      "cross_cuts": [
-        "Formatting & Style"
       ],
       "applies_to_objects": [
         "assignment",
@@ -3177,7 +2972,6 @@
       "id": "unit-activity-cap",
       "title": "Unit Activity Cap",
       "section": "§1 Course Architecture",
-      "subsection": [],
       "owner": [
         "academic-operations",
         "learning-and-ai"
@@ -3187,9 +2981,6 @@
       "applies_to": [
         "Pathways",
         "Pillars"
-      ],
-      "cross_cuts": [
-        "Cross-Team"
       ],
       "applies_to_objects": [
         "unit"
@@ -3224,7 +3015,6 @@
       "id": "unit-naming",
       "title": "Unit Naming",
       "section": "§6 Formatting & Style",
-      "subsection": [],
       "owner": "learning-and-ai",
       "status": "Stable",
       "classification": "Design Standard",
@@ -3232,7 +3022,6 @@
         "Pathways",
         "Pillars"
       ],
-      "cross_cuts": [],
       "applies_to_objects": [
         "every-page"
       ],
@@ -3263,7 +3052,6 @@
       "id": "video-and-audio-accessibility",
       "title": "Video and Audio Accessibility",
       "section": "§5 Accessibility",
-      "subsection": [],
       "owner": "academic-operations",
       "status": "Stable",
       "classification": "Compliance Requirement",
@@ -3272,7 +3060,6 @@
         "Pillars",
         "MBA"
       ],
-      "cross_cuts": [],
       "applies_to_objects": [
         "every-page"
       ],

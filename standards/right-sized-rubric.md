@@ -1,14 +1,12 @@
 ---
 title: Right-Sized Rubric
 section: §4 Grading & Rubrics
-subsection: []
 owner: learning-and-ai
 status: Stable
 classification: Design Standard
 applies_to:
 - Pathways
 - Pillars
-cross_cuts: []
 applies_to_objects:
 - exam
 - problem-set
@@ -40,10 +38,6 @@ Finer-grained scales work for substantive deliverables; the 6-level scale lets i
 - **Default.** Discussions, career milestones participation tasks, completion-based tasks, and peer feedback use the 3-level scale. {auto}
 - **Default.** Within a course, scale usage is consistent across activities of the same type. {auto}
 - **Default.** New content uses 6-level or 3-level only. {auto}
-
-## Cross-cuts
-
-- None
 
 ## See also
 

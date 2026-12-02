@@ -1,15 +1,12 @@
 ---
 title: References in Course Content
 section: §6 Formatting & Style
-subsection: []
 owner: learning-and-ai
 status: Stable
 classification: Design Standard
 applies_to:
 - Pathways
 - Pillars
-cross_cuts:
-- Accessibility
 applies_to_objects:
 - every-page
 pipeline_links: []
@@ -34,10 +31,6 @@ A bold descriptive name does three things at once: students can scan and identif
 - **Default.** Hyperlinked references still follow the bold convention; the hyperlink text itself follows the Accessibility hub. {review}
 
 See Hyperlink Text.
-
-## Cross-cuts
-
-- Accessibility hub — Hyperlink Text
 
 ## See also
 

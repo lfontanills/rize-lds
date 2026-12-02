@@ -1,13 +1,11 @@
 ---
 title: Skill Mapping with Rubrics
 section: §4 Grading & Rubrics
-subsection: []
 owner: product
 status: Interim
 classification: Design Standard
 applies_to:
 - Pathways
-cross_cuts: []
 applies_to_objects:
 - rubric
 pipeline_links:
@@ -30,10 +28,6 @@ A skill is never really completed. The remap treats skills as proficiency built 
 - **Default.** The course’s anticipated-skills is filled at course plan time. {auto}
 - **Default.** One skill maps to two criteria in the same assignment only where it's assessed in two distinct ways (e.g., implementing APIs vs. testing them). {review}
 - **Default.** Assignment content shows no mapping artifacts — no criterion exists just to host a skill. A wrong-feeling mapping gets a comment on the map, never a content change. {review}
-
-## Cross-cuts
-
-- None
 
 ## See also
 

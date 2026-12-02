@@ -1,7 +1,6 @@
 ---
 title: Image Alt Text
 section: §5 Accessibility
-subsection: []
 owner: academic-operations
 status: Stable
 classification: Compliance Requirement
@@ -9,7 +8,6 @@ applies_to:
 - Pathways
 - Pillars
 - MBA
-cross_cuts: []
 applies_to_objects:
 - every-page
 pipeline_links: []
@@ -35,10 +33,6 @@ A screen reader user encountering an image without alt text hears the file name 
 ## Recommended
 
 - Alt text is concise (typically under 150 characters);
-
-## Cross-cuts
-
-- None
 
 ## See also
 

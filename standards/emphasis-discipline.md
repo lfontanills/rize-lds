@@ -1,15 +1,12 @@
 ---
 title: Emphasis Discipline
 section: §6 Formatting & Style
-subsection: []
 owner: learning-and-ai
 status: Stable
 classification: Design Standard
 applies_to:
 - Pathways
 - Pillars
-cross_cuts:
-- Accessibility
 applies_to_objects:
 - every-page
 pipeline_links: []
@@ -32,10 +29,6 @@ Bold and italics carry meaning (see Accessibility hub: Emphasis as Semantic). Th
 - **Default.** Bold and italics are not layered on the same phrase to compound emphasis. {auto}
 
 Within a page, emphasis stays sparse enough that emphasized items genuinely stand out. See Emphasis as Semantic.
-
-## Cross-cuts
-
-- Accessibility hub — Emphasis as Semantic (semantic rationale).
 
 ## See also
 

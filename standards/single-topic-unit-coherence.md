@@ -1,16 +1,12 @@
 ---
 title: Single-Topic Unit Coherence
 section: §1 Course Architecture
-subsection: []
 owner: learning-and-ai
 status: Stable
 classification: Design Standard
 applies_to:
 - Pathways
 - Pillars
-cross_cuts:
-- Formatting & Style
-- Cross-Team
 applies_to_objects:
 - unit
 pipeline_links: []
@@ -35,11 +31,6 @@ notion_last_edited: '2026-07-09T21:31:36.797Z'
 Every unit is organized around a single topic or skill, expressed operationally as one major activity plus one minor activity. See Unit Activity Cap.
 
 Resources support the unit's graded work, not tangential content. See Resource Sufficiency.
-
-## Cross-cuts
-
-- Formatting & Style — Naming Conventions
-- Cross-Team (Software Product)
 
 ## See also
 

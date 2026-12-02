@@ -1,14 +1,11 @@
 ---
 title: Point Allocation
 section: §1 Course Architecture
-subsection: []
 owner: learning-and-ai
 status: Stable
 classification: Design Standard
 applies_to:
 - Pathways
-cross_cuts:
-- Cross-Team
 applies_to_objects:
 - course-plan
 pipeline_links: []
@@ -34,10 +31,6 @@ Points are the contract the course makes with the student about where their time
 - **Default.** A unit whose total points are significantly higher than adjacent units has a clear scope reason — a synthesis assignment, a major project component — not stacked unrelated deliverables. Significantly higher = a unit total of 80 points or more. {auto; review}
 - **Default.** Weekly workload across non-final-project units is roughly comparable. {review}
 - **Required.** Point values match across the assignment description, the LMS gradebook, and the course plan. {auto}
-
-## Cross-cuts
-
-- Cross-Team (Academic Operations, Software Product)
 
 ## See also
 

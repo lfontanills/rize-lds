@@ -1,15 +1,12 @@
 ---
 title: No Group Work
 section: §2 Activities & Assessments
-subsection:
-- Assignments
 owner: engineering
 status: Stable
 classification: Platform Requirement
 applies_to:
 - Pathways
 - Pillars
-cross_cuts: []
 applies_to_objects:
 - assignment
 pipeline_links: []
@@ -35,10 +32,6 @@ Peer review activities are graded as separate, low-stakes, effort-based tasks (s
 ## Recommended
 
 - If a course's pedagogical intent calls for collaborative work, structure it as parallel individual work with discussion or peer review touchpoints.
-
-## Cross-cuts
-
-- None
 
 ## See also
 

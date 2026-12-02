@@ -1,17 +1,12 @@
 ---
 title: Context Quality
 section: §2 Activities & Assessments
-subsection:
-- Assignments
-- Discussions
 owner: learning-and-ai
 status: Under Evaluation
 classification: Design Standard
 applies_to:
 - Pathways
 - Pillars
-cross_cuts:
-- Formatting & Style
 applies_to_objects:
 - assignment
 - discussion
@@ -39,10 +34,6 @@ Context is where the assignment connects to a professional scenario, the final p
 
 - A scenario or professional framing is present (the assignment simulates a real-world situation; it's not framed as a generic academic exercise).
 - A student can answer "Why does this matter to me?" after reading Context alone.
-
-## Cross-cuts
-
-- Formatting & Style
 
 ## See also
 

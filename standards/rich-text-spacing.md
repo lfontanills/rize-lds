@@ -1,15 +1,12 @@
 ---
 title: Rich-Text Spacing
 section: §6 Formatting & Style
-subsection: []
 owner: learning-and-ai
 status: Stable
 classification: Design Standard
 applies_to:
 - Pathways
 - Pillars
-cross_cuts:
-- Accessibility
 applies_to_objects:
 - every-page
 pipeline_links: []
@@ -30,10 +27,6 @@ Inconsistent spacing — double or triple line breaks, sequences of empty paragr
 - **Default.** Single line breaks between paragraphs. No double or triple line breaks for visual spacing. {auto}
 - **Default.** Single line break after a heading, then the content. {auto}
 - **Default.** Where breathing room is needed between sections, use a heading or a horizontal rule — not empty content blocks. No whitespace-only text blocks. {auto}
-
-## Cross-cuts
-
-- Accessibility hub — Heading Hierarchy; Lists
 
 ## See also
 

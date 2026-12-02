@@ -1,17 +1,14 @@
 ---
 title: Quiz Policies
 section: §2 Activities & Assessments
-subsection:
-- Quizzes & Exams
 owner: learning-and-ai
 status: Stable
 classification: Design Standard
 applies_to:
 - Pathways
 - Pillars
-cross_cuts:
-- Accessibility
-- AI-Aware Design
+themes:
+- ai-aware
 applies_to_objects:
 - quiz
 pipeline_links:
@@ -34,11 +31,6 @@ Quizzes earn their place by being fast feedback for students and low overhead fo
 - **Default.** Students get two attempts (or unlimited) on every quiz. Single-attempt quizzes are not used. {auto}
 - **Default.** Quizzes are untimed unless the course is preparing students for a timed certification exam (documented in the framing). {auto}
 - **Default.** All questions use auto-gradable types. {auto}
-
-## Cross-cuts
-
-- Accessibility
-- AI-Aware Design
 
 ## See also
 

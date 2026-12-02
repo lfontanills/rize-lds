@@ -1,14 +1,12 @@
 ---
 title: Resource Naming
 section: §6 Formatting & Style
-subsection: []
 owner: learning-and-ai
 status: Stable
 classification: Design Standard
 applies_to:
 - Pathways
 - Pillars
-cross_cuts: []
 applies_to_objects:
 - resource
 pipeline_links: []
@@ -30,10 +28,6 @@ A descriptive name gives students and IDs a durable handle. *Required Reading* r
 - **Default.** No *Resource 1*, *Required Reading*, *Reading for Week N*. {auto}
 
 Cross-references from step descriptions use the descriptive name in **bold** (see References in Course Content).
-
-## Cross-cuts
-
-- None
 
 ## See also
 

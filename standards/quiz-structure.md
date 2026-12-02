@@ -1,15 +1,12 @@
 ---
 title: Quiz Structure
 section: §2 Activities & Assessments
-subsection:
-- Quizzes & Exams
 owner: learning-and-ai
 status: Stable
 classification: Design Standard
 applies_to:
 - Pathways
 - Pillars
-cross_cuts: []
 applies_to_objects:
 - quiz
 pipeline_links: []
@@ -32,10 +29,6 @@ A quiz is a contained learning artifact. The student arrives, reads what the qui
 - **Default.** All graded content lives in the questions, not the framing. {review}
 
 The quiz title is descriptive — readers know what the quiz covers from the title alone. See Activity Naming.
-
-## Cross-cuts
-
-- None
 
 ## See also
 

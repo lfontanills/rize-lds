@@ -1,14 +1,12 @@
 ---
 title: Unit Naming
 section: §6 Formatting & Style
-subsection: []
 owner: learning-and-ai
 status: Stable
 classification: Design Standard
 applies_to:
 - Pathways
 - Pillars
-cross_cuts: []
 applies_to_objects:
 - every-page
 pipeline_links: []
@@ -28,10 +26,6 @@ The platform supports flexible deployment across academic calendars — a 14-wee
 
 - **Default.** Course copy refers to *Units* — "in Unit 7," "you'll return to this in Unit 9." No "next week," "Week 7," "last week's reading." {auto}
 - **Required.** No calendar dates or absolute times in student copy — deadlines live in the LMS, not the page. {auto}
-
-## Cross-cuts
-
-- None
 
 ## See also
 

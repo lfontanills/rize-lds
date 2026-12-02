@@ -1,15 +1,12 @@
 ---
 title: Assignment Submission Limits
 section: §2 Activities & Assessments
-subsection:
-- Assignments
 owner: engineering
 status: Stable
 classification: Platform Requirement
 applies_to:
 - Pathways
 - Pillars
-cross_cuts: []
 applies_to_objects:
 - assignment
 pipeline_links: []
@@ -28,10 +25,6 @@ The platform's submission field allows a single link and multiple file attachmen
 ## What compliance looks like
 
 - **Required.** No assignment requires students to submit more than one link. When the work spans multiple URLs, students collect them in a single uploaded document, or submit files directly. {auto}
-
-## Cross-cuts
-
-- None
 
 ## See also
 

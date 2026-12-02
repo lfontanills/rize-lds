@@ -1,15 +1,12 @@
 ---
 title: Source Citations
 section: §3 Resources
-subsection:
-- Resource Construction
 owner: learning-and-ai
 status: Stable
 classification: Design Standard
 applies_to:
 - Pathways
 - Pillars
-cross_cuts: []
 applies_to_objects:
 - resource
 pipeline_links: []
@@ -30,10 +27,6 @@ Provides academic credibility for ID-authored content. Students who want to dig 
 - **Default.** Every custom (Rize-authored) resource ends with a Sources section. {auto}
 - **Default.** The Sources section lists materials by descriptive title and links to them. {auto; review}
 - **Default.** External resources do not carry a Sources section. {auto}
-
-## Cross-cuts
-
-- None
 
 ## See also
 

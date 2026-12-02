@@ -1,7 +1,6 @@
 ---
 title: Emphasis as Semantic
 section: §5 Accessibility
-subsection: []
 owner: academic-operations
 status: Stable
 classification: Compliance Requirement
@@ -9,7 +8,6 @@ applies_to:
 - Pathways
 - Pillars
 - MBA
-cross_cuts: []
 applies_to_objects:
 - every-page
 pipeline_links: []
@@ -32,10 +30,6 @@ Screen readers can be configured to announce emphasized text. When emphasis carr
 - **Default.** Within a page, emphasis is sparse enough that the emphasized items genuinely stand out. {review}
 
 Emphasis isn't used as a substitute for heading structure or list structure. See Heading Hierarchy.
-
-## Cross-cuts
-
-- None
 
 ## See also
 

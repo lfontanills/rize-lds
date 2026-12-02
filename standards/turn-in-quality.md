@@ -1,17 +1,12 @@
 ---
 title: Turn In Quality
 section: §2 Activities & Assessments
-subsection:
-- Assignments
-- Discussions
 owner: learning-and-ai
 status: Under Evaluation
 classification: Design Standard
 applies_to:
 - Pathways
 - Pillars
-cross_cuts:
-- Formatting & Style
 applies_to_objects:
 - assignment
 - discussion
@@ -38,10 +33,6 @@ Scope transparency starts here. Students scan Turn In first to decide how to bud
 One primary deliverable per assignment (see One Primary Deliverable).
 
 …whether responses are required (and how many, if so). See Discussion Responses.
-
-## Cross-cuts
-
-- Formatting & Style
 
 ## See also
 

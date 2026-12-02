@@ -1,15 +1,12 @@
 ---
 title: Paid Materials Approval
 section: §1 Course Architecture
-subsection: []
 owner: academic-operations
 status: Stable
 classification: Compliance Requirement
 applies_to:
 - Pathways
 - Pillars
-cross_cuts:
-- Cross-Team
 applies_to_objects:
 - course-plan
 pipeline_links: []
@@ -30,10 +27,6 @@ Students and partner colleges need time to procure materials without late-stage 
 - **Required.** The course plan lists all required paid materials, or explicitly states "None.” {auto}
 - **Required.** Every listed paid material was approved at least one semester before first run. {review}
 - **Required.** No paid material is added to the course during unit building. {review}
-
-## Cross-cuts
-
-- Cross-Team (Academic Operations, Partner Success)
 
 ## See also
 

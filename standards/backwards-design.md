@@ -1,13 +1,11 @@
 ---
 title: Backwards Design
 section: §1 Course Architecture
-subsection: []
 owner: learning-and-ai
 status: Stable
 classification: Design Standard
 applies_to:
 - Pathways
-cross_cuts: []
 applies_to_objects:
 - course-plan
 pipeline_links: []
@@ -33,10 +31,6 @@ Backwards design is the discipline that prevents a course from accumulating “n
 ## Recommended
 
 - Removing any single assignment would leave a visible gap in final-project preparation.
-
-## Cross-cuts
-
-- None
 
 ## See also
 

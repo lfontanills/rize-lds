@@ -114,7 +114,7 @@
 
 ## Final Project: What It Is
 
-*Owner: Learning & AI · Status: Stable · Applies to: Pathways · Governs: Course plan*
+*Owner: Learning & AI · Status: Stable · Applies to: Pathways · Governs: Course plan · AI-aware*
 
 > Every course includes a final project that produces a tangible, original, portfolio-worthy deliverable. The final project must directly assess every PLO via rubric. It must also assess at least 3 CLOs via rubric. Every student following the assignment correctly produces a unique deliverable.
 
@@ -457,7 +457,7 @@
 
 ## Discussion Guidelines
 
-*Owner: Learning & AI · Status: Stable · Applies to: Pathways, Pillars · Governs: Discussion*
+*Owner: Learning & AI · Status: Stable · Applies to: Pathways, Pillars · Governs: Discussion · AI-aware*
 
 > Discussion prompts are subjective and open-ended, with no single correct answer. Every discussion serves one of three purposes:
 >
@@ -511,7 +511,7 @@
 
 ## Quiz Policies
 
-*Owner: Learning & AI · Status: Stable · Applies to: Pathways, Pillars · Governs: Quiz*
+*Owner: Learning & AI · Status: Stable · Applies to: Pathways, Pillars · Governs: Quiz · AI-aware*
 
 > Quizzes are formative, low-stakes, and auto-graded. Students get at least two attempts on every quiz. Quizzes are untimed by default. Questions use auto-gradable types; long-form and file-upload question types are exceptions requiring documented justification.
 

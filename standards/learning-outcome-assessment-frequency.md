@@ -1,14 +1,12 @@
 ---
 title: Learning Outcome Assessment Frequency
 section: §1 Course Architecture
-subsection: []
 owner: academic-operations
 status: Stable
 classification: Compliance Requirement
 applies_to:
 - Pathways
 - Pillars
-cross_cuts: []
 applies_to_objects:
 - course-plan
 - rubric
@@ -31,10 +29,6 @@ Additionally, two-point measurement gives students multiple opportunities to dem
 
 - **Required.** Every PLO appears in the rubric of at least two graded assignments or project components. “Project components” includes individually-graded project stages (a graded draft counts as one touchpoint, a graded final submission as another). {auto}
 - **Required.** Every CLO appears in the rubric of at least two graded assignments or project components. {auto}
-
-## Cross-cuts
-
-- None
 
 ## See also
 

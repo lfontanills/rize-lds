@@ -1,15 +1,12 @@
 ---
 title: Resource Sufficiency
 section: §3 Resources
-subsection:
-- Resource Selection
 owner: learning-and-ai
 status: Stable
 classification: Design Standard
 applies_to:
 - Pathways
 - Pillars
-cross_cuts: []
 applies_to_objects:
 - unit
 pipeline_links:
@@ -38,10 +35,6 @@ notion_last_edited: '2026-07-09T21:51:23.913Z'
 - **Default.** Optional resources are clearly marked as optional. {auto}
 
 Resources are tied to specific steps in the activity that uses them. See Resource-Step Integration.
-
-## Cross-cuts
-
-- None
 
 ## See also
 

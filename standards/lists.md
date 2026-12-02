@@ -1,7 +1,6 @@
 ---
 title: Lists
 section: §5 Accessibility
-subsection: []
 owner: academic-operations
 status: Stable
 classification: Compliance Requirement
@@ -9,7 +8,6 @@ applies_to:
 - Pathways
 - Pillars
 - MBA
-cross_cuts: []
 applies_to_objects:
 - every-page
 pipeline_links: []
@@ -29,10 +27,6 @@ Screen readers announce list structure ("list with 5 items") so users with scree
 
 - **Required.** Lists are created using the editor's list-formatting tools — not manual dashes (`-`), asterisks (`*`), or typed-in numbering. {auto}
 - **Default.** Single-item "lists" are not used as visual layout devices. {auto}
-
-## Cross-cuts
-
-- None
 
 ## See also
 

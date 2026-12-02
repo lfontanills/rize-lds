@@ -151,7 +151,8 @@ for f, fm in sorted(conv, key=lambda x: (obj_order.index(x[1]["applies_to_object
         out += ["", f"# {OBJECTS[first]['name']}", ""]
     flag = " ⚑" if fm["status"] in ("Under Evaluation", "Interim") else ""
     out += ["", f"## {fm['title']}", "", f"*Owner: {' and '.join(OWNERS[o]['name'] for o in (fm['owner'] if isinstance(fm['owner'], list) else [fm['owner']]))} · Status: {fm['status']}{flag} · "
-            f"Applies to: {', '.join(fm['applies_to'])} · Governs: {', '.join(OBJECTS[o]['name'] for o in fm['applies_to_objects'])}*", ""]
+            f"Applies to: {', '.join(fm['applies_to'])} · Governs: {', '.join(OBJECTS[o]['name'] for o in fm['applies_to_objects'])}"
+            + (" · AI-aware" if "ai-aware" in (fm.get("themes") or []) else "") + "*", ""]
     if p["summary"]:
         out += ["\n".join("> " + l if l.strip() else ">" for l in p["summary"].splitlines()), ""]
     for key, name, means in LEVELS:

@@ -1,14 +1,12 @@
 ---
 title: Activity Naming
 section: §6 Formatting & Style
-subsection: []
 owner: learning-and-ai
 status: Stable
 classification: Design Standard
 applies_to:
 - Pathways
 - Pillars
-cross_cuts: []
 applies_to_objects:
 - assignment
 - discussion
@@ -34,10 +32,6 @@ Numbering prefixes like "Assignment 1" or "Quiz 4" repeat information the platfo
 - **Default.** No numbering prefixes — not *Assignment 1*, *Week 3 Discussion*, or *Quiz 4: Topics from Last Week*. {auto}
 
 Cross-references elsewhere in the course use the descriptive name in **bold** (see References in Course Content).
-
-## Cross-cuts
-
-- None
 
 ## See also
 

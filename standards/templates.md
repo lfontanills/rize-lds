@@ -1,14 +1,11 @@
 ---
 title: Templates
 section: §3 Resources
-subsection:
-- Specialized Resources
 owner: learning-and-ai
 status: Stable
 classification: Design Standard
 applies_to:
 - Pathways
-cross_cuts: []
 applies_to_objects:
 - resource
 pipeline_links: []
@@ -30,10 +27,6 @@ Templates let students skip the cosmetic setup work — margins, sections, headi
 - **Default.** The template includes only the structure students need to reproduce, not pre-filled content that does the assignment for them. {review}
 
 The template is linked from within the Steps, at the point of use. See Resource-Step Integration.
-
-## Cross-cuts
-
-- None
 
 ## See also
 

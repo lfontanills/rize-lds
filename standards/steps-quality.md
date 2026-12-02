@@ -1,18 +1,12 @@
 ---
 title: Steps Quality
 section: §2 Activities & Assessments
-subsection:
-- Assignments
-- Discussions
 owner: learning-and-ai
 status: Under Evaluation
 classification: Design Standard
 applies_to:
 - Pathways
 - Pillars
-cross_cuts:
-- Formatting & Style
-- Accessibility
 applies_to_objects:
 - assignment
 - discussion
@@ -39,11 +33,6 @@ A student who knows what they're submitting and why it matters should be able to
 - **Default.** No step contains multiple distinct actions ("Research three frameworks, evaluate each against your problem, and write a memo recommending one" → three steps, not one). Hidden sub-tasks are decomposed so students can gauge scope before starting. {review}
 
 Every required resource is referenced in at least one step, by descriptive name. See Resource-Step Integration.
-
-## Cross-cuts
-
-- Formatting & Style
-- Accessibility
 
 ## See also
 

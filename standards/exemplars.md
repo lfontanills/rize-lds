@@ -1,14 +1,11 @@
 ---
 title: Exemplars
 section: §3 Resources
-subsection:
-- Specialized Resources
 owner: learning-and-ai
 status: Under Evaluation
 classification: Design Standard
 applies_to:
 - Pathways
-cross_cuts: []
 applies_to_objects:
 - resource
 pipeline_links:
@@ -43,10 +40,6 @@ An annotated exemplar is a teaching artifact that lets students calibrate their 
 
 - For Parallel Exemplars especially, a "What grade would this get?" section that walks through rubric scoring helps students calibrate. This isn't required, but it's the strongest pattern we've seen.
 - Exemplars from real-world sources are strongly encouraged.
-
-## Cross-cuts
-
-- None
 
 ## See also
 

@@ -1,15 +1,12 @@
 ---
 title: Quiz Question Design
 section: §2 Activities & Assessments
-subsection:
-- Quizzes & Exams
 owner: learning-and-ai
 status: Stable
 classification: Design Standard
 applies_to:
 - Pathways
 - Pillars
-cross_cuts: []
 applies_to_objects:
 - quiz
 pipeline_links: []
@@ -34,10 +31,6 @@ The two-attempts policy only does pedagogical work if students learn something b
 ## Recommended
 
 - Positive or neutral text is optional but recommended.
-
-## Cross-cuts
-
-- None
 
 ## See also
 
