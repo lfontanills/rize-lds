@@ -609,15 +609,15 @@
       "summary": "Bold and italics are used for emphasis with semantic meaning — key terms, important warnings, titles, technical terms. They are not used as visual decoration. If everything is bold, nothing is bold.",
       "checks": [
         {
-          "level": "required",
+          "level": "default",
           "text": "Bold is used for key terms, important warnings, and substantive emphasis.",
           "method": "review",
           "tags": [],
           "notes": []
         },
         {
-          "level": "required",
-          "text": "Italics are used for titles, technical terms, and light emphasis (including, in this document, the italicized phrases that signal recurring voice).",
+          "level": "default",
+          "text": "Italics are used for titles, technical terms, and light emphasis.",
           "method": "review",
           "tags": [],
           "notes": []
@@ -671,7 +671,7 @@
         },
         {
           "level": "default",
-          "text": "*Italics* for technical terms, titles of external works (books, films, source documents), and recurring voice phrases. Within the LDS document itself, italicized phrases in a Why section signal voice that runs across standards.",
+          "text": "*Italics* for technical terms, titles of external works (books, films, source documents), and recurring voice phrases.",
           "method": "review",
           "tags": [],
           "notes": []

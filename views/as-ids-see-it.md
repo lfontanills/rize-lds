@@ -831,7 +831,7 @@
 **Default**: do this unless you have a good reason; deviations go through Learning & AI.
 
 - **Bold** for course-content references (activity names, resource names, unit references — see References in Course Content), key terms, and substantive warnings.
-- *Italics* for technical terms, titles of external works (books, films, source documents), and recurring voice phrases. Within the LDS document itself, italicized phrases in a Why section signal voice that runs across standards.
+- *Italics* for technical terms, titles of external works (books, films, source documents), and recurring voice phrases.
 - Bold and italics are not layered on the same phrase to compound emphasis. ⚙
 
 → Within a page, emphasis stays sparse enough that emphasized items genuinely stand out. See Emphasis as Semantic.
@@ -843,13 +843,10 @@
 
 > Bold and italics are used for emphasis with semantic meaning — key terms, important warnings, titles, technical terms. They are not used as visual decoration. If everything is bold, nothing is bold.
 
-**Required**: every course does this.
-
-- Bold is used for key terms, important warnings, and substantive emphasis.
-- Italics are used for titles, technical terms, and light emphasis (including, in this document, the italicized phrases that signal recurring voice).
-
 **Default**: do this unless you have a good reason; deviations go through Learning & AI.
 
+- Bold is used for key terms, important warnings, and substantive emphasis.
+- Italics are used for titles, technical terms, and light emphasis.
 - Within a page, emphasis is sparse enough that the emphasized items genuinely stand out.
 
 → Emphasis isn't used as a substitute for heading structure or list structure. See Heading Hierarchy.

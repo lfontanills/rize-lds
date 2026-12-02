@@ -27,8 +27,8 @@ Screen readers can be configured to announce emphasized text. When emphasis carr
 
 ## What compliance looks like
 
-- **Required.** Bold is used for key terms, important warnings, and substantive emphasis. {review}
-- **Required.** Italics are used for titles, technical terms, and light emphasis (including, in this document, the italicized phrases that signal recurring voice). {review}
+- **Default.** Bold is used for key terms, important warnings, and substantive emphasis. {review}
+- **Default.** Italics are used for titles, technical terms, and light emphasis. {review}
 - **Default.** Within a page, emphasis is sparse enough that the emphasized items genuinely stand out. {review}
 
 Emphasis isn't used as a substitute for heading structure or list structure. See Heading Hierarchy.
