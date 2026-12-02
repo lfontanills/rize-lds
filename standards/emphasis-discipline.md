@@ -2,6 +2,7 @@
 title: Emphasis Discipline
 section: §6 Formatting & Style
 subsection: []
+owner: learning-and-ai
 status: Stable
 classification: Design Standard
 applies_to:
@@ -26,10 +27,11 @@ Bold and italics carry meaning (see Accessibility hub: Emphasis as Semantic). Th
 
 ## What compliance looks like
 
-- **Bold** for course-content references (activity names, resource names, unit references — see References in Course Content), key terms, and substantive warnings.
-- *Italics* for technical terms, titles of external works (books, films, source documents), and recurring voice phrases. Within the LDS document itself, italicized phrases in a Why section signal voice that runs across standards.
-- Bold and italics are not layered on the same phrase to compound emphasis.
-- Within a page, emphasis stays sparse enough that emphasized items genuinely stand out.
+- **Default.** **Bold** for course-content references (activity names, resource names, unit references — see References in Course Content), key terms, and substantive warnings. {review}
+- **Default.** *Italics* for technical terms, titles of external works (books, films, source documents), and recurring voice phrases. Within the LDS document itself, italicized phrases in a Why section signal voice that runs across standards. {review}
+- **Default.** Bold and italics are not layered on the same phrase to compound emphasis. {auto}
+
+Within a page, emphasis stays sparse enough that emphasized items genuinely stand out. See Emphasis as Semantic.
 
 ## Cross-cuts
 

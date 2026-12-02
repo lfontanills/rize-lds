@@ -591,6 +591,7 @@
       "title": "Emphasis as Semantic",
       "section": "§5 Accessibility",
       "subsection": [],
+      "owner": "academic-operations",
       "status": "Stable",
       "classification": "Compliance Requirement",
       "applies_to": [
@@ -604,13 +605,46 @@
       ],
       "pipeline_links": [],
       "notion_url": "https://app.notion.com/p/3720538d03838045b794c805369872a0",
-      "notion_last_edited": "2026-06-01T21:09:13.302Z"
+      "notion_last_edited": "2026-06-01T21:09:13.302Z",
+      "summary": "Bold and italics are used for emphasis with semantic meaning — key terms, important warnings, titles, technical terms. They are not used as visual decoration. If everything is bold, nothing is bold.",
+      "checks": [
+        {
+          "level": "required",
+          "text": "Bold is used for key terms, important warnings, and substantive emphasis.",
+          "method": "review",
+          "tags": [],
+          "notes": []
+        },
+        {
+          "level": "required",
+          "text": "Italics are used for titles, technical terms, and light emphasis (including, in this document, the italicized phrases that signal recurring voice).",
+          "method": "review",
+          "tags": [],
+          "notes": []
+        },
+        {
+          "level": "default",
+          "text": "Within a page, emphasis is sparse enough that the emphasized items genuinely stand out.",
+          "method": "review",
+          "tags": [],
+          "notes": []
+        }
+      ],
+      "context": [
+        {
+          "text": "Emphasis isn't used as a substitute for heading structure or list structure. See Heading Hierarchy.",
+          "method": null,
+          "tags": []
+        }
+      ],
+      "recommended": []
     },
     {
       "id": "emphasis-discipline",
       "title": "Emphasis Discipline",
       "section": "§6 Formatting & Style",
       "subsection": [],
+      "owner": "learning-and-ai",
       "status": "Stable",
       "classification": "Design Standard",
       "applies_to": [
@@ -625,7 +659,39 @@
       ],
       "pipeline_links": [],
       "notion_url": "https://app.notion.com/p/3720538d0383808fa3daea46996bad96",
-      "notion_last_edited": "2026-07-09T22:27:11.955Z"
+      "notion_last_edited": "2026-07-09T22:27:11.955Z",
+      "summary": "Within Rize courses, **bold** is used for course-content references and key terms or warnings; *italics* are used for technical terms, titles of external works, and recurring voice phrases. The two are not interchangeable.",
+      "checks": [
+        {
+          "level": "default",
+          "text": "**Bold** for course-content references (activity names, resource names, unit references — see References in Course Content), key terms, and substantive warnings.",
+          "method": "review",
+          "tags": [],
+          "notes": []
+        },
+        {
+          "level": "default",
+          "text": "*Italics* for technical terms, titles of external works (books, films, source documents), and recurring voice phrases. Within the LDS document itself, italicized phrases in a Why section signal voice that runs across standards.",
+          "method": "review",
+          "tags": [],
+          "notes": []
+        },
+        {
+          "level": "default",
+          "text": "Bold and italics are not layered on the same phrase to compound emphasis.",
+          "method": "auto",
+          "tags": [],
+          "notes": []
+        }
+      ],
+      "context": [
+        {
+          "text": "Within a page, emphasis stays sparse enough that emphasized items genuinely stand out. See Emphasis as Semantic.",
+          "method": null,
+          "tags": []
+        }
+      ],
+      "recommended": []
     },
     {
       "id": "exam-use",
@@ -1121,6 +1187,7 @@
       "title": "Heading Hierarchy",
       "section": "§5 Accessibility",
       "subsection": [],
+      "owner": "academic-operations",
       "status": "Stable",
       "classification": "Compliance Requirement",
       "applies_to": [
@@ -1134,13 +1201,33 @@
       ],
       "pipeline_links": [],
       "notion_url": "https://app.notion.com/p/3720538d0383809f9223d831d406ec45",
-      "notion_last_edited": "2026-07-09T22:05:46.400Z"
+      "notion_last_edited": "2026-07-09T22:05:46.400Z",
+      "summary": "Headings are used to structure content hierarchically on a page (not for visual styling). H2 for top-level sections within a page, H3 for sub-sections under H2, H4 for sub-sections under H3. Heading levels are never skipped.",
+      "checks": [
+        {
+          "level": "required",
+          "text": "Within a page, headings follow H2 → H3 → H4 in nested order. H1 is the page title (implicit, set by the platform). No heading level is skipped.",
+          "method": "auto",
+          "tags": [],
+          "notes": []
+        },
+        {
+          "level": "required",
+          "text": "Visual emphasis (bold, italics, size increase) is not used as a substitute for heading structure.",
+          "method": "review",
+          "tags": [],
+          "notes": []
+        }
+      ],
+      "context": [],
+      "recommended": []
     },
     {
       "id": "hyperlink-text",
       "title": "Hyperlink Text",
       "section": "§5 Accessibility",
       "subsection": [],
+      "owner": "academic-operations",
       "status": "Stable",
       "classification": "Compliance Requirement",
       "applies_to": [
@@ -1154,7 +1241,26 @@
       ],
       "pipeline_links": [],
       "notion_url": "https://app.notion.com/p/3720538d038380398ee6dd3c5ecaef57",
-      "notion_last_edited": "2026-07-09T22:07:16.059Z"
+      "notion_last_edited": "2026-07-09T22:07:16.059Z",
+      "summary": "Hyperlink text describes the link's destination or purpose. \"Click here,\" \"read more,\" \"this link,\" and bare URLs are not used as link text.",
+      "checks": [
+        {
+          "level": "required",
+          "text": "Every hyperlink's visible text describes what the link is or where it goes — never \"click here,\" \"read more,\" \"this link,\" or a bare URL.",
+          "method": "auto+review",
+          "tags": [],
+          "notes": []
+        },
+        {
+          "level": "default",
+          "text": "Where the linked resource has a title, the link text matches the title.",
+          "method": "auto+review",
+          "tags": [],
+          "notes": []
+        }
+      ],
+      "context": [],
+      "recommended": []
     },
     {
       "id": "image-alt-text",
@@ -1222,6 +1328,7 @@
       "title": "Image Quality",
       "section": "§5 Accessibility",
       "subsection": [],
+      "owner": "engineering",
       "status": "Stable",
       "classification": "Platform Requirement",
       "applies_to": [
@@ -1235,7 +1342,33 @@
       ],
       "pipeline_links": [],
       "notion_url": "https://app.notion.com/p/3720538d03838027b639d4e35ae64837",
-      "notion_last_edited": "2026-06-01T21:09:16.345Z"
+      "notion_last_edited": "2026-06-01T21:09:16.345Z",
+      "summary": "Images are sized appropriately for the rendering context. Minimum width for images displayed in the content area is 558 pixels. Images are saved in `.png` or `.jpg` format.",
+      "checks": [
+        {
+          "level": "required",
+          "text": "Informational images are at least 558 pixels wide at their largest dimension.",
+          "method": "auto",
+          "tags": [],
+          "notes": []
+        },
+        {
+          "level": "required",
+          "text": "Image format is `.png` (for diagrams, screenshots, and graphics with sharp edges) or `.jpg` (for photographs).",
+          "method": "auto",
+          "tags": [],
+          "notes": []
+        }
+      ],
+      "context": [],
+      "recommended": [
+        {
+          "text": "Images embedded at sizes much larger than necessary (a 4000-pixel image rendered at 600 pixels) waste bandwidth without accessibility benefit. Size to the rendering context.",
+          "method": null,
+          "tags": [],
+          "group": null
+        }
+      ]
     },
     {
       "id": "learning-outcome-assessment-frequency",
@@ -1282,6 +1415,7 @@
       "title": "Lists",
       "section": "§5 Accessibility",
       "subsection": [],
+      "owner": "academic-operations",
       "status": "Stable",
       "classification": "Compliance Requirement",
       "applies_to": [
@@ -1295,7 +1429,26 @@
       ],
       "pipeline_links": [],
       "notion_url": "https://app.notion.com/p/3720538d038380a6a437f6ff3be34242",
-      "notion_last_edited": "2026-07-09T22:07:17.224Z"
+      "notion_last_edited": "2026-07-09T22:07:17.224Z",
+      "summary": "Ordered and unordered lists use the editor's built-in list tools, not manual dashes, asterisks, or numbering typed inline. Lists are reserved for content that is genuinely a list — items at the same level of meaning — not used as a visual layout device.",
+      "checks": [
+        {
+          "level": "required",
+          "text": "Lists are created using the editor's list-formatting tools — not manual dashes (`-`), asterisks (`*`), or typed-in numbering.",
+          "method": "auto",
+          "tags": [],
+          "notes": []
+        },
+        {
+          "level": "default",
+          "text": "Single-item \"lists\" are not used as visual layout devices.",
+          "method": "auto",
+          "tags": [],
+          "notes": []
+        }
+      ],
+      "context": [],
+      "recommended": []
     },
     {
       "id": "no-group-work",
@@ -1586,6 +1739,7 @@
       "title": "PDF Accessibility",
       "section": "§5 Accessibility",
       "subsection": [],
+      "owner": "academic-operations",
       "status": "Stable",
       "classification": "Compliance Requirement",
       "applies_to": [
@@ -1599,7 +1753,33 @@
       ],
       "pipeline_links": [],
       "notion_url": "https://app.notion.com/p/3720538d03838093b105faf540f91afd",
-      "notion_last_edited": "2026-07-09T22:05:53.153Z"
+      "notion_last_edited": "2026-07-09T22:05:53.153Z",
+      "summary": "PDFs are avoided where an accessible alternative exists. When a PDF must be used, the PDF is itself accessible — text is selectable (not a scanned image), tables are properly tagged, and the document has a logical reading order.",
+      "checks": [
+        {
+          "level": "default",
+          "text": "Where a web version of a source exists, the resource links to the web version, not a PDF.",
+          "method": "review",
+          "tags": [],
+          "notes": []
+        },
+        {
+          "level": "default",
+          "text": "Where a custom resource would otherwise be a PDF, it's authored as a resource page in the platform (HTML).",
+          "method": "review",
+          "tags": [],
+          "notes": []
+        },
+        {
+          "level": "required",
+          "text": "Where a PDF is genuinely necessary (a downloadable template, a publisher-issued document), the PDF passes a basic accessibility check: text is selectable, tables are tagged, reading order is logical, alt text is present on figures.",
+          "method": "review",
+          "tags": [],
+          "notes": []
+        }
+      ],
+      "context": [],
+      "recommended": []
     },
     {
       "id": "peer-review-grading",
@@ -2020,6 +2200,7 @@
       "title": "References in Course Content",
       "section": "§6 Formatting & Style",
       "subsection": [],
+      "owner": "learning-and-ai",
       "status": "Stable",
       "classification": "Design Standard",
       "applies_to": [
@@ -2034,7 +2215,36 @@
       ],
       "pipeline_links": [],
       "notion_url": "https://app.notion.com/p/3720538d038380a6b8ecf013e64abe69",
-      "notion_last_edited": "2026-07-09T22:27:13.872Z"
+      "notion_last_edited": "2026-07-09T22:27:13.872Z",
+      "summary": "When course content points to another part of the course — an assignment from a resource, a resource from a step, an earlier unit from the current one — the reference uses the **descriptive name in bold**.",
+      "checks": [
+        {
+          "level": "default",
+          "text": "Cross-references to activities, resources, or units use the descriptive name in **bold.** Examples:",
+          "method": "review",
+          "tags": [],
+          "notes": [
+            "A step description referencing a resource: \"Review **Scaling Recipes for Your Event** before starting Step 3.\"",
+            "A resource page referencing an upcoming assignment: \"You'll apply this in **Final Project Proposal: Pitching Your Campaign**.\"",
+            "A cross-unit reference: \"**Scaling Recipes for Your Event** (from Unit 3) — use the conversion table for this unit's work.\""
+          ]
+        },
+        {
+          "level": "default",
+          "text": "Hyperlinked references still follow the bold convention; the hyperlink text itself follows the Accessibility hub.",
+          "method": "review",
+          "tags": [],
+          "notes": []
+        }
+      ],
+      "context": [
+        {
+          "text": "See Hyperlink Text.",
+          "method": null,
+          "tags": []
+        }
+      ],
+      "recommended": []
     },
     {
       "id": "resource-naming",
@@ -2259,6 +2469,7 @@
       "title": "Rich-Text Spacing",
       "section": "§6 Formatting & Style",
       "subsection": [],
+      "owner": "learning-and-ai",
       "status": "Stable",
       "classification": "Design Standard",
       "applies_to": [
@@ -2273,7 +2484,33 @@
       ],
       "pipeline_links": [],
       "notion_url": "https://app.notion.com/p/3720538d03838010951df154137908d0",
-      "notion_last_edited": "2026-07-09T22:27:13.553Z"
+      "notion_last_edited": "2026-07-09T22:27:13.553Z",
+      "summary": "Rich-text content uses single line breaks between paragraphs and after headings. Empty content blocks are not used as spacing devices.",
+      "checks": [
+        {
+          "level": "default",
+          "text": "Single line breaks between paragraphs. No double or triple line breaks for visual spacing.",
+          "method": "auto",
+          "tags": [],
+          "notes": []
+        },
+        {
+          "level": "default",
+          "text": "Single line break after a heading, then the content.",
+          "method": "auto",
+          "tags": [],
+          "notes": []
+        },
+        {
+          "level": "default",
+          "text": "Where breathing room is needed between sections, use a heading or a horizontal rule — not empty content blocks. No whitespace-only text blocks.",
+          "method": "auto",
+          "tags": [],
+          "notes": []
+        }
+      ],
+      "context": [],
+      "recommended": []
     },
     {
       "id": "right-sized-rubric",
@@ -2700,6 +2937,7 @@
       "title": "Table Accessibility",
       "section": "§5 Accessibility",
       "subsection": [],
+      "owner": "academic-operations",
       "status": "Stable",
       "classification": "Compliance Requirement",
       "applies_to": [
@@ -2713,7 +2951,33 @@
       ],
       "pipeline_links": [],
       "notion_url": "https://app.notion.com/p/3720538d0383803aaa17ef7d304dde9a",
-      "notion_last_edited": "2026-07-09T22:05:54.379Z"
+      "notion_last_edited": "2026-07-09T22:05:54.379Z",
+      "summary": "Tables embedded in resources, syllabi, or rich-text fields have a title and alt text describing the table's purpose. Tables use header rows. Tables are not used as a layout mechanism for non-tabular content.",
+      "checks": [
+        {
+          "level": "required",
+          "text": "Every embedded table has a title and alt text describing what the table contains.",
+          "method": "auto+review",
+          "tags": [],
+          "notes": []
+        },
+        {
+          "level": "required",
+          "text": "Tables use a header row that the platform recognizes as such.",
+          "method": "auto",
+          "tags": [],
+          "notes": []
+        },
+        {
+          "level": "required",
+          "text": "Tables are used for tabular data — values arranged in rows and columns where position carries meaning. They are not used for visual layout.",
+          "method": "review",
+          "tags": [],
+          "notes": []
+        }
+      ],
+      "context": [],
+      "recommended": []
     },
     {
       "id": "templates",
@@ -3000,6 +3264,7 @@
       "title": "Video and Audio Accessibility",
       "section": "§5 Accessibility",
       "subsection": [],
+      "owner": "academic-operations",
       "status": "Stable",
       "classification": "Compliance Requirement",
       "applies_to": [
@@ -3013,7 +3278,33 @@
       ],
       "pipeline_links": [],
       "notion_url": "https://app.notion.com/p/3720538d038380d8b538c94d1acbe4c1",
-      "notion_last_edited": "2026-06-01T20:28:34.598Z"
+      "notion_last_edited": "2026-06-01T20:28:34.598Z",
+      "summary": "Videos used in the course have captions. Where the video is hosted as a content item, alt text on the thumbnail describes what the video shows; alt text is never blank or whitespace-only. Audio-only content has a transcript.",
+      "checks": [
+        {
+          "level": "required",
+          "text": "Every video used in the course has captions (provided by the video platform or generated by the host).",
+          "method": "review",
+          "tags": [],
+          "notes": []
+        },
+        {
+          "level": "required",
+          "text": "Every video content item with a thumbnail has descriptive alt text on the thumbnail — never blank, never a whitespace string.",
+          "method": "auto+review",
+          "tags": [],
+          "notes": []
+        },
+        {
+          "level": "required",
+          "text": "Every audio-only resource has a transcript available.",
+          "method": "review",
+          "tags": [],
+          "notes": []
+        }
+      ],
+      "context": [],
+      "recommended": []
     }
   ]
 }

@@ -2,6 +2,7 @@
 title: Heading Hierarchy
 section: §5 Accessibility
 subsection: []
+owner: academic-operations
 status: Stable
 classification: Compliance Requirement
 applies_to:
@@ -26,9 +27,8 @@ Screen readers use heading structure to let students navigate a page — "jump t
 
 ## What compliance looks like
 
-- Within a page, headings follow H2 → H3 → H4 in nested order. H1 is the page title (implicit, set by the platform).
-- No heading level is skipped.
-- Visual emphasis (bold, italics, size increase) is not used as a substitute for heading structure.
+- **Required.** Within a page, headings follow H2 → H3 → H4 in nested order. H1 is the page title (implicit, set by the platform). No heading level is skipped. {auto}
+- **Required.** Visual emphasis (bold, italics, size increase) is not used as a substitute for heading structure. {review}
 
 ## Cross-cuts
 

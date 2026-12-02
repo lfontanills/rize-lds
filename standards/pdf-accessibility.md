@@ -2,6 +2,7 @@
 title: PDF Accessibility
 section: §5 Accessibility
 subsection: []
+owner: academic-operations
 status: Stable
 classification: Compliance Requirement
 applies_to:
@@ -26,9 +27,9 @@ PDFs are commonly inaccessible — scanned-image PDFs are unreadable to screen r
 
 ## What compliance looks like
 
-- Where a web version of a source exists, the resource links to the web version, not a PDF.
-- Where a custom resource would otherwise be a PDF, it's authored as a resource page in the platform (HTML).
-- Where a PDF is genuinely necessary (a downloadable template, a publisher-issued document), the PDF passes a basic accessibility check: text is selectable, tables are tagged, reading order is logical, alt text is present on figures.
+- **Default.** Where a web version of a source exists, the resource links to the web version, not a PDF. {review}
+- **Default.** Where a custom resource would otherwise be a PDF, it's authored as a resource page in the platform (HTML). {review}
+- **Required.** Where a PDF is genuinely necessary (a downloadable template, a publisher-issued document), the PDF passes a basic accessibility check: text is selectable, tables are tagged, reading order is logical, alt text is present on figures. {review}
 
 ## Cross-cuts
 

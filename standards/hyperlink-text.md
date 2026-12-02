@@ -2,6 +2,7 @@
 title: Hyperlink Text
 section: §5 Accessibility
 subsection: []
+owner: academic-operations
 status: Stable
 classification: Compliance Requirement
 applies_to:
@@ -26,8 +27,8 @@ Screen readers can be configured to read links out of context — for example, l
 
 ## What compliance looks like
 
-- Every hyperlink's visible text describes what the link is or where it goes — never "click here," "read more," "this link," or a bare URL.
-- Where the linked resource has a title, the link text matches the title.
+- **Required.** Every hyperlink's visible text describes what the link is or where it goes — never "click here," "read more," "this link," or a bare URL. {auto; review}
+- **Default.** Where the linked resource has a title, the link text matches the title. {auto; review}
 
 ## Cross-cuts
 

@@ -2,6 +2,7 @@
 title: Image Quality
 section: §5 Accessibility
 subsection: []
+owner: engineering
 status: Stable
 classification: Platform Requirement
 applies_to:
@@ -26,9 +27,12 @@ Images that render too small at standard zoom levels are inaccessible to student
 
 ## What compliance looks like
 
-- Informational images are at least 558 pixels wide at their largest dimension.
-  - **Note on file size:** Images embedded at sizes much larger than necessary (a 4000-pixel image rendered at 600 pixels) waste bandwidth without accessibility benefit. Size to the rendering context.
-- Image format is `.png` (for diagrams, screenshots, and graphics with sharp edges) or `.jpg` (for photographs).
+- **Required.** Informational images are at least 558 pixels wide at their largest dimension. {auto}
+- **Required.** Image format is `.png` (for diagrams, screenshots, and graphics with sharp edges) or `.jpg` (for photographs). {auto}
+
+## Recommended
+
+- Images embedded at sizes much larger than necessary (a 4000-pixel image rendered at 600 pixels) waste bandwidth without accessibility benefit. Size to the rendering context.
 
 ## Cross-cuts
 

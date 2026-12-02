@@ -2,6 +2,7 @@
 title: References in Course Content
 section: §6 Formatting & Style
 subsection: []
+owner: learning-and-ai
 status: Stable
 classification: Design Standard
 applies_to:
@@ -26,11 +27,13 @@ A bold descriptive name does three things at once: students can scan and identif
 
 ## What compliance looks like
 
-- Cross-references to activities, resources, or units use the descriptive name in **bold.** Examples:
+- **Default.** Cross-references to activities, resources, or units use the descriptive name in **bold.** Examples: {review}
   - A step description referencing a resource: "Review **Scaling Recipes for Your Event** before starting Step 3."
   - A resource page referencing an upcoming assignment: "You'll apply this in **Final Project Proposal: Pitching Your Campaign**."
   - A cross-unit reference: "**Scaling Recipes for Your Event** (from Unit 3) — use the conversion table for this unit's work."
-- Hyperlinked references still follow the bold convention; the hyperlink text itself follows the Accessibility hub.
+- **Default.** Hyperlinked references still follow the bold convention; the hyperlink text itself follows the Accessibility hub. {review}
+
+See Hyperlink Text.
 
 ## Cross-cuts
 

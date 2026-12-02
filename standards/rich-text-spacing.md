@@ -2,6 +2,7 @@
 title: Rich-Text Spacing
 section: §6 Formatting & Style
 subsection: []
+owner: learning-and-ai
 status: Stable
 classification: Design Standard
 applies_to:
@@ -26,11 +27,9 @@ Inconsistent spacing — double or triple line breaks, sequences of empty paragr
 
 ## What compliance looks like
 
-- Single line breaks between paragraphs.
-- Single line break after a heading, then the content.
-- No double or triple line breaks for visual spacing.
-- Where breathing room is needed between sections, use a heading or a horizontal rule — not empty content blocks.
-- No whitespace-only text blocks.
+- **Default.** Single line breaks between paragraphs. No double or triple line breaks for visual spacing. {auto}
+- **Default.** Single line break after a heading, then the content. {auto}
+- **Default.** Where breathing room is needed between sections, use a heading or a horizontal rule — not empty content blocks. No whitespace-only text blocks. {auto}
 
 ## Cross-cuts
 

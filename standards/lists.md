@@ -2,6 +2,7 @@
 title: Lists
 section: §5 Accessibility
 subsection: []
+owner: academic-operations
 status: Stable
 classification: Compliance Requirement
 applies_to:
@@ -26,8 +27,8 @@ Screen readers announce list structure ("list with 5 items") so users with scree
 
 ## What compliance looks like
 
-- Lists are created using the editor's list-formatting tools — not manual dashes (`-`), asterisks (`*`), or typed-in numbering.
-- Single-item "lists" are not used as visual layout devices.
+- **Required.** Lists are created using the editor's list-formatting tools — not manual dashes (`-`), asterisks (`*`), or typed-in numbering. {auto}
+- **Default.** Single-item "lists" are not used as visual layout devices. {auto}
 
 ## Cross-cuts
 

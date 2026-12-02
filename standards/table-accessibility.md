@@ -2,6 +2,7 @@
 title: Table Accessibility
 section: §5 Accessibility
 subsection: []
+owner: academic-operations
 status: Stable
 classification: Compliance Requirement
 applies_to:
@@ -26,9 +27,9 @@ Screen readers announce table structure to help users navigate cell-by-cell. A t
 
 ## What compliance looks like
 
-- Every embedded table has a title and alt text describing what the table contains.
-- Tables use a header row that the platform recognizes as such.
-- Tables are used for tabular data — values arranged in rows and columns where position carries meaning. They are not used for visual layout.
+- **Required.** Every embedded table has a title and alt text describing what the table contains. {auto; review}
+- **Required.** Tables use a header row that the platform recognizes as such. {auto}
+- **Required.** Tables are used for tabular data — values arranged in rows and columns where position carries meaning. They are not used for visual layout. {review}
 
 ## Cross-cuts
 
