@@ -46,7 +46,7 @@ Options and reasoning: [Step 2: How to organize the standards](https://claude.ai
    - Psyque calls these "documents".
    - Quizzes, exams and problem sets are distinct document types (Matt, 2026-12-01).
 3. **Permanent IDs:** file names (`turn-in-quality`), the same slugs Workbench already uses.
-4. **Notion's Subsection and Cross-cuts properties:** kept as they are; decide in step 3.
+4. **Notion's Subsection and Cross-cuts properties:** dropped in step 3, on 2026-12-02. Kept one theme, `ai-aware`.
 
 ### 3. Architecture
 
@@ -66,7 +66,7 @@ Options and reasoning: [Step 2: How to organize the standards](https://claude.ai
 4. Claude converts the rest mechanically. Laura checks levels and tags one area at a time.
 5. Build a viewer that IDs can filter by course type.
 
-**Progress:** pilot ✅; course plan ✅ (2026-12-01); unit ✅; assignment and discussion ✅; quiz/exam/problem set ✅; resource ✅; rubric ✅ (2026-12-02). Next: every page, then the viewer. Working rules from the reviews so far:
+**Progress:** pilot ✅; course plan ✅ (2026-12-01); unit ✅; assignment and discussion ✅; quiz/exam/problem set ✅; resource ✅; rubric ✅; every page ✅ (2026-12-02). **All 62 converted:** 33 Required, 132 Default, 38 Recommended. Notion's Subsection and Cross-cuts properties were dropped; an `ai-aware` theme was kept. Next: the viewer. Working rules from the reviews so far:
 - **Duplicates:** a check that repeats another standard becomes a cross-reference ("→ See …").
 - **No notes:** a note is folded into its check or cut, unless it's a cross-reference.
 - **Scope lines:** "Applies to…" lines are cut, because object tags cover them.
@@ -106,8 +106,7 @@ Items that came up early and belong to a later step:
 - **(Step 4)** Rob Lucas's 10/29 edits to the 300-level guidance docs. Drive shows no content change to compare; check Version history or ask Rob.
 - **(Step 4)** The AI Assignment rule and the list of items removed in F26: Ac Ops content, or a repo rule?
 - **(Step 4)** Kate's Pillars project-template conflict (C18), unverified.
-- **(Step 3)** The CM Tracker's owner.
-- **(Step 3)** Keep, drop or replace Notion's Subsection and Cross-cuts properties, now that object tags exist.
+- **(Step 4, July template work)** The CM Tracker's owner.
 - **(Step 4)** No problem-set standards exist yet. Right-Sized Rubric says exam and problem-set standards are pending in the Standards Pipeline.
 - **(When Matt confirms)** Swap the placeholder object names for Psyque's exact document type names: a find-and-replace across `objects.yaml` and the standards' frontmatter.
 - **(Step 4)** Context Quality: Laura will add the revision spec doc, which may have more or better Context guidance. The standard keeps its current check until then.
