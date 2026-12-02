@@ -141,7 +141,6 @@ Items that came up early and belong to a later step:
 - **⏰ Reminder for Laura:** import the new skills model, then revisit Skill Mapping with Rubrics. Its checks stay Default, owned by Product, until then. Assignment Guidelines' "Key skills are named…" goes with it.
 - **(Step 4, Notion guidance pages)** Skill Mapping's workflow pointer to "Skill Mapping Guidance for IDs" was cut on 12/2.
 - **(LD-PIL pass, LD-PIL-18)** Whether Revision 5's long-reading trigger and Revision 3's 200-word Context cap extend to Pillars. Pathways-only until then.
-- **(Tell Samuel / Workbench)** Dropped from the standards (12/2), so Workbench should stop citing them as LDS: LD-PIL-07A, 08, 13, 16, 17, 21, LD-PIL-09's exam-primary part, WB-PSET-SIZE, WB-EXAM-POOL, Appendix B. LD-PIL-17 is dropped. Workbench still builds peer-review discussions from it (templates, a staggered-due-date script check, a Unit 14 ruling).
 - **(Psyque pass)** How career milestones are built: universal docs placed by reference, never edited or copied, no due week, the same doc in 14W and 8W (LD-PIL-11's S27 update). Product's job; check whether Psyque enforces it.
 - **(Build Guides / Psyque pass)** Kate's "Configuring Honorlock for Exams" build guide; Practice Exam's "forthcoming" link points to it.
 - **(July template pass)** Kate's "fixed components at a glance (for F26 Pathways)": 1,000 points, act map, final-project stages and points, skills on rubric criteria.
