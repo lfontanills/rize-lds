@@ -98,7 +98,7 @@ Go one source at a time. Each pass ends in new tagged checks, flags, or "no chan
   - New standard Reading Guides; Turn In ↔ Steps check; Context Quality's Why, "real framing" line and no-summarizing check. Kate's "sentence connects…" line stays cut. Practice Exam unchanged.
 - **LD-PIL layer, in progress** (Laura: "a: Kate first, LD-PIL fills gaps"). Going slowly: one or two LD-PIL standards per short review doc. Rulings: `sources/rulings/2026-12-02-ld-pil.md`; frozen source: `sources/workbench/`.
   - Review 1 ✅ LD-PIL-10, LD-PIL-15 (quizzes and exams): [review doc](https://claude.ai/artifact/17Tp9JVYC9cNNknEsH3Hbu).
-  - Review 2 ✅ LD-PIL-17, LD-PIL-11 (peer review, career milestones): [review doc](https://claude.ai/artifact/TiVeZnFapE9zcubpbdy3NA).
+  - Review 2 ✅ LD-PIL-17, LD-PIL-11 (peer review, career milestones): [review doc](https://claude.ai/artifact/TiVeZnFapE9zcubpbdy3NA). LD-PIL-17 dropped: "that standard shouldn't exist and was a mistake."
   - Background: Workbench's `standards/standards.md`: 22 LD-PIL standards, 3 LD-GEN principles, 4 Workbench rules, plus `dev/docs/pillars-port-conflicts.md`. One Catalog area at a time, as in step 3; each rule folds into a Catalog standard as `pillars`-tagged checks or becomes a new standard; Kate wins conflicts. This replaces source 1 above.
 
 ### 5. Release
@@ -140,6 +140,7 @@ Items that came up early and belong to a later step:
 - **⏰ Reminder for Laura:** import the new skills model, then revisit Skill Mapping with Rubrics. Its checks stay Default, owned by Product, until then. Assignment Guidelines' "Key skills are named…" goes with it.
 - **(Step 4, Notion guidance pages)** Skill Mapping's workflow pointer to "Skill Mapping Guidance for IDs" was cut on 12/2.
 - **(LD-PIL pass, LD-PIL-18)** Whether Revision 5's long-reading trigger and Revision 3's 200-word Context cap extend to Pillars. Pathways-only until then.
+- **(Tell Samuel / Workbench)** LD-PIL-17 is dropped. Workbench still builds peer-review discussions from it (templates, a staggered-due-date script check, a Unit 14 ruling).
 - **(Psyque pass)** How career milestones are built: universal docs placed by reference, never edited or copied, no due week, the same doc in 14W and 8W (LD-PIL-11's S27 update). Product's job; check whether Psyque enforces it.
 - **(Build Guides / Psyque pass)** Kate's "Configuring Honorlock for Exams" build guide; Practice Exam's "forthcoming" link points to it.
 - **(July template pass)** Kate's "fixed components at a glance (for F26 Pathways)": 1,000 points, act map, final-project stages and points, skills on rubric criteria.
