@@ -3,6 +3,7 @@ title: Quiz Question Design
 section: §2 Activities & Assessments
 subsection:
 - Quizzes & Exams
+owner: learning-and-ai
 status: Stable
 classification: Design Standard
 applies_to:
@@ -26,9 +27,13 @@ The two-attempts policy only does pedagogical work if students learn something b
 
 ## What compliance looks like
 
-- Every question is mapped to at least one learning outcome. In cert-exam-prep courses (Pillars proper and select Pathways cert courses), questions map to KLOs. In portfolio/applied Pathways courses with quiz content, questions map to CLOs.
-- Every question provides negative response text shown between attempts when a student answers incorrectly.
-- The negative response text points to the specific resource students should review before re-attempting.
+- **Default.** Every question is mapped to at least one learning outcome. In cert-exam-prep courses (Pillars proper and select Pathways cert courses), questions map to KLOs. In portfolio/applied Pathways courses with quiz content, questions map to CLOs. {auto}
+- **Default.** Every question provides negative response text shown between attempts when a student answers incorrectly. {auto}
+- **Default.** The negative response text points to the specific resource students should review before re-attempting. {review}
+
+## Recommended
+
+- Positive or neutral text is optional but recommended.
 
 ## Cross-cuts
 

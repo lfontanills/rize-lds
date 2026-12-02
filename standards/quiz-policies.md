@@ -3,6 +3,7 @@ title: Quiz Policies
 section: §2 Activities & Assessments
 subsection:
 - Quizzes & Exams
+owner: learning-and-ai
 status: Stable
 classification: Design Standard
 applies_to:
@@ -30,10 +31,9 @@ Quizzes earn their place by being fast feedback for students and low overhead fo
 
 ## What compliance looks like
 
-- Students get two attempts (or unlimited) on every quiz. Single-attempt quizzes are not used.
-- Quizzes are untimed unless the course is preparing students for a timed certification exam (documented in the framing).
-- All questions use auto-gradable types.
-- If a long-form or file-upload question type is used, the pedagogical justification is documented.
+- **Default.** Students get two attempts (or unlimited) on every quiz. Single-attempt quizzes are not used. {auto}
+- **Default.** Quizzes are untimed unless the course is preparing students for a timed certification exam (documented in the framing). {auto}
+- **Default.** All questions use auto-gradable types. {auto}
 
 ## Cross-cuts
 

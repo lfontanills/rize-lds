@@ -3,6 +3,7 @@ title: Exam Use
 section: §2 Activities & Assessments
 subsection:
 - Quizzes & Exams
+owner: learning-and-ai
 status: Interim
 classification: Design Standard
 applies_to:
@@ -30,10 +31,10 @@ An exam makes a claim: *this measures what you've learned — one shot, under co
 
 ## What compliance looks like
 
-- In Pathways, `exam` documents exist only in cert-prep courses (ASM, CFP); everything else uses `quiz`.
-- No single-attempt quizzes, anywhere, in any product.
-- Exams sit in the **Exams** assignment group; summative feedback — comments never reference a "next attempt."
-- In Pillars, exam use is justified by field norms — the interim Pillars standards will make this concrete.
+- **Default.** In Pathways, `exam` documents exist only in cert-prep courses (ASM, CFP); everything else uses `quiz`. {auto; pathways}
+- **Default.** Exams sit in the **Exams** assignment group; summative feedback — comments never reference a "next attempt." {auto; review}
+
+No single-attempt quizzes, anywhere, in any product. See Quiz Policies.
 
 ## See also
 
@@ -44,4 +45,4 @@ An exam makes a claim: *this measures what you've learned — one shot, under co
 
 # Open Item(s)
 
-None
+- In Pillars, exam use is justified by field norms — the interim Pillars standards will make this concrete.

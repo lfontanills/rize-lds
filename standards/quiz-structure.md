@@ -3,6 +3,7 @@ title: Quiz Structure
 section: §2 Activities & Assessments
 subsection:
 - Quizzes & Exams
+owner: learning-and-ai
 status: Stable
 classification: Design Standard
 applies_to:
@@ -26,10 +27,11 @@ A quiz is a contained learning artifact. The student arrives, reads what the qui
 
 ## What compliance looks like
 
-- The quiz title is descriptive — readers know what the quiz covers from the title alone.
-- The framing names the course topics the quiz covers and lists the resources students should review to do well, by descriptive name.
-- The framing names any prerequisite work students should complete before attempting the quiz.
-- All graded content lives in the questions, not the framing.
+- **Default.** The framing names the course topics the quiz covers and lists the resources students should review to do well, by descriptive name. {auto; review}
+- **Default.** The framing names any prerequisite work students should complete before attempting the quiz. {review}
+- **Default.** All graded content lives in the questions, not the framing. {review}
+
+The quiz title is descriptive — readers know what the quiz covers from the title alone. See Activity Naming.
 
 ## Cross-cuts
 

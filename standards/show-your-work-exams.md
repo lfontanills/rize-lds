@@ -3,6 +3,7 @@ title: Show Your Work (Exams)
 section: §2 Activities & Assessments
 subsection:
 - Quizzes & Exams
+owner: learning-and-ai
 status: null
 classification: Design Standard
 applies_to:
@@ -25,9 +26,9 @@ The toggle drives a dedicated work-capture screen in the exam UI. The platform r
 
 ## What compliance looks like
 
-- Every prompt that says "show your work" has the toggle on — and every toggled question's prompt actually asks for work.
-- SYW questions sit in the exam's final section(s); read in exam order, toggle states form one unbroken block of "on" ending at the last question.
-- No Work Submission / Upload Your Work sections, and no File Upload questions doing work-submission duty.
+- **Default.** Every prompt that says "show your work" has the toggle on — and every toggled question's prompt actually asks for work. {auto; review}
+- **Required.** SYW questions sit in the exam's final section(s); read in exam order, toggle states form one unbroken block of "on" ending at the last question. {auto}
+- **Default.** No Work Submission / Upload Your Work sections, and no File Upload questions doing work-submission duty. {auto}
 
 ## Cross-cuts
 

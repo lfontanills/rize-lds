@@ -585,6 +585,7 @@
       "subsection": [
         "Quizzes & Exams"
       ],
+      "owner": "learning-and-ai",
       "status": "Interim",
       "classification": "Design Standard",
       "applies_to": [
@@ -600,7 +601,33 @@
         "https://app.notion.com/p/3980538d038381c2a0f6fb6e86d7bd71"
       ],
       "notion_url": "https://app.notion.com/p/3980538d0383813bb06cd3d7c1c8602e",
-      "notion_last_edited": "2026-07-09T21:34:04.787Z"
+      "notion_last_edited": "2026-07-09T21:34:04.787Z",
+      "checks": [
+        {
+          "level": "default",
+          "text": "In Pathways, `exam` documents exist only in cert-prep courses (ASM, CFP); everything else uses `quiz`.",
+          "method": "auto",
+          "tags": [
+            "pathways"
+          ],
+          "notes": []
+        },
+        {
+          "level": "default",
+          "text": "Exams sit in the **Exams** assignment group; summative feedback — comments never reference a \"next attempt.\"",
+          "method": "auto+review",
+          "tags": [],
+          "notes": []
+        }
+      ],
+      "context": [
+        {
+          "text": "No single-attempt quizzes, anywhere, in any product. See Quiz Policies.",
+          "method": null,
+          "tags": []
+        }
+      ],
+      "recommended": []
     },
     {
       "id": "exemplars",
@@ -1493,6 +1520,10 @@
       "subsection": [
         "Quizzes & Exams"
       ],
+      "owner": [
+        "learning-and-ai",
+        "academic-operations"
+      ],
       "status": "Interim",
       "classification": "Design Standard",
       "applies_to": [
@@ -1508,7 +1539,56 @@
         "https://app.notion.com/p/3980538d038381c2a0f6fb6e86d7bd71"
       ],
       "notion_url": "https://app.notion.com/p/3d60538d0383808babb8e760a7c9ecbe",
-      "notion_last_edited": "2026-09-09T19:53:00.554Z"
+      "notion_last_edited": "2026-09-09T19:53:00.554Z",
+      "checks": [
+        {
+          "level": "default",
+          "text": "The course contains the universal Practice Exam `exam` document in Unit 11",
+          "method": "auto",
+          "tags": [
+            "pillars-exam"
+          ],
+          "notes": []
+        },
+        {
+          "level": "default",
+          "text": "The practice exam is graded and worth 10 points",
+          "method": "auto",
+          "tags": [
+            "pillars-exam"
+          ],
+          "notes": []
+        },
+        {
+          "level": "default",
+          "text": "Format parity with the final: if the final has Show Your Work sections, the practice exam has a Show Your Work question; if the final is standard, the practice exam is standard.",
+          "method": "auto",
+          "tags": [
+            "pillars-exam"
+          ],
+          "notes": []
+        },
+        {
+          "level": "default",
+          "text": "Proctoring is set to simulated (not proctored). The Honorlock configuration otherwise matches the final's.",
+          "method": "auto",
+          "tags": [
+            "pillars-exam"
+          ],
+          "notes": []
+        },
+        {
+          "level": "default",
+          "text": "The practice exam's framing tells students its purpose (checking their setup before the final) and what to do if something fails.",
+          "method": "review",
+          "tags": [
+            "pillars-exam"
+          ],
+          "notes": []
+        }
+      ],
+      "context": [],
+      "recommended": []
     },
     {
       "id": "quiz-policies",
@@ -1517,6 +1597,7 @@
       "subsection": [
         "Quizzes & Exams"
       ],
+      "owner": "learning-and-ai",
       "status": "Stable",
       "classification": "Design Standard",
       "applies_to": [
@@ -1535,7 +1616,32 @@
         "https://app.notion.com/p/3980538d038381c2a0f6fb6e86d7bd71"
       ],
       "notion_url": "https://app.notion.com/p/36e0538d038380b5b2a4fc0dbf4a031c",
-      "notion_last_edited": "2026-07-09T21:30:33.389Z"
+      "notion_last_edited": "2026-07-09T21:30:33.389Z",
+      "checks": [
+        {
+          "level": "default",
+          "text": "Students get two attempts (or unlimited) on every quiz. Single-attempt quizzes are not used.",
+          "method": "auto",
+          "tags": [],
+          "notes": []
+        },
+        {
+          "level": "default",
+          "text": "Quizzes are untimed unless the course is preparing students for a timed certification exam (documented in the framing).",
+          "method": "auto",
+          "tags": [],
+          "notes": []
+        },
+        {
+          "level": "default",
+          "text": "All questions use auto-gradable types.",
+          "method": "auto",
+          "tags": [],
+          "notes": []
+        }
+      ],
+      "context": [],
+      "recommended": []
     },
     {
       "id": "quiz-question-design",
@@ -1544,6 +1650,7 @@
       "subsection": [
         "Quizzes & Exams"
       ],
+      "owner": "learning-and-ai",
       "status": "Stable",
       "classification": "Design Standard",
       "applies_to": [
@@ -1556,7 +1663,39 @@
       ],
       "pipeline_links": [],
       "notion_url": "https://app.notion.com/p/36e0538d03838093af0ce79c7fd33900",
-      "notion_last_edited": "2026-07-09T21:30:36.708Z"
+      "notion_last_edited": "2026-07-09T21:30:36.708Z",
+      "checks": [
+        {
+          "level": "default",
+          "text": "Every question is mapped to at least one learning outcome. In cert-exam-prep courses (Pillars proper and select Pathways cert courses), questions map to KLOs. In portfolio/applied Pathways courses with quiz content, questions map to CLOs.",
+          "method": "auto",
+          "tags": [],
+          "notes": []
+        },
+        {
+          "level": "default",
+          "text": "Every question provides negative response text shown between attempts when a student answers incorrectly.",
+          "method": "auto",
+          "tags": [],
+          "notes": []
+        },
+        {
+          "level": "default",
+          "text": "The negative response text points to the specific resource students should review before re-attempting.",
+          "method": "review",
+          "tags": [],
+          "notes": []
+        }
+      ],
+      "context": [],
+      "recommended": [
+        {
+          "text": "Positive or neutral text is optional but recommended.",
+          "method": null,
+          "tags": [],
+          "group": null
+        }
+      ]
     },
     {
       "id": "quiz-structure",
@@ -1565,6 +1704,7 @@
       "subsection": [
         "Quizzes & Exams"
       ],
+      "owner": "learning-and-ai",
       "status": "Stable",
       "classification": "Design Standard",
       "applies_to": [
@@ -1577,7 +1717,38 @@
       ],
       "pipeline_links": [],
       "notion_url": "https://app.notion.com/p/36e0538d03838095819fd098f883d0e8",
-      "notion_last_edited": "2026-07-09T21:30:38.515Z"
+      "notion_last_edited": "2026-07-09T21:30:38.515Z",
+      "checks": [
+        {
+          "level": "default",
+          "text": "The framing names the course topics the quiz covers and lists the resources students should review to do well, by descriptive name.",
+          "method": "auto+review",
+          "tags": [],
+          "notes": []
+        },
+        {
+          "level": "default",
+          "text": "The framing names any prerequisite work students should complete before attempting the quiz.",
+          "method": "review",
+          "tags": [],
+          "notes": []
+        },
+        {
+          "level": "default",
+          "text": "All graded content lives in the questions, not the framing.",
+          "method": "review",
+          "tags": [],
+          "notes": []
+        }
+      ],
+      "context": [
+        {
+          "text": "The quiz title is descriptive — readers know what the quiz covers from the title alone. See Activity Naming.",
+          "method": null,
+          "tags": []
+        }
+      ],
+      "recommended": []
     },
     {
       "id": "references-in-course-content",
@@ -1842,6 +2013,7 @@
       "subsection": [
         "Quizzes & Exams"
       ],
+      "owner": "learning-and-ai",
       "status": null,
       "classification": "Design Standard",
       "applies_to": [
@@ -1853,7 +2025,32 @@
       ],
       "pipeline_links": [],
       "notion_url": "https://app.notion.com/p/3a00538d038381499a91d33527366dcb",
-      "notion_last_edited": "2026-07-17T19:56:20.187Z"
+      "notion_last_edited": "2026-07-17T19:56:20.187Z",
+      "checks": [
+        {
+          "level": "default",
+          "text": "Every prompt that says \"show your work\" has the toggle on — and every toggled question's prompt actually asks for work.",
+          "method": "auto+review",
+          "tags": [],
+          "notes": []
+        },
+        {
+          "level": "required",
+          "text": "SYW questions sit in the exam's final section(s); read in exam order, toggle states form one unbroken block of \"on\" ending at the last question.",
+          "method": "auto",
+          "tags": [],
+          "notes": []
+        },
+        {
+          "level": "default",
+          "text": "No Work Submission / Upload Your Work sections, and no File Upload questions doing work-submission duty.",
+          "method": "auto",
+          "tags": [],
+          "notes": []
+        }
+      ],
+      "context": [],
+      "recommended": []
     },
     {
       "id": "single-topic-unit-coherence",

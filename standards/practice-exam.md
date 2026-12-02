@@ -3,6 +3,9 @@ title: Practice Exam
 section: §2 Activities & Assessments
 subsection:
 - Quizzes & Exams
+owner: 
+- learning-and-ai
+- academic-operations
 status: Interim
 classification: Design Standard
 applies_to:
@@ -27,11 +30,11 @@ The final exam is the highest-weighted deliverable in the course and the first t
 
 ## What compliance looks like
 
-- The course contains the universal Practice Exam `exam` document in Unit 11
-- The practice exam is graded and worth 10 points
-- Format parity with the final: if the final has Show Your Work sections, the practice exam has a Show Your Work question; if the final is standard, the practice exam is standard.
-- Proctoring is set to simulated (not proctored). The Honorlock configuration otherwise matches the final's.
-- The practice exam's framing tells students its purpose (checking their setup before the final) and what to do if something fails.
+- **Default.** The course contains the universal Practice Exam `exam` document in Unit 11 {auto; pillars-exam}
+- **Default.** The practice exam is graded and worth 10 points {auto; pillars-exam}
+- **Default.** Format parity with the final: if the final has Show Your Work sections, the practice exam has a Show Your Work question; if the final is standard, the practice exam is standard. {auto; pillars-exam}
+- **Default.** Proctoring is set to simulated (not proctored). The Honorlock configuration otherwise matches the final's. {auto; pillars-exam}
+- **Default.** The practice exam's framing tells students its purpose (checking their setup before the final) and what to do if something fails. {review; pillars-exam}
 
 ## Cross-cuts
 
