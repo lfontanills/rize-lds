@@ -28,9 +28,7 @@ Students arrive at Rize from many different institutional contexts and bring dif
 
 ## What compliance looks like
 
-- **Required.** Units 1 and 2 contains the onboarding items specified by Academic Operations for the current semester. {review}
-  - Note: The specific onboarding task list is owned by Academic Operations and changes by semester. The Standards commit to the structural slot, not to the contents of that slot.
-  - Note: The bundle may span Units 1–2 by schedule (e.g., F26 places the onboarding survey in Unit 2 on the 14-week schedule). The commitments are the 50-point total and Academic Operations ownership, not a strict single-unit placement.
+- **Required.** Onboarding activities are present and accounted for. Refer to Academic Operations' current guidance. {review}
 - **Required.** Onboarding items total 50 points. {auto}
 
 ## Cross-cuts

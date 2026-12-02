@@ -192,9 +192,7 @@
 
 **Required**: every course does this.
 
-- Units 1 and 2 contains the onboarding items specified by Academic Operations for the current semester.
-  - The specific onboarding task list is owned by Academic Operations and changes by semester. The Standards commit to the structural slot, not to the contents of that slot.
-  - The bundle may span Units 1–2 by schedule (e.g., F26 places the onboarding survey in Unit 2 on the 14-week schedule). The commitments are the 50-point total and Academic Operations ownership, not a strict single-unit placement.
+- Onboarding activities are present and accounted for. Refer to Academic Operations' current guidance.
 - Onboarding items total 50 points. ⚙
 
 
