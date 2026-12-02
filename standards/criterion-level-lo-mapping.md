@@ -2,6 +2,7 @@
 title: Criterion-Level LO Mapping
 section: §4 Grading & Rubrics
 subsection: []
+owner: engineering
 status: Under Evaluation
 classification: Platform Requirement
 applies_to:
@@ -26,9 +27,8 @@ Criterion-level mapping makes the assessment architecture legible. Students can 
 
 ## What compliance looks like
 
-- Each rubric criterion lists the specific outcome(s) it assesses.
-- Outcomes appear on the criteria where they are genuinely being measured — not propagated to every criterion as a precaution.
-- A reviewer can read a single criterion and identify which outcome(s) are being assessed there.
+- **Required.** Each rubric criterion lists the specific outcome(s) it assesses. {auto}
+- **Default.** Outcomes appear on the criteria where they are genuinely being measured — not propagated to every criterion as a precaution. A reviewer can read a single criterion and identify which outcome(s) are being assessed there. {review}
 
 ## Cross-cuts
 

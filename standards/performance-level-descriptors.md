@@ -2,6 +2,7 @@
 title: Performance Level Descriptors
 section: §4 Grading & Rubrics
 subsection: []
+owner: learning-and-ai
 status: Stable
 classification: Design Standard
 applies_to:
@@ -27,10 +28,13 @@ notion_last_edited: '2026-07-09T22:02:05.603Z'
 
 ## What compliance looks like
 
-- The difference between adjacent levels is something you can count or point to. Two graders would land on the same level; a student can check their own draft against the descriptor. Vague quality adjectives ("sophisticated," "strong," "thoughtful") never carry a level boundary alone.
-- "Meets Standard" descriptors describe satisfactory B-level work — what a student who did what was asked, well, would produce.
-- Descriptors progress smoothly: a student reading from Below Standard upward can see what improvement looks like at each step.
-- Quantitative descriptors are used where the criterion supports them — "completed 4 of 5 sections" beats "completed most sections"; "cited 3+ sources from the past 5 years" beats "cited appropriate sources."
+- **Default.** The difference between adjacent levels is something you can count or point to. Two graders would land on the same level; a student can check their own draft against the descriptor. Vague quality adjectives ("sophisticated," "strong," "thoughtful") never carry a level boundary alone. {review}
+- **Default.** "Meets Standard" descriptors describe satisfactory B-level work — what a student who did what was asked, well, would produce. {review}
+- **Default.** Descriptors progress smoothly: a student reading from Below Standard upward can see what improvement looks like at each step. {review}
+- **Default.** Quantitative descriptors are used where the criterion supports them — "completed 4 of 5 sections" beats "completed most sections"; "cited 3+ sources from the past 5 years" beats "cited appropriate sources." {review}
+
+## Recommended
+
 - Descriptors are written for students, not just for instructors. A student should be able to read the rubric and identify which level their draft is currently at.
 
 ## Cross-cuts

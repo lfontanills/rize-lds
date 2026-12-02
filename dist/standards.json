@@ -392,6 +392,7 @@
       "title": "Criterion-Level LO Mapping",
       "section": "§4 Grading & Rubrics",
       "subsection": [],
+      "owner": "engineering",
       "status": "Under Evaluation",
       "classification": "Platform Requirement",
       "applies_to": [
@@ -406,7 +407,26 @@
         "https://app.notion.com/p/3980538d0383816284b9f1d0adbd0750"
       ],
       "notion_url": "https://app.notion.com/p/36f0538d03838033aa5aea5ff3d94026",
-      "notion_last_edited": "2026-07-09T22:02:26.534Z"
+      "notion_last_edited": "2026-07-09T22:02:26.534Z",
+      "summary": "In a multi-criterion rubric, each criterion is mapped to the specific outcome(s) it assesses — not uniformly to all outcomes the activity covers.",
+      "checks": [
+        {
+          "level": "required",
+          "text": "Each rubric criterion lists the specific outcome(s) it assesses.",
+          "method": "auto",
+          "tags": [],
+          "notes": []
+        },
+        {
+          "level": "default",
+          "text": "Outcomes appear on the criteria where they are genuinely being measured — not propagated to every criterion as a precaution. A reviewer can read a single criterion and identify which outcome(s) are being assessed there.",
+          "method": "review",
+          "tags": [],
+          "notes": []
+        }
+      ],
+      "context": [],
+      "recommended": []
     },
     {
       "id": "cross-unit-resource-reuse",
@@ -1055,6 +1075,7 @@
       "title": "Format-Variance Rubric Anchors",
       "section": "§4 Grading & Rubrics",
       "subsection": [],
+      "owner": "learning-and-ai",
       "status": "Stable",
       "classification": "Design Standard",
       "applies_to": [
@@ -1067,7 +1088,33 @@
       ],
       "pipeline_links": [],
       "notion_url": "https://app.notion.com/p/36f0538d038380eebedfebf74988186c",
-      "notion_last_edited": "2026-07-09T22:01:37.190Z"
+      "notion_last_edited": "2026-07-09T22:01:37.190Z",
+      "summary": "When an assignment offers students multiple output formats (e.g., slide deck or document or video), each rubric criterion includes format-specific anchors describing what compliance looks like in each format.",
+      "checks": [
+        {
+          "level": "default",
+          "text": "For every multi-format assignment, each rubric criterion has format-specific descriptor text where the assessment standard differs by format.",
+          "method": "review",
+          "tags": [],
+          "notes": []
+        },
+        {
+          "level": "default",
+          "text": "Where a criterion genuinely applies the same way across formats, that's stated explicitly so students know the criterion isn't format-sensitive.",
+          "method": "review",
+          "tags": [],
+          "notes": []
+        }
+      ],
+      "context": [],
+      "recommended": [
+        {
+          "text": "A student choosing format A and a student choosing format B can each identify what \"Meets Standard\" looks like for their specific submission.",
+          "method": null,
+          "tags": [],
+          "group": null
+        }
+      ]
     },
     {
       "id": "heading-hierarchy",
@@ -1332,16 +1379,15 @@
           "method": "review",
           "tags": [],
           "notes": []
-        },
-        {
-          "level": "default",
-          "text": "For every learning outcome listed on the activity, a reviewer can point at the specific rubric criterion (or criteria) that assesses it.",
-          "method": "auto",
-          "tags": [],
-          "notes": []
         }
       ],
-      "context": [],
+      "context": [
+        {
+          "text": "For every learning outcome listed on the activity, a reviewer can point at the specific rubric criterion (or criteria) that assesses it. See Outcome Alignment on Rubric Criteria.",
+          "method": null,
+          "tags": []
+        }
+      ],
       "recommended": []
     },
     {
@@ -1441,6 +1487,7 @@
       "title": "Outcome Alignment on Rubric Criteria",
       "section": "§4 Grading & Rubrics",
       "subsection": [],
+      "owner": "engineering",
       "status": "Under Evaluation",
       "classification": "Platform Requirement",
       "applies_to": [
@@ -1458,7 +1505,33 @@
         "https://app.notion.com/p/3980538d0383816284b9f1d0adbd0750"
       ],
       "notion_url": "https://app.notion.com/p/36f0538d038380b98c56eab0a5eeac5c",
-      "notion_last_edited": "2026-07-09T22:38:38.268Z"
+      "notion_last_edited": "2026-07-09T22:38:38.268Z",
+      "summary": "Learning outcome alignment lives on the assessment artifact that actually does the measuring. For portfolio/applied courses, that's the rubric: every PLO or CLO the activity assesses maps to one or more rubric criteria. For cert-exam-prep courses, that's the question: every exam or problem-set item maps to one or more KLOs (see §2 Quiz Question Design). Activity-level outcome alignment is not used as a fallback in either case.",
+      "checks": [
+        {
+          "level": "required",
+          "text": "**Project courses:** every PLO and every CLO the activity assesses appears on at least one rubric criterion.",
+          "method": "auto",
+          "tags": [],
+          "notes": []
+        },
+        {
+          "level": "required",
+          "text": "**Cert-exam-prep courses:** every KLO the assessment covers appears on at least one question. Outcomes are not recorded at the activity level.",
+          "method": "auto",
+          "tags": [],
+          "notes": []
+        },
+        {
+          "level": "default",
+          "text": "If an outcome doesn't fit cleanly into a criterion (portfolio) or a question (cert-prep), the rubric or question set is revised — the outcome is not orphaned at the activity level.",
+          "method": "review",
+          "tags": [],
+          "notes": []
+        }
+      ],
+      "context": [],
+      "recommended": []
     },
     {
       "id": "paid-materials-approval",
@@ -1533,6 +1606,7 @@
       "title": "Peer Review Grading",
       "section": "§4 Grading & Rubrics",
       "subsection": [],
+      "owner": "learning-and-ai",
       "status": "Stable",
       "classification": "Design Standard",
       "applies_to": [
@@ -1545,13 +1619,39 @@
       ],
       "pipeline_links": [],
       "notion_url": "https://app.notion.com/p/36f0538d0383806cb4bedf57a5a4619a",
-      "notion_last_edited": "2026-07-09T22:01:20.980Z"
+      "notion_last_edited": "2026-07-09T22:01:20.980Z",
+      "summary": "Peer review activities are graded as separate, low-stakes, effort-based tasks. A student's grade cannot depend on the quality of another student's review of their work.",
+      "checks": [
+        {
+          "level": "default",
+          "text": "Peer review is graded as its own activity — effort-based, low-stakes, with its own rubric or completion criteria.",
+          "method": "auto+review",
+          "tags": [],
+          "notes": []
+        },
+        {
+          "level": "default",
+          "text": "If peer feedback is part of an iterative process (draft → peer review → revised submission), the grade attaches to the student's revised work, not to the review they received.",
+          "method": "review",
+          "tags": [],
+          "notes": []
+        }
+      ],
+      "context": [
+        {
+          "text": "A student's grade on the work being reviewed does not depend on what their peer reviewers said. See No Group Work.",
+          "method": null,
+          "tags": []
+        }
+      ],
+      "recommended": []
     },
     {
       "id": "performance-level-descriptors",
       "title": "Performance Level Descriptors",
       "section": "§4 Grading & Rubrics",
       "subsection": [],
+      "owner": "learning-and-ai",
       "status": "Stable",
       "classification": "Design Standard",
       "applies_to": [
@@ -1564,7 +1664,47 @@
       ],
       "pipeline_links": [],
       "notion_url": "https://app.notion.com/p/36f0538d038380d99102eeb7bbf9bac2",
-      "notion_last_edited": "2026-07-09T22:02:05.603Z"
+      "notion_last_edited": "2026-07-09T22:02:05.603Z",
+      "summary": "Rubric descriptors describe a smooth progression of work quality across the scale, and the difference between two adjacent levels is **observable — something you can count or point to**. \"Meets Standard\" anchors B-level work — what a student who did what was asked, satisfactorily, looks like. Descriptors are clear, student-readable, and quantitative where the criterion supports it.",
+      "checks": [
+        {
+          "level": "default",
+          "text": "The difference between adjacent levels is something you can count or point to. Two graders would land on the same level; a student can check their own draft against the descriptor. Vague quality adjectives (\"sophisticated,\" \"strong,\" \"thoughtful\") never carry a level boundary alone.",
+          "method": "review",
+          "tags": [],
+          "notes": []
+        },
+        {
+          "level": "default",
+          "text": "\"Meets Standard\" descriptors describe satisfactory B-level work — what a student who did what was asked, well, would produce.",
+          "method": "review",
+          "tags": [],
+          "notes": []
+        },
+        {
+          "level": "default",
+          "text": "Descriptors progress smoothly: a student reading from Below Standard upward can see what improvement looks like at each step.",
+          "method": "review",
+          "tags": [],
+          "notes": []
+        },
+        {
+          "level": "default",
+          "text": "Quantitative descriptors are used where the criterion supports them — \"completed 4 of 5 sections\" beats \"completed most sections\"; \"cited 3+ sources from the past 5 years\" beats \"cited appropriate sources.\"",
+          "method": "review",
+          "tags": [],
+          "notes": []
+        }
+      ],
+      "context": [],
+      "recommended": [
+        {
+          "text": "Descriptors are written for students, not just for instructors. A student should be able to read the rubric and identify which level their draft is currently at.",
+          "method": null,
+          "tags": [],
+          "group": null
+        }
+      ]
     },
     {
       "id": "point-allocation",
@@ -2140,6 +2280,7 @@
       "title": "Right-Sized Rubric",
       "section": "§4 Grading & Rubrics",
       "subsection": [],
+      "owner": "learning-and-ai",
       "status": "Stable",
       "classification": "Design Standard",
       "applies_to": [
@@ -2158,13 +2299,47 @@
         "https://app.notion.com/p/3980538d038381c2a0f6fb6e86d7bd71"
       ],
       "notion_url": "https://app.notion.com/p/36f0538d038380b88584da70892c20ac",
-      "notion_last_edited": "2026-07-09T22:02:09.565Z"
+      "notion_last_edited": "2026-07-09T22:02:09.565Z",
+      "summary": "Rubric scale and granularity matches the activity type. Two scales are currently used:\n\n- **6-level Scale:** Outstanding (100%) / Exceeds Standard (95%) / Meets Standard (85%) / Approaches Standard (75%) / Below Standard (65%) / No Evidence (0%). Used for assignments and any activity assessing learning outcome mastery.\n- **3-level scale** — Meets Standard (100%) / Below Standard (65%) / No Evidence (0%). Used primarily for discussions, career milestone assignments, participation- and completion-based tasks, and peer feedback.\n\nExams and problem sets may be rubric-less: questions carry their own points, and per-question feedback substitutes for descriptive rating cells.",
+      "checks": [
+        {
+          "level": "default",
+          "text": "Most assignments in the course use the 6-level scale.",
+          "method": "auto",
+          "tags": [],
+          "notes": []
+        },
+        {
+          "level": "default",
+          "text": "Discussions, career milestones participation tasks, completion-based tasks, and peer feedback use the 3-level scale.",
+          "method": "auto",
+          "tags": [],
+          "notes": []
+        },
+        {
+          "level": "default",
+          "text": "Within a course, scale usage is consistent across activities of the same type.",
+          "method": "auto",
+          "tags": [],
+          "notes": []
+        },
+        {
+          "level": "default",
+          "text": "New content uses 6-level or 3-level only.",
+          "method": "auto",
+          "tags": [],
+          "notes": []
+        }
+      ],
+      "context": [],
+      "recommended": []
     },
     {
       "id": "rubric-criteria",
       "title": "Rubric Criteria",
       "section": "§4 Grading & Rubrics",
       "subsection": [],
+      "owner": "learning-and-ai",
       "status": "Under Evaluation",
       "classification": "Design Standard",
       "applies_to": [
@@ -2177,7 +2352,33 @@
       ],
       "pipeline_links": [],
       "notion_url": "https://app.notion.com/p/36f0538d038380a7bed6d0ad3f213e3e",
-      "notion_last_edited": "2026-07-10T15:49:01.867Z"
+      "notion_last_edited": "2026-07-10T15:49:01.867Z",
+      "summary": "Each rubric criterion measures a pedagogically distinct dimension of the work. At least one criterion addresses quality, mechanics, or professionalism appropriate to the deliverable. Reflections may omit the quality/mechanics criterion.",
+      "checks": [
+        {
+          "level": "default",
+          "text": "Every rubric criterion measures a dimension that is genuinely distinct from the others.",
+          "method": "review",
+          "tags": [],
+          "notes": []
+        },
+        {
+          "level": "default",
+          "text": "At least one criterion addresses quality, mechanics, or professionalism appropriate to the deliverable. For a written paper this might be writing quality, formatting, and citations. For a slide deck — visual hierarchy, readability, presentation polish. For a video — audio clarity, framing, pacing. Reflections may omit the quality/mechanics criterion when the assignment is genuinely about thinking, not about producing a polished artifact.",
+          "method": "review",
+          "tags": [],
+          "notes": []
+        }
+      ],
+      "context": [],
+      "recommended": [
+        {
+          "text": "We don’t prescribe a count, but in practice final project drafts and submissions tend to use up to five criteria, and most other assignments use fewer.",
+          "method": null,
+          "tags": [],
+          "group": null
+        }
+      ]
     },
     {
       "id": "show-your-work-exams",
@@ -2328,6 +2529,7 @@
       "title": "Skill Mapping with Rubrics",
       "section": "§4 Grading & Rubrics",
       "subsection": [],
+      "owner": "product",
       "status": "Interim",
       "classification": "Design Standard",
       "applies_to": [
@@ -2341,7 +2543,40 @@
         "https://app.notion.com/p/3980538d0383816284b9f1d0adbd0750"
       ],
       "notion_url": "https://app.notion.com/p/3990538d0383810986a2d3125eade4a3",
-      "notion_last_edited": "2026-07-10T16:14:06.625Z"
+      "notion_last_edited": "2026-07-10T16:14:06.625Z",
+      "summary": "Skills map to individual rubric criteria — not to learning outcomes, and not to a designated benchmark unit. The skill map is owned by Product (Zak); IDs review it.",
+      "checks": [
+        {
+          "level": "default",
+          "text": "Every meaningful, non-finals assignment has a rubric with distinct, observable criteria capable of carrying a skill. (Onboarding activities, Career Milestones, quizzes, and most discussions carry no skills.)",
+          "method": "review",
+          "tags": [],
+          "notes": []
+        },
+        {
+          "level": "default",
+          "text": "The course’s anticipated-skills is filled at course plan time.",
+          "method": "auto",
+          "tags": [],
+          "notes": []
+        },
+        {
+          "level": "default",
+          "text": "One skill maps to two criteria in the same assignment only where it's assessed in two distinct ways (e.g., implementing APIs vs. testing them).",
+          "method": "review",
+          "tags": [],
+          "notes": []
+        },
+        {
+          "level": "default",
+          "text": "Assignment content shows no mapping artifacts — no criterion exists just to host a skill. A wrong-feeling mapping gets a comment on the map, never a content change.",
+          "method": "review",
+          "tags": [],
+          "notes": []
+        }
+      ],
+      "context": [],
+      "recommended": []
     },
     {
       "id": "source-citations",

@@ -2,6 +2,7 @@
 title: Format-Variance Rubric Anchors
 section: §4 Grading & Rubrics
 subsection: []
+owner: learning-and-ai
 status: Stable
 classification: Design Standard
 applies_to:
@@ -25,8 +26,11 @@ The criterion "Strong visual communication" means different things on a slide de
 
 ## What compliance looks like
 
-- For every multi-format assignment, each rubric criterion has format-specific descriptor text where the assessment standard differs by format.
-- Where a criterion genuinely applies the same way across formats, that's stated explicitly so students know the criterion isn't format-sensitive.
+- **Default.** For every multi-format assignment, each rubric criterion has format-specific descriptor text where the assessment standard differs by format. {review}
+- **Default.** Where a criterion genuinely applies the same way across formats, that's stated explicitly so students know the criterion isn't format-sensitive. {review}
+
+## Recommended
+
 - A student choosing format A and a student choosing format B can each identify what "Meets Standard" looks like for their specific submission.
 
 ## Cross-cuts

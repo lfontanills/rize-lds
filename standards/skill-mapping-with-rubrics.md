@@ -2,6 +2,7 @@
 title: Skill Mapping with Rubrics
 section: §4 Grading & Rubrics
 subsection: []
+owner: product
 status: Interim
 classification: Design Standard
 applies_to:
@@ -25,12 +26,10 @@ A skill is never really completed. The remap treats skills as proficiency built 
 
 ## What compliance looks like
 
-- Every meaningful, non-finals assignment has a rubric with distinct, observable criteria capable of carrying a skill. (Onboarding activities, Career Milestones, quizzes, and most discussions carry no skills.)
-- The course’s anticipated-skills is filled at course plan time.
-- One skill maps to two criteria in the same assignment only where it's assessed in two distinct ways (e.g., implementing APIs vs. testing them).
-- Assignment content shows no mapping artifacts — no criterion exists just to host a skill. A wrong-feeling mapping gets a comment on the map, never a content change.
-
-*How to read a skill map (F/R tags) is explained in the Sheet's Skills tab; the review workflow — Zak's workbook, in-cell comments, the tracking sheet — lives in [Skill Mapping Guidance for IDs](https://app.notion.com/p/3760538d0383807287f3e6353c1c37b2). This page is the rule; those are the workflow.*
+- **Default.** Every meaningful, non-finals assignment has a rubric with distinct, observable criteria capable of carrying a skill. (Onboarding activities, Career Milestones, quizzes, and most discussions carry no skills.) {review}
+- **Default.** The course’s anticipated-skills is filled at course plan time. {auto}
+- **Default.** One skill maps to two criteria in the same assignment only where it's assessed in two distinct ways (e.g., implementing APIs vs. testing them). {review}
+- **Default.** Assignment content shows no mapping artifacts — no criterion exists just to host a skill. A wrong-feeling mapping gets a comment on the map, never a content change. {review}
 
 ## Cross-cuts
 

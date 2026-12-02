@@ -2,6 +2,7 @@
 title: Peer Review Grading
 section: §4 Grading & Rubrics
 subsection: []
+owner: learning-and-ai
 status: Stable
 classification: Design Standard
 applies_to:
@@ -25,9 +26,10 @@ Peer feedback is a real pedagogical good — students learn by giving feedback a
 
 ## What compliance looks like
 
-- Peer review is graded as its own activity — effort-based, low-stakes, with its own rubric or completion criteria.
-- A student's grade on the work being reviewed does not depend on what their peer reviewers said.
-- If peer feedback is part of an iterative process (draft → peer review → revised submission), the grade attaches to the student's revised work, not to the review they received.
+- **Default.** Peer review is graded as its own activity — effort-based, low-stakes, with its own rubric or completion criteria. {auto; review}
+- **Default.** If peer feedback is part of an iterative process (draft → peer review → revised submission), the grade attaches to the student's revised work, not to the review they received. {review}
+
+A student's grade on the work being reviewed does not depend on what their peer reviewers said. See No Group Work.
 
 ## Cross-cuts
 

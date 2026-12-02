@@ -2,6 +2,7 @@
 title: Rubric Criteria
 section: §4 Grading & Rubrics
 subsection: []
+owner: learning-and-ai
 status: Under Evaluation
 classification: Design Standard
 applies_to:
@@ -25,11 +26,12 @@ A rubric's job is to break the assignment into the distinct things it's actually
 
 ## What compliance looks like
 
-- Every rubric criterion measures a dimension that is genuinely distinct from the others.
-  - **Note:** We don’t prescribe a count, but in practice final project drafts and submissions tend to use up to five criteria, and most other assignments use fewer.
-- At least one criterion addresses quality, mechanics, or professionalism appropriate to the deliverable.
-  - **Note:** For a written paper this might be writing quality, formatting, and citations. For a slide deck — visual hierarchy, readability, presentation polish. For a video — audio clarity, framing, pacing.
-- Reflections may omit the quality/mechanics criterion when the assignment is genuinely about thinking, not about producing a polished artifact.
+- **Default.** Every rubric criterion measures a dimension that is genuinely distinct from the others. {review}
+- **Default.** At least one criterion addresses quality, mechanics, or professionalism appropriate to the deliverable. For a written paper this might be writing quality, formatting, and citations. For a slide deck — visual hierarchy, readability, presentation polish. For a video — audio clarity, framing, pacing. Reflections may omit the quality/mechanics criterion when the assignment is genuinely about thinking, not about producing a polished artifact. {review}
+
+## Recommended
+
+- We don’t prescribe a count, but in practice final project drafts and submissions tend to use up to five criteria, and most other assignments use fewer.
 
 ## Cross-cuts
 
