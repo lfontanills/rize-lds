@@ -175,6 +175,7 @@
 - Within a unit, low-stakes activities (discussions, quizzes) are worth fewer points than substantive assignments. ⚙
 - A unit whose total points are significantly higher than adjacent units has a clear scope reason — a synthesis assignment, a major project component — not stacked unrelated deliverables. Significantly higher = a unit total of 80 points or more. ⚙ + review
 - Weekly workload across non-final-project units is roughly comparable.
+- Career milestones are present and accounted for. Point values come from the Universal Career Milestone Tracker.
 
 
 ## Total Points
@@ -505,6 +506,8 @@
 - Turn In states explicitly whether responses are required, optional, or not expected.
 - If responses are required, the rationale is a peer-review use case (or documented exception).
 - Response prompts are specific to the discussion's purpose, not generic ("respond to two peers" alone is not a prompt).
+- Peer-review discussions: peer response is required. *(pillars only)*
+- Peer-review discussions: initial post by end of Unit N, peer responses by end of Unit N+1. ⚙ *(pillars only)*
 
 
 # Quiz

@@ -587,6 +587,24 @@
           "method": "review",
           "tags": [],
           "notes": []
+        },
+        {
+          "level": "default",
+          "text": "Peer-review discussions: peer response is required.",
+          "method": "review",
+          "tags": [
+            "pillars"
+          ],
+          "notes": []
+        },
+        {
+          "level": "default",
+          "text": "Peer-review discussions: initial post by end of Unit N, peer responses by end of Unit N+1.",
+          "method": "auto",
+          "tags": [
+            "pillars"
+          ],
+          "notes": []
         }
       ],
       "context": [],
@@ -2018,6 +2036,13 @@
         {
           "level": "default",
           "text": "Weekly workload across non-final-project units is roughly comparable.",
+          "method": "review",
+          "tags": [],
+          "notes": []
+        },
+        {
+          "level": "default",
+          "text": "Career milestones are present and accounted for. Point values come from the Universal Career Milestone Tracker.",
           "method": "review",
           "tags": [],
           "notes": []

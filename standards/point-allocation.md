@@ -30,10 +30,12 @@ Points are the contract the course makes with the student about where their time
 - **Default.** Within a unit, low-stakes activities (discussions, quizzes) are worth fewer points than substantive assignments. {auto}
 - **Default.** A unit whose total points are significantly higher than adjacent units has a clear scope reason — a synthesis assignment, a major project component — not stacked unrelated deliverables. Significantly higher = a unit total of 80 points or more. {auto; review}
 - **Default.** Weekly workload across non-final-project units is roughly comparable. {review}
+- **Default.** Career milestones are present and accounted for. Point values come from the Universal Career Milestone Tracker. {review}
 - **Required.** Point values match across the assignment description, the LMS gradebook, and the course plan. {auto}
 
 ## See also
 
+- [Universal Career Milestone Tracker](https://docs.google.com/spreadsheets/d/1g3uMziNo1B1XR-zkj5hhUJXlD_o4O58CQi8YWItgsmM)
 - [Final Project Milestones and Feedback Cadence](https://app.notion.com/p/36e0538d0383807e8c2dddd10ea14191)
 
 ---
