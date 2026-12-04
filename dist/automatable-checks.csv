@@ -19,7 +19,7 @@ course-plan,total-points,Total Points,Required,script,Pathways,Extra credit does
 course-plan,activity-mix,Activity Mix,Default,script,Pathways,The course includes graded assignments.
 course-plan,activity-mix,Activity Mix,Default,script,Pathways,Courses need a final assessment. This is either an exam or a project.
 course-plan,activity-mix,Activity Mix,Default,script,pillars-exam,Midterm exam and final exam are required.
-course-plan,activity-mix,Activity Mix,Default,script,pillars-project,"Final project arc (Proposal, Draft, Submission, Async Fair) is required."
+course-plan,activity-mix,Activity Mix,Default,script,pillars-project,"Final project arc (Proposal, Draft, Submission) is required; the Async Fair is optional."
 course-plan,activity-mix,Activity Mix,Default,script,pillars-project,Midterm checkpoint is required; format is flexible.
 course-plan,activity-mix,Activity Mix,Default,script + reviewer,Pathways,"Every unit includes at least one graded activity that meaningfully assesses one or more of the course's PLOs or CLOs. Career Milestones are tags on activities, not assessments of course outcomes — a unit whose only graded item is a CM violates this rule. Unit 1 is an exception and is not required to assess PLOs or CLOs, as it’s an onboarding unit."
 course-plan,final-project-milestones-and-feedback-cadence,Final Project Milestones and Feedback Cadence,Default,script,Pathways,"At least four final-project touchpoints appear in the course plan: proposal (or equivalent early-stage submission), draft, final submission, and asynchronous fair."

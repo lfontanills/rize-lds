@@ -52,7 +52,7 @@
 | Default | [Activity Mix](../standards/activity-mix.md) | The course includes graded assignments. | Pathways | script |
 | Default | [Activity Mix](../standards/activity-mix.md) | Courses need a final assessment. This is either an exam or a project. | Pathways | script |
 | Default | [Activity Mix](../standards/activity-mix.md) | Midterm exam and final exam are required. | pillars-exam | script |
-| Default | [Activity Mix](../standards/activity-mix.md) | Final project arc (Proposal, Draft, Submission, Async Fair) is required. | pillars-project | script |
+| Default | [Activity Mix](../standards/activity-mix.md) | Final project arc (Proposal, Draft, Submission) is required; the Async Fair is optional. | pillars-project | script |
 | Default | [Activity Mix](../standards/activity-mix.md) | Midterm checkpoint is required; format is flexible. | pillars-project | script |
 | Default | [Activity Mix](../standards/activity-mix.md) | Every unit includes at least one graded activity that meaningfully assesses one or more of the course's PLOs or CLOs. Career Milestones are tags on activities, not assessments of course outcomes — a unit whose only graded item is a CM violates this rule. Unit 1 is an exception and is not required to assess PLOs or CLOs, as it’s an onboarding unit. | Pathways | script + reviewer |
 | Default | [Final Project Milestones and Feedback Cadence](../standards/final-project-milestones-and-feedback-cadence.md) | At least four final-project touchpoints appear in the course plan: proposal (or equivalent early-stage submission), draft, final submission, and asynchronous fair. | Pathways | script |

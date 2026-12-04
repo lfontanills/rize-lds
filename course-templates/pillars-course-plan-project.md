@@ -4,18 +4,16 @@ kind: template
 program: Pillars
 course_types: [pillars-project]
 owner: learning-and-ai
-status: In use; career milestone rows out of date (see note)
-source: "[Pillars Template] Course Plan (PROJECT)"
-source_url: https://docs.google.com/spreadsheets/d/1VYSvZglpNADW5AkPmRFAE7H0pU6V41LHBDVZ-JlQRuo
-source_modified: 2026-10-02 (Steven Lance)
-copied: 2026-12-04
+status: In use
+source_of_truth: this repo (since 2026-12-04)
+formerly: '[Pillars Template] Course Plan (PROJECT), https://docs.google.com/spreadsheets/d/1VYSvZglpNADW5AkPmRFAE7H0pU6V41LHBDVZ-JlQRuo (last edited 2026-10-02 (Steven Lance))'
 ---
 
-<!-- Template, not a standard. Cell text copied word for word from the Google Sheet as of the date above; formulas and the computed Unit Pts / Cumulative Pts columns are not copied. -->
+<!-- Template, not a standard. This file is the source of truth; the Google Sheet it started from is downstream and may be out of date. -->
 
 # Pillars course plan (project-primary)
 
-> **Career milestones are out of date here.** The CM rows (MyCareer Onboarding in Unit 3, ROI Journey in Units 7–9) predate the new CMs. The [Universal Career Milestone Tracker](https://docs.google.com/spreadsheets/d/1g3uMziNo1B1XR-zkj5hhUJXlD_o4O58CQi8YWItgsmM) (Francesca) is the source of truth for which milestones go where.
+> Career milestones follow the [Universal Career Milestone Tracker](https://docs.google.com/spreadsheets/d/1g3uMziNo1B1XR-zkj5hhUJXlD_o4O58CQi8YWItgsmM) (Francesca). If they disagree, the tracker wins.
 
 ## Course Narrative
 
@@ -58,12 +56,12 @@ copied: 2026-12-04
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 1 | 1 | Onboarding Tasks (50 pts). Exempt from CLO coverage and the two-activity cap. |  | Syllabus; course welcome |  |  | Onboarding | 40 |  |  |  |  |  |
 | 2 | 1 | First teaching unit. Lighter workload by design. Assignment introduces the core skill on a provided text, dataset, or case. |  |  |  |  | Onboarding | 10 |  |  |  |  |  |
-| 3 | 1 | Skill/content assignment deepens the core skill.<br>100/200-level: MyCareer Onboarding (10 pts) |  |  |  |  |  |  |  |  | MyCareer Onboarding | 10 |  |
+| 3 | 1 | Skill/content assignment deepens the core skill.<br>100/200-level: MyCareer Check-In (10 pts) |  |  |  |  |  |  |  |  | MyCareer Check-In | 10 |  |
 | 4 | 2 | Skill/content assignment |  |  |  |  |  |  |  |  |  |  |  |
 | 5 | 2 | Skill/content assignment. Could include Final Project Topic discussion/ideation if the final project needs a longer runway. |  |  |  |  |  |  |  |  |  |  |  |
 | 6 | 2 | Skill/content assignment |  |  |  |  |  |  |  |  |  |  |  |
 | 7 | 2 | Midterm Checkpoint (default location; 100-150 pts; format per field). May shift within Act 2 with sign-off. |  |  |  |  | Midterm Checkpoint |  |  |  |  |  |  |
-| 8 | 2 | Skill/content assignment<br>100/200-level: ROI Journey (20 pts); Units 7-9 window |  |  |  |  |  |  |  |  | ROI Journey | 20 |  |
+| 8 | 2 | Skill/content assignment<br>100/200-level: Choosing Courses With Intention (20 pts); Units 7-9 window |  |  |  |  |  |  |  |  | Choosing Courses With Intention | 20 |  |
 | 9 | 2 | Final Project Proposal lands in Unit 9 or 10 |  |  |  |  |  |  |  |  |  |  |  |
 | 10 | 2 | Final Project Proposal lands in Unit 9 or 10 |  |  |  |  | Final Project Proposal | Suggested: 80-150 |  |  |  |  |  |
 | 11 | 2 | Last new-content unit before the draft<br>Good slot for a scaffolding milestone (annotated bibliography, thesis workshop, source analysis) as a secondary. |  |  |  |  |  |  |  |  |  |  |  |

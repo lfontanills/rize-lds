@@ -6,3 +6,5 @@ Sources: `course-templates/pillars-course-plan-project.md` and `course-templates
 - Practice exam. Laura: "Keep practice exam standard and apply". The Practice Exam standard (Unit 11) stands; the exam template is noted to follow it.
 - Exam template LO Map example rows (left over from PROJM). Laura: "correct, this will be filled based on program and course". Not copied.
 - CM source of truth. Laura confirmed the Universal Career Milestone Tracker (https://docs.google.com/spreadsheets/d/1g3uMziNo1B1XR-zkj5hhUJXlD_o4O58CQi8YWItgsmM).
+- Source of truth. Laura: "can you just update the source of truth in github then i can get someone to do the sheets later? we may move away from sheets entirely." The `course-templates/` files are the source of truth; the sheets are downstream. Career milestone rows updated to the tracker's names (MyCareer Check-In; Choosing Courses With Intention); the exam template gains a Practice Exam row in Unit 11.
+- Activity Mix. Laura: "update activity mix to match". Check, Default, auto, pillars-project: "Final project arc (Proposal, Draft, Submission) is required; the Async Fair is optional."

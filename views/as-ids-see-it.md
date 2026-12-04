@@ -34,7 +34,7 @@
 - The course includes graded assignments. ⚙
 - Courses need a final assessment. This is either an exam or a project. ⚙
 - Midterm exam and final exam are required. ⚙ *(pillars-exam only)*
-- Final project arc (Proposal, Draft, Submission, Async Fair) is required. ⚙ *(pillars-project only)*
+- Final project arc (Proposal, Draft, Submission) is required; the Async Fair is optional. ⚙ *(pillars-project only)*
 - Midterm checkpoint is required; format is flexible. ⚙ *(pillars-project only)*
 - Every unit includes at least one graded activity that meaningfully assesses one or more of the course's PLOs or CLOs. Career Milestones are tags on activities, not assessments of course outcomes — a unit whose only graded item is a CM violates this rule. Unit 1 is an exception and is not required to assess PLOs or CLOs, as it’s an onboarding unit. ⚙ + review
 

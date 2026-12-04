@@ -26,7 +26,7 @@ Different activity types do different jobs. Assignments assess skill application
 - **Default.** The course includes graded assignments. {auto}
 - **Default.** Courses need a final assessment. This is either an exam or a project. {auto}
 - **Default.** Midterm exam and final exam are required. {auto; pillars-exam}
-- **Default.** Final project arc (Proposal, Draft, Submission, Async Fair) is required. {auto; pillars-project}
+- **Default.** Final project arc (Proposal, Draft, Submission) is required; the Async Fair is optional. {auto; pillars-project}
 - **Default.** Midterm checkpoint is required; format is flexible. {auto; pillars-project}
 - **Default.** Every unit includes at least one graded activity that meaningfully assesses one or more of the course's PLOs or CLOs. Career Milestones are tags on activities, not assessments of course outcomes — a unit whose only graded item is a CM violates this rule. Unit 1 is an exception and is not required to assess PLOs or CLOs, as it’s an onboarding unit. {auto; review}
 

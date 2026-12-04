@@ -113,7 +113,7 @@
         },
         {
           "level": "default",
-          "text": "Final project arc (Proposal, Draft, Submission, Async Fair) is required.",
+          "text": "Final project arc (Proposal, Draft, Submission) is required; the Async Fair is optional.",
           "method": "auto",
           "tags": [
             "pillars-project"

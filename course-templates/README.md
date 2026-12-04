@@ -6,10 +6,10 @@ One rule keeps this folder from drifting: **a template is stored here only if it
 
 | Template | Program | Stored here? | Owner |
 |---|---|---|---|
-| [Pillars course plan (project-primary)](pillars-course-plan-project.md) | Pillars | Yes, copied from the Google Sheet | Learning & AI |
-| [Pillars course plan (exam-primary)](pillars-course-plan-exam.md) | Pillars | Yes, copied from the Google Sheet | Learning & AI |
+| [Pillars course plan (project-primary)](pillars-course-plan-project.md) | Pillars | Yes | Learning & AI |
+| [Pillars course plan (exam-primary)](pillars-course-plan-exam.md) | Pillars | Yes | Learning & AI |
 | [Pathways course plan boilerplate](pathways-course-plan.md) | Pathways | Yes | Learning & AI |
 | [Career milestones](career-milestones.md) | Pathways, Pillars | No, link only | Francesca |
 | [Onboarding](onboarding.md) | Pathways, Pillars | No, link only | Academic Operations |
 
-The Pillars sheets are still edited in Google Drive. When one changes, re-copy it here and update `copied:`.
+This repo is the source of truth for these templates. The Google Sheets they started from are downstream and may be out of date.

@@ -4,20 +4,16 @@ kind: template
 program: Pillars
 course_types: [pillars-exam]
 owner: learning-and-ai
-status: In use; career milestone rows out of date (see note)
-source: "[Pillars Template] Course Plan (EXAM)"
-source_url: https://docs.google.com/spreadsheets/d/17ZGhLO_TOtUiU5AD6JgBM1oal-Jeq10JlbAyVpCxXd4
-source_modified: 2026-10-02
-copied: 2026-12-04
+status: In use
+source_of_truth: this repo (since 2026-12-04)
+formerly: '[Pillars Template] Course Plan (EXAM), https://docs.google.com/spreadsheets/d/17ZGhLO_TOtUiU5AD6JgBM1oal-Jeq10JlbAyVpCxXd4 (last edited 2026-10-02)'
 ---
 
-<!-- Template, not a standard. Cell text copied word for word from the Google Sheet as of the date above; formulas and computed columns are not copied. -->
+<!-- Template, not a standard. This file is the source of truth; the Google Sheet it started from is downstream and may be out of date. -->
 
 # Pillars course plan (exam-primary)
 
-> **Career milestones are out of date here.** The CM rows (MyCareer Onboarding in Unit 3, ROI Journey in Units 7–9) predate the new CMs. The [Universal Career Milestone Tracker](https://docs.google.com/spreadsheets/d/1g3uMziNo1B1XR-zkj5hhUJXlD_o4O58CQi8YWItgsmM) (Francesca) is the source of truth for which milestones go where.
-
-> **Practice exam:** the [Practice Exam](../standards/practice-exam.md) standard puts a practice exam in Unit 11. This sheet doesn't show it yet; follow the standard.
+> Career milestones follow the [Universal Career Milestone Tracker](https://docs.google.com/spreadsheets/d/1g3uMziNo1B1XR-zkj5hhUJXlD_o4O58CQi8YWItgsmM) (Francesca). If they disagree, the tracker wins.
 
 ## LO Map
 
@@ -31,15 +27,15 @@ The sheet's example rows are left over from Project Management I (PROJM) and are
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 1 | 1 | Onboarding Tasks (50 pts) |  |  |  | Onboarding | 50 |  |  |  |  |  |  |
 | 2 | 1 |  |  |  |  |  |  |  |  |  |  |  |  |
-| 3 | 1 | 100/200: MyCareer Onboarding (10 pts) |  |  |  |  |  |  |  |  |  |  |  |
+| 3 | 1 | 100/200: MyCareer Check-In (10 pts) |  |  |  |  |  |  |  |  |  |  |  |
 | 4 | 2 |  |  |  |  |  |  |  |  |  |  |  |  |
 | 5 | 2 |  |  |  |  |  |  |  |  |  |  |  |  |
 | 6 | 2 |  |  |  |  |  |  |  |  |  |  |  |  |
 | 7 | 2 | Midterm Exam (default location) |  |  |  | Midterm Exam |  |  |  |  |  |  |  |
-| 8 | 2 | 100/200: ROI Journey (20 pts); Units 7-9 window |  |  |  |  |  |  |  |  |  |  |  |
+| 8 | 2 | 100/200: Choosing Courses With Intention (20 pts); Units 7-9 window |  |  |  |  |  |  |  |  |  |  |  |
 | 9 | 2 |  |  |  |  |  |  |  |  |  |  |  |  |
 | 10 | 2 |  |  |  |  |  |  |  |  |  |  |  |  |
-| 11 | 2 |  |  |  |  |  |  |  |  |  |  |  |  |
+| 11 | 2 | Practice Exam (see the Practice Exam standard) |  |  |  |  |  |  |  |  |  |  |  |
 | 12 | 2 |  |  |  |  |  |  |  |  |  |  |  |  |
 | 13 | 3 | Cumulative Review / Practice |  |  |  |  |  |  |  |  |  |  |  |
 | 14 | 3 | Final Exam (HonorLock proctored) |  |  |  | Final Exam |  |  |  |  |  |  |  |
