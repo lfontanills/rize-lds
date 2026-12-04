@@ -38,4 +38,4 @@ The act structure provides consistent scaffolding across Rize's Pillars catalog 
 
 # Open Item(s)
 
-- Pillars act boundaries (exact unit ranges) are left to the course templates.
+- None. Pillars act boundaries (exact unit ranges) are set by the [course templates](../course-templates/README.md): project-primary U1–3 / U4–11 / U12–14; exam-primary U1–3 / U4–12 / U13–14. Closed 12/4.

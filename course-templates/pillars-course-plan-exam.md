@@ -42,7 +42,7 @@ The sheet's example rows are left over from Project Management I (PROJM) and are
 
 ## Validation checks
 
-The sheet runs these as formulas.
+Template defaults, not standards.
 
 | Check |
 |---|
@@ -51,8 +51,6 @@ The sheet runs these as formulas.
 | Midterm 100-200 pts |
 | Act 1 <= 250 pts |
 | Max 5 units w/ secondary |
-| No secondary > 15 pts |
 | Midterm unit exam-only |
 | Final unit exam-only |
 | >=9 exam-practice primaries |
-| Skill benchmarked in Unit 6 |
