@@ -20,7 +20,7 @@
 - Midterm checkpoint in Act 2 (default Unit 7). ⚙ *(pillars only)*
 - Act map: U1–2 / U3–6 / U7–9 / U10–14, anchored to the registration calendar (Exception: Capstone courses use 3-act structure as they are not anchored to the registration calendar). *(pathways only)*
 - Cumulative Review (Unit 13) + Final Exam (Unit 14) — Exam-Primary. ⚙ *(pillars-exam only)*
-- Final Project Proposal (default Unit 10) + Draft (Unit 11) + Submission (Unit 13) + Async Fair (Unit 14) — Project-Primary. ⚙ *(pillars-project only)*
+- Final Project Proposal (Unit 9 or 10) + Draft (default Unit 12; may move to Unit 11) + Submission (Unit 14); Async Fair optional, as a secondary in Unit 14 — Project-Primary. ⚙ *(pillars-project only)*
 
 
 ## Activity Mix

@@ -15,7 +15,9 @@ copied: 2026-12-04
 
 # Pillars course plan (exam-primary)
 
-> **Career milestones are out of date here.** The CM rows (MyCareer Onboarding in Unit 3, ROI Journey in Units 7–9) predate the new CMs. Francesca's CM sheet is the source of truth for which milestones go where.
+> **Career milestones are out of date here.** The CM rows (MyCareer Onboarding in Unit 3, ROI Journey in Units 7–9) predate the new CMs. The [Universal Career Milestone Tracker](https://docs.google.com/spreadsheets/d/1g3uMziNo1B1XR-zkj5hhUJXlD_o4O58CQi8YWItgsmM) (Francesca) is the source of truth for which milestones go where.
+
+> **Practice exam:** the [Practice Exam](../standards/practice-exam.md) standard puts a practice exam in Unit 11. This sheet doesn't show it yet; follow the standard.
 
 ## LO Map
 

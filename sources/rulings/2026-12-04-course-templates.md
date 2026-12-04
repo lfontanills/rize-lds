@@ -1,0 +1,8 @@
+# Rulings, 2026-12-04 (Laura Fontanills): Pillars course plan templates vs the standards
+
+Sources: `course-templates/pillars-course-plan-project.md` and `course-templates/pillars-course-plan-exam.md`, copied from the "[Pillars Template] Course Plan" sheets.
+
+- Project-primary unit placement. Laura: "use template". Act Structure, check, Default, auto, pillars-project, in the template's terms: "Final Project Proposal (Unit 9 or 10) + Draft (default Unit 12; may move to Unit 11) + Submission (Unit 14); Async Fair optional, as a secondary in Unit 14 — Project-Primary."
+- Practice exam. Laura: "Keep practice exam standard and apply". The Practice Exam standard (Unit 11) stands; the exam template is noted to follow it.
+- Exam template LO Map example rows (left over from PROJM). Laura: "correct, this will be filled based on program and course". Not copied.
+- CM source of truth. Laura confirmed the Universal Career Milestone Tracker (https://docs.google.com/spreadsheets/d/1g3uMziNo1B1XR-zkj5hhUJXlD_o4O58CQi8YWItgsmM).

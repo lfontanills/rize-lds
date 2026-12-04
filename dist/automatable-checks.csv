@@ -41,7 +41,7 @@ course-plan,point-allocation,Point Allocation,Default,script + reviewer,Pathways
 "course-plan, rubric",learning-outcome-assessment-frequency,Learning Outcome Assessment Frequency,Required,script,"Pathways, Pillars",Every CLO appears in the rubric of at least two graded assignments or project components.
 "course-plan, unit",act-structure,Act Structure,Default,script,pillars,Midterm checkpoint in Act 2 (default Unit 7).
 "course-plan, unit",act-structure,Act Structure,Default,script,pillars-exam,Cumulative Review (Unit 13) + Final Exam (Unit 14) — Exam-Primary.
-"course-plan, unit",act-structure,Act Structure,Default,script,pillars-project,Final Project Proposal (default Unit 10) + Draft (Unit 11) + Submission (Unit 13) + Async Fair (Unit 14) — Project-Primary.
+"course-plan, unit",act-structure,Act Structure,Default,script,pillars-project,"Final Project Proposal (Unit 9 or 10) + Draft (default Unit 12; may move to Unit 11) + Submission (Unit 14); Async Fair optional, as a secondary in Unit 14 — Project-Primary."
 discussion,discussion-guidelines,Discussion Guidelines,Default,script,"Pathways, Pillars",Discussions list any resources students should review before posting
 every-page,heading-hierarchy,Heading Hierarchy,Required,script,"Pathways, Pillars, MBA","Within a page, headings follow H2 → H3 → H4 in nested order. H1 is the page title (implicit, set by the platform). No heading level is skipped."
 every-page,hyperlink-text,Hyperlink Text,Required,script + reviewer,"Pathways, Pillars, MBA","Every hyperlink's visible text describes what the link is or where it goes — never ""click here,"" ""read more,"" ""this link,"" or a bare URL."

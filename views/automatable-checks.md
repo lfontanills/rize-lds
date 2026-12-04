@@ -84,7 +84,7 @@
 |---|---|---|---|---|
 | Default | [Act Structure](../standards/act-structure.md) | Midterm checkpoint in Act 2 (default Unit 7). | pillars | script |
 | Default | [Act Structure](../standards/act-structure.md) | Cumulative Review (Unit 13) + Final Exam (Unit 14) — Exam-Primary. | pillars-exam | script |
-| Default | [Act Structure](../standards/act-structure.md) | Final Project Proposal (default Unit 10) + Draft (Unit 11) + Submission (Unit 13) + Async Fair (Unit 14) — Project-Primary. | pillars-project | script |
+| Default | [Act Structure](../standards/act-structure.md) | Final Project Proposal (Unit 9 or 10) + Draft (default Unit 12; may move to Unit 11) + Submission (Unit 14); Async Fair optional, as a secondary in Unit 14 — Project-Primary. | pillars-project | script |
 
 ## discussion (1)
 
