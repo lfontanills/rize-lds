@@ -1,32 +1,51 @@
 # rize-lds
 
-Rize's Learning Design Standards. This repo is the source of truth; Notion will become external, partner-facing documentation.
+**Rize's Learning Design Standards: the single source of truth.** One repo for Pathways and Pillars. It replaces the Notion Standards Catalog, Workbench's Pillars standards file, Kate's September 2026 changes and the Pathways revision ruleset, all of which are folded in here. Notion will become external, partner-facing documentation.
 
-## What's here (step 1: the port)
+## Where to look
 
-`standards/` holds the 64 pages of the Notion **Standards Catalog** (Learning Design Standards Hub), one Markdown file per page, unchanged:
+| You are | Read |
+|---|---|
+| An ID | The viewer, filtered to your course type: `dist/viewer.html` (published at https://claude.ai/artifact/FYVtuJ7xk6iMqCSrQ6zhQD) |
+| A tool or agent (Workbench, Psyque) | `dist/standards.json` |
+| Engineering, for automation | `views/automatable-checks.md` (also `dist/automatable-checks.csv`) |
+| Anyone browsing | `INDEX.md` (by section) or `views/by-object.md` (by what a standard governs) |
 
-- **Frontmatter** = the Catalog's database properties: `title`, `section`, `subsection`, `status`, `classification`, `applies_to`, `cross_cuts`, `pipeline_links`, plus `notion_url` and `notion_last_edited`. Values are exactly as in Notion.
-- **Body** = the page content, converted from Notion to Markdown with nothing reworded or removed.
+Every file under `views/`, `dist/` and `INDEX.md` is generated. Never edit them by hand: edit `standards/`, then run `python3 scripts/build.py` and `python3 scripts/render_viewer.py`.
 
-`standards/archive/` holds the two standards Notion marks Deprecated, unchanged. `CHANGELOG.md` records changes from here on.
+## How a standard is written
 
-Each standard also lists the things it governs in `applies_to_objects` (course plan, unit, assignment, discussion, quiz, exam, problem set, resource, rubric, every page; defined in `objects.yaml`). The file name is the standard's permanent ID.
+One Markdown file per standard in `standards/`. The file name (for example `turn-in-quality`) is the permanent ID.
 
-`INDEX.md` lists every standard by Notion section; `views/by-object.md` lists them by what they govern. Both are generated: `python3 scripts/build.py`. The filterable viewer for IDs is `dist/viewer.html` (`python3 scripts/render_viewer.py`), published at https://claude.ai/artifact/FYVtuJ7xk6iMqCSrQ6zhQD.
+- **Frontmatter:** `title`, `section`, `owner` (see `owners.yaml`), `status` (Stable, Interim, Under Evaluation), `classification`, `applies_to` (Pathways, Pillars) and `applies_to_objects` (course plan, unit, assignment, discussion, quiz, exam, problem set, resource, rubric, every page; see `objects.yaml`).
+- **`# Standard`:** a one-paragraph summary.
+- **`## What compliance looks like`:** the checks. Each is one line:
+  - `- **Required.** <rule> {auto}`: strict, platform and compliance rules. Every course does this.
+  - `- **Default.** <rule> {review}`: the expected design. A deviation goes through Learning & AI.
+  - The `{…}` tag says how it's checked: `auto` (a script can check it; ⚙ in the viewer), `review` (a person judges it), or both (`auto; review`: a script checks part, such as presence, and a reviewer judges the rest).
+  - Other tags scope a check: `pathways`, `pillars`, `pillars-exam`, `pillars-project`, `8w`, `14w`, `capstone`, `100`–`400`. An untagged check applies wherever the standard applies.
+  - An indented sub-line is part of the check above it. A plain paragraph after the list is a cross-reference ("See …").
+- **`## Recommended`:** good practice, not checked.
+- **`# Open Item(s)`:** questions still pending. Don't build against them.
 
-Snapshot: page content pulled 2026-11-23 and confirmed current against Notion on 2026-11-30 (every page's last-edited time matched); properties from the Catalog database on 2026-11-30.
+## Prescribed by templates, not by standards
 
-## Not in the port (on purpose)
+Some course components are fixed by other teams' templates, and IDs only make room for them and count their points:
 
-- The Hub's other pages: §1–§6 section pages, Build Guides, Pattern Library, Standards Pipeline, Foundational Principles, Glossary.
-- Anything outside Notion: Workbench's Pillars layer and rules, Kate's September edits, the July 2026 course-template work.
+- **Career milestones:** the lineup and point values come from the Universal Career Milestone Tracker (see Point Allocation).
+- **Onboarding:** the activities come from Academic Operations' current guidance; they total 50 points (see Onboarding Unit).
 
-These come in later, at the cross-reference step.
+The standards say that these are present and accounted for. They don't restate what they contain.
 
-## Plan
+## Where the wording comes from
 
-1. **Port** the Notion Catalog. *(done)*
-2. **Structure**: one flat folder, organized by metadata, with generated views. *(done)*
-3. **Architecture**: restructure so IDs can tell a rule from a best practice (Required vs Recommended).
-4. **Cross-reference** with other documentation (Pillars layer, Workbench, Kate's edits, July template, Psyque) and resolve conflicts.
+Every check is word for word from a source, or from one of Laura's recorded rulings. `scripts/build.py` fails if it isn't.
+
+- `sources/notion/`: the Notion Catalog as ported (2026-11-30).
+- `sources/revision-spec/`, `sources/kate-pillars/`, `sources/workbench/`, `sources/july-templates/`: the other documents folded in, frozen.
+- `sources/rulings/`: every decision, dated, in Laura's words.
+- `CHANGELOG.md`: what changed and when. `docs/process.md`: how the repo was built, and what's still parked.
+
+Guiding principles behind the standards: `docs/principles.md`.
+
+Owner: Laura Fontanills (Learning & AI).

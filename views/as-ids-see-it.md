@@ -10,7 +10,7 @@
 
 ## Act Structure
 
-*Owner: Learning & AI · Status: Interim ⚑ · Applies to: Pillars · Governs: Course plan, Unit*
+*Owner: Learning & AI · Status: Interim ⚑ · Applies to: Pathways, Pillars · Governs: Course plan, Unit*
 
 > All Pillars courses use a three-act structure governing unit sequencing and assessment pacing. The act structure is fixed; unit-by-unit content decisions belong to the ID and PC.
 
@@ -18,6 +18,7 @@
 
 - All Pillars courses use a three-act structure governing unit sequencing and assessment pacing. *(pillars only)*
 - Midterm checkpoint in Act 2 (default Unit 7). ⚙ *(pillars only)*
+- Act map: U1–2 / U3–6 / U7–9 / U10–14, anchored to the registration calendar (Exception: Capstone courses use 3-act structure as they are not anchored to the registration calendar). *(pathways only)*
 - Cumulative Review (Unit 13) + Final Exam (Unit 14) — Exam-Primary. ⚙ *(pillars-exam only)*
 - Final Project Proposal (default Unit 10) + Draft (Unit 11) + Submission (Unit 13) + Async Fair (Unit 14) — Project-Primary. ⚙ *(pillars-project only)*
 

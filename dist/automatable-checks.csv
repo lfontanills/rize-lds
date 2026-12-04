@@ -1,0 +1,104 @@
+object,standard_id,standard,level,method,scope,check
+assignment,assignment-submission-limits,Assignment Submission Limits,Required,script,"Pathways, Pillars","No assignment requires students to submit more than one link. When the work spans multiple URLs, students collect them in a single uploaded document, or submit files directly."
+assignment,assignment-guidelines,Assignment Guidelines,Default,script,Pathways,The assignment maps to at least 1 CLO via the rubric (See §4)
+"assignment, discussion",context-quality,Context Quality,Default,script + reviewer,"Pathways, Pillars",Under 200 words telling students what they’re doing this week and why (orient + providing context to the task ahead).
+"assignment, discussion",steps-quality,Steps Quality,Default,script + reviewer,"Pathways, Pillars","Every step has a short, descriptive title that names the action."
+"assignment, discussion",three-heading-structure,Three-Heading Structure,Default,script,"Pathways, Pillars","All three sections appear in every assignment and every discussion, in the order above."
+"assignment, discussion",turn-in-quality,Turn In Quality,Default,script + reviewer,"Pathways, Pillars","Every deliverable is listed by name, with format (document, slide deck, video, link) and length or count where applicable (word count, page count, slide count, time)."
+"assignment, discussion",turn-in-quality,Turn In Quality,Default,script,"Pathways, Pillars",Discussions: Turn In specifies the initial post length
+"assignment, discussion, quiz, exam, problem-set",activity-naming,Activity Naming,Default,script,"Pathways, Pillars","No numbering prefixes — not *Assignment 1*, *Week 3 Discussion*, or *Quiz 4: Topics from Last Week*."
+"assignment, discussion, quiz, exam, resource",sizing-instructions,Sizing Instructions,Default,script,"Pathways, Pillars","Every word, sentence, paragraph, or item count in student copy has both a lower and an upper bound. ""At least N,"" ""a minimum of,"" and ""N or more"" do not appear in student-facing sizing language."
+"assignment, resource",resource-step-integration,Resource-Step Integration,Default,script + reviewer,"Pathways, Pillars",Every required resource appears in the activity's Steps by descriptive name.
+"assignment, resource",resource-step-integration,Resource-Step Integration,Default,script,"Pathways, Pillars","Every resource reference in Steps resolves to an actual resource on the unit page (or to a resource in another unit, referenced per Cross-Unit Resource Reuse)."
+"assignment, resource",resource-step-integration,Resource-Step Integration,Default,script + reviewer,"Pathways, Pillars","Required resources are reachable at the point of use: each is available before, or linked from, the step that references it. A resource is not stranded after the activity with no in-step pointer back to it."
+course-plan,course-structure,Course Structure,Required,script,"Pathways, Pillars","The course plan contains exactly 14 units. A unit is a self-contained module of instruction, practice, and assessment, scoped to roughly one week of student work in a standard 14-week semester."
+course-plan,paid-materials-approval,Paid Materials Approval,Required,script,"Pathways, Pillars","The course plan lists all required paid materials, or explicitly states ""None.”"
+course-plan,point-allocation,Point Allocation,Required,script,Pathways,"Point values match across the assignment description, the LMS gradebook, and the course plan."
+course-plan,total-points,Total Points,Required,script,Pathways,The sum of all graded items in the course equals 1000.
+course-plan,total-points,Total Points,Required,script,Pathways,Extra credit does not count toward the 1000-point total
+course-plan,activity-mix,Activity Mix,Default,script,Pathways,The course includes graded assignments.
+course-plan,activity-mix,Activity Mix,Default,script,Pathways,Courses need a final assessment. This is either an exam or a project.
+course-plan,activity-mix,Activity Mix,Default,script,pillars-exam,Midterm exam and final exam are required.
+course-plan,activity-mix,Activity Mix,Default,script,pillars-project,"Final project arc (Proposal, Draft, Submission, Async Fair) is required."
+course-plan,activity-mix,Activity Mix,Default,script,pillars-project,Midterm checkpoint is required; format is flexible.
+course-plan,activity-mix,Activity Mix,Default,script + reviewer,Pathways,"Every unit includes at least one graded activity that meaningfully assesses one or more of the course's PLOs or CLOs. Career Milestones are tags on activities, not assessments of course outcomes — a unit whose only graded item is a CM violates this rule. Unit 1 is an exception and is not required to assess PLOs or CLOs, as it’s an onboarding unit."
+course-plan,final-project-milestones-and-feedback-cadence,Final Project Milestones and Feedback Cadence,Default,script,Pathways,"At least four final-project touchpoints appear in the course plan: proposal (or equivalent early-stage submission), draft, final submission, and asynchronous fair."
+course-plan,final-project-milestones-and-feedback-cadence,Final Project Milestones and Feedback Cadence,Default,script,Pathways,"At least one unit separates any two stages that require feedback incorporation (e.g., proposal → draft, draft → final). The async fair may follow the final submission with less spacing."
+course-plan,final-project-milestones-and-feedback-cadence,Final Project Milestones and Feedback Cadence,Default,script,8w,"In 8-week deployments, consecutive feedback-incorporating stages (especially draft → final) land in different calendar weeks. One unit of spacing alone does not satisfy this."
+course-plan,final-project-milestones-and-feedback-cadence,Final Project Milestones and Feedback Cadence,Default,script,Pathways,The final-project draft is worth fewer points than the final submission.
+course-plan,final-project-what-it-is,Final Project: What It Is,Default,script,Pathways,A final project exists with a rubric.
+course-plan,final-project-what-it-is,Final Project: What It Is,Default,script,Pathways,"Every PLO assigned to the course appears in at least one rubric criterion across the final project (criteria may be distributed across multiple project stages — e.g., draft rubric + final rubric)."
+course-plan,final-project-what-it-is,Final Project: What It Is,Default,script,Pathways,"At least 3 CLOs appears in at least one rubric criterion across the final project. CLO coverage may be distributed across project stages (e.g., draft rubric + final rubric)."
+course-plan,learning-outcomes,Learning Outcomes,Default,script,pillars,Every Pillars course has exactly one PLO.
+course-plan,learning-outcomes,Learning Outcomes,Default,script,pillars,Maximum 8 CLOs per course.
+course-plan,learning-outcomes,Learning Outcomes,Default,script + reviewer,pillars,"CLOs start with Apply, Analyze, Evaluate, or Create level Bloom's verbs."
+course-plan,learning-outcomes,Learning Outcomes,Default,script,pillars-exam,KLOs are documented in the LO Map sheet of the course plan.
+course-plan,learning-outcomes,Learning Outcomes,Default,script,pillars-exam,Each KLO is assessed by at least one auto-gradable exam question.
+course-plan,point-allocation,Point Allocation,Default,script,Pathways,"Final-project components, summed across all stages, total 200–400 points. Capstone courses may exceed this as these courses contain more final project components."
+course-plan,point-allocation,Point Allocation,Default,script,Pathways,"Within a unit, low-stakes activities (discussions, quizzes) are worth fewer points than substantive assignments."
+course-plan,point-allocation,Point Allocation,Default,script + reviewer,Pathways,"A unit whose total points are significantly higher than adjacent units has a clear scope reason — a synthesis assignment, a major project component — not stacked unrelated deliverables. Significantly higher = a unit total of 80 points or more."
+"course-plan, rubric",learning-outcome-assessment-frequency,Learning Outcome Assessment Frequency,Required,script,"Pathways, Pillars","Every PLO appears in the rubric of at least two graded assignments or project components. “Project components” includes individually-graded project stages (a graded draft counts as one touchpoint, a graded final submission as another)."
+"course-plan, rubric",learning-outcome-assessment-frequency,Learning Outcome Assessment Frequency,Required,script,"Pathways, Pillars",Every CLO appears in the rubric of at least two graded assignments or project components.
+"course-plan, unit",act-structure,Act Structure,Default,script,pillars,Midterm checkpoint in Act 2 (default Unit 7).
+"course-plan, unit",act-structure,Act Structure,Default,script,pillars-exam,Cumulative Review (Unit 13) + Final Exam (Unit 14) — Exam-Primary.
+"course-plan, unit",act-structure,Act Structure,Default,script,pillars-project,Final Project Proposal (default Unit 10) + Draft (Unit 11) + Submission (Unit 13) + Async Fair (Unit 14) — Project-Primary.
+discussion,discussion-guidelines,Discussion Guidelines,Default,script,"Pathways, Pillars",Discussions list any resources students should review before posting
+every-page,heading-hierarchy,Heading Hierarchy,Required,script,"Pathways, Pillars, MBA","Within a page, headings follow H2 → H3 → H4 in nested order. H1 is the page title (implicit, set by the platform). No heading level is skipped."
+every-page,hyperlink-text,Hyperlink Text,Required,script + reviewer,"Pathways, Pillars, MBA","Every hyperlink's visible text describes what the link is or where it goes — never ""click here,"" ""read more,"" ""this link,"" or a bare URL."
+every-page,image-alt-text,Image Alt Text,Required,script + reviewer,"Pathways, Pillars, MBA","Every informational image has descriptive alt text — the meaning the image carries, not ""image of…""."
+every-page,image-alt-text,Image Alt Text,Required,script,"Pathways, Pillars, MBA","Every decorative image has empty alt text, explicitly set (not omitted, not whitespace)."
+every-page,image-alt-text,Image Alt Text,Required,script + reviewer,"Pathways, Pillars, MBA","Charts, diagrams, and screenshots with information content carry alt text describing the information, not the visual appearance."
+every-page,image-quality,Image Quality,Required,script,"Pathways, Pillars, MBA",Informational images are at least 558 pixels wide at their largest dimension.
+every-page,image-quality,Image Quality,Required,script,"Pathways, Pillars, MBA","Image format is `.png` (for diagrams, screenshots, and graphics with sharp edges) or `.jpg` (for photographs)."
+every-page,lists,Lists,Required,script,"Pathways, Pillars, MBA","Lists are created using the editor's list-formatting tools — not manual dashes (`-`), asterisks (`*`), or typed-in numbering."
+every-page,table-accessibility,Table Accessibility,Required,script + reviewer,"Pathways, Pillars, MBA",Every embedded table has a title and alt text describing what the table contains.
+every-page,table-accessibility,Table Accessibility,Required,script,"Pathways, Pillars, MBA",Tables use a header row that the platform recognizes as such.
+every-page,unit-naming,Unit Naming,Required,script,"Pathways, Pillars","No calendar dates or absolute times in student copy — deadlines live in the LMS, not the page."
+every-page,video-and-audio-accessibility,Video and Audio Accessibility,Required,script + reviewer,"Pathways, Pillars, MBA","Every video content item with a thumbnail has descriptive alt text on the thumbnail — never blank, never a whitespace string."
+every-page,emphasis-discipline,Emphasis Discipline,Default,script,"Pathways, Pillars",Bold and italics are not layered on the same phrase to compound emphasis.
+every-page,hyperlink-text,Hyperlink Text,Default,script + reviewer,"Pathways, Pillars, MBA","Where the linked resource has a title, the link text matches the title."
+every-page,lists,Lists,Default,script,"Pathways, Pillars, MBA","Single-item ""lists"" are not used as visual layout devices."
+every-page,rich-text-spacing,Rich-Text Spacing,Default,script,"Pathways, Pillars",Single line breaks between paragraphs. No double or triple line breaks for visual spacing.
+every-page,rich-text-spacing,Rich-Text Spacing,Default,script,"Pathways, Pillars","Single line break after a heading, then the content."
+every-page,rich-text-spacing,Rich-Text Spacing,Default,script,"Pathways, Pillars","Where breathing room is needed between sections, use a heading or a horizontal rule — not empty content blocks. No whitespace-only text blocks."
+every-page,unit-naming,Unit Naming,Default,script,"Pathways, Pillars","Course copy refers to *Units* — ""in Unit 7,"" ""you'll return to this in Unit 9."" No ""next week,"" ""Week 7,"" ""last week's reading."""
+exam,practice-exam,Practice Exam,Default,script,pillars-exam,The course contains the universal Practice Exam `exam` document in Unit 11
+exam,practice-exam,Practice Exam,Default,script,pillars-exam,The practice exam is graded and worth 10 points
+exam,practice-exam,Practice Exam,Default,script,pillars-exam,"Format parity with the final: if the final has Show Your Work sections, the practice exam has a Show Your Work question; if the final is standard, the practice exam is standard."
+exam,practice-exam,Practice Exam,Default,script,pillars-exam,Proctoring is set to simulated (not proctored). The Honorlock configuration otherwise matches the final's.
+exam,show-your-work-exams,Show Your Work (Exams),Default,script + reviewer,"Pathways, Pillars","Every prompt that says ""show your work"" has the toggle on — and every toggled question's prompt actually asks for work."
+exam,show-your-work-exams,Show Your Work (Exams),Default,script,"Pathways, Pillars","SYW questions sit in the exam's final section(s); read in exam order, toggle states form one unbroken block of ""on"" ending at the last question."
+exam,show-your-work-exams,Show Your Work (Exams),Default,script,"Pathways, Pillars","No Work Submission / Upload Your Work sections, and no File Upload questions doing work-submission duty."
+"exam, problem-set, rubric",right-sized-rubric,Right-Sized Rubric,Default,script,"Pathways, Pillars",Most assignments in the course use the 6-level scale.
+"exam, problem-set, rubric",right-sized-rubric,Right-Sized Rubric,Default,script,"Pathways, Pillars","Discussions, career milestones participation tasks, completion-based tasks, and peer feedback use the 3-level scale."
+"exam, problem-set, rubric",right-sized-rubric,Right-Sized Rubric,Default,script,"Pathways, Pillars","Within a course, scale usage is consistent across activities of the same type."
+"exam, problem-set, rubric",right-sized-rubric,Right-Sized Rubric,Default,script,"Pathways, Pillars",New content uses 6-level or 3-level only.
+quiz,quiz-policies,Quiz Policies,Default,script,"Pathways, Pillars",Students get two attempts (or unlimited) on every quiz. Single-attempt quizzes are not used.
+quiz,quiz-policies,Quiz Policies,Default,script,"Pathways, Pillars",Quizzes are untimed unless the course is preparing students for a timed certification exam (documented in the framing).
+quiz,quiz-policies,Quiz Policies,Default,script,"Pathways, Pillars",All questions use auto-gradable types.
+quiz,quiz-question-design,Quiz Question Design,Default,script,"Pathways, Pillars","Every question is mapped to at least one learning outcome. In cert-exam-prep courses (Pillars proper and select Pathways cert courses), questions map to KLOs. In portfolio/applied Pathways courses with quiz content, questions map to CLOs."
+quiz,quiz-question-design,Quiz Question Design,Default,script,"Pathways, Pillars",Every question provides negative response text shown between attempts when a student answers incorrectly.
+quiz,quiz-structure,Quiz Structure,Default,script + reviewer,"Pathways, Pillars","The framing names the course topics the quiz covers and lists the resources students should review to do well, by descriptive name."
+"quiz, exam",exam-use,Exam Use,Default,script,pathways,"In Pathways, `exam` documents exist only in cert-prep courses (ASM, CFP); everything else uses `quiz`."
+"quiz, exam",exam-use,Exam Use,Default,script + reviewer,"Pathways, Pillars","Exams sit in the **Exams** assignment group; summative feedback — comments never reference a ""next attempt."""
+"quiz, exam",exam-use,Exam Use,Default,script,pillars,Midterm and final exams: timed.
+"quiz, exam",exam-use,Exam Use,Default,script,pillars,Final exam only: HonorLock proctored.
+"quiz, exam",exam-use,Exam Use,Default,script,pillars,"Midterm exam: Unproctored. Treat as a high-stakes practice run, not a security checkpoint."
+"quiz, exam",exam-use,Exam Use,Default,script + reviewer,pillars,Midterm and final exams: point value must be significantly higher than any individual quiz in the course.
+resource,exemplars,Exemplars,Default,script + reviewer,"Pathways, Pillars","Annotation is present, calibrated to the sub-type — full annotation for Parallel Exemplars; brief framing and key-feature callouts for Process Walkthroughs."
+resource,external-over-custom,External over Custom,Default,script + reviewer,pathways,"Any resource over 1000 words or ~10 minutes of viewing needs some scaffolding on the resource page. / Exceptions: Content-team-made videos don’t currently have a good container for this, so skip for now."
+resource,resource-naming,Resource Naming,Default,script,"Pathways, Pillars","No *Resource 1*, *Required Reading*, *Reading for Week N*."
+resource,source-citations,Source Citations,Default,script,"Pathways, Pillars",Every custom (Rize-authored) resource ends with a Sources section.
+resource,source-citations,Source Citations,Default,script + reviewer,"Pathways, Pillars",The Sources section lists materials by descriptive title and links to them.
+resource,source-citations,Source Citations,Default,script,"Pathways, Pillars",External resources do not carry a Sources section.
+rubric,criterion-level-lo-mapping,Criterion-Level LO Mapping,Default,script,"Pathways, Pillars",Each rubric criterion lists the specific outcome(s) it assesses.
+rubric,outcome-alignment-on-rubric-criteria,Outcome Alignment on Rubric Criteria,Default,script,"Pathways, Pillars",**Project courses:** every PLO and every CLO the activity assesses appears on at least one rubric criterion.
+rubric,outcome-alignment-on-rubric-criteria,Outcome Alignment on Rubric Criteria,Default,script,"Pathways, Pillars",**Cert-exam-prep courses:** every KLO the assessment covers appears on at least one question. Outcomes are not recorded at the activity level.
+rubric,peer-review-grading,Peer Review Grading,Default,script + reviewer,"Pathways, Pillars","Peer review is graded as its own activity — effort-based, low-stakes, with its own rubric or completion criteria."
+rubric,skill-mapping-with-rubrics,Skill Mapping with Rubrics,Default,script,Pathways,The course’s anticipated-skills is filled at course plan time.
+unit,onboarding-unit,Onboarding Unit,Required,script,Pathways,Onboarding items total 50 points.
+unit,resource-sufficiency,Resource Sufficiency,Default,script,pillars,"Quick-reference resources: placed first in the unit, before other resources and problem sets."
+unit,resource-sufficiency,Resource Sufficiency,Default,script,"Pathways, Pillars",Maximum two optional resources per unit.
+unit,resource-sufficiency,Resource Sufficiency,Default,script,"Pathways, Pillars",Optional resources are clearly marked as optional.
+unit,unit-activity-cap,Unit Activity Cap,Default,script,"Pathways, Pillars",A unit with more than two graded activities is flagged.
+unit,unit-activity-cap,Unit Activity Cap,Default,script,pillars,Maximum two activities per unit.

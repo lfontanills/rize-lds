@@ -2,6 +2,10 @@
 
 Changes to the standards in this repo, newest first. History from before the port lives in Notion: [Appendix C: Changelog & Version History](https://app.notion.com/p/3720538d0383813f8e7ee5454bf4feab).
 
+## 2026-12-04
+
+- **Released to `main`.** Cross-reference (step 4) done: the revision spec, Kate's Pillars changes, the LD-PIL layer and the July 2026 templates are folded in, for 68 standards across Pathways and Pillars. Act Structure gains the Pathways act map. README rewritten for IDs and tools; new `docs/principles.md`; new generated list of automatable checks for engineering (`views/automatable-checks.md`, `dist/automatable-checks.csv`). Course-type profiles parked: templates prescribe career milestones and onboarding, and the README says so. Rulings: `sources/rulings/2026-12-04-july-templates.md`.
+
 ## 2026-12-02
 
 - **Cross-reference (step 4), LD-PIL layer done.** New standards (Interim, Pillars): **Course Classification**, **Learning Outcomes** (PLOs, CLOs, KLOs), **Act Structure**, **Problem Set Structure**. Activity Mix now requires "a final assessment… either an exam or a project," plus Pillars exam and project-arc checks. Unit Activity Cap: max two activities per unit in Pillars. Exemplars: worked examples for exam-primary courses. Exam Use: no concept first met on the exam. Context's 200-word cap covers both programs. Learning Outcome Assessment Frequency counts exams in Pillars exam-primary courses; its May 29 changelog is removed.

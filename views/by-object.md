@@ -9,7 +9,7 @@ What applies to the thing you're building. A standard that governs more than one
 
 | Standard | Section | Status | Applies to |
 |---|---|---|---|
-| [Act Structure](../standards/act-structure.md) | §1 | Interim | Pillars |
+| [Act Structure](../standards/act-structure.md) | §1 | Interim | Pathways, Pillars |
 | [Activity Mix](../standards/activity-mix.md) | §1 | Stable | Pathways |
 | [Backwards Design](../standards/backwards-design.md) | §1 | Stable | Pathways |
 | [Course Classification](../standards/course-classification.md) | §1 | Interim | Pillars |
@@ -30,7 +30,7 @@ What applies to the thing you're building. A standard that governs more than one
 
 | Standard | Section | Status | Applies to |
 |---|---|---|---|
-| [Act Structure](../standards/act-structure.md) | §1 | Interim | Pillars |
+| [Act Structure](../standards/act-structure.md) | §1 | Interim | Pathways, Pillars |
 | [Onboarding Unit](../standards/onboarding-unit.md) | §1 | Stable | Pathways |
 | [Resource Sufficiency](../standards/resource-sufficiency.md) | §3 | Stable | Pathways, Pillars |
 | [Single-Topic Unit Coherence](../standards/single-topic-unit-coherence.md) | §1 | Stable | Pathways, Pillars |

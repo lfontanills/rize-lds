@@ -5,6 +5,7 @@ owner: learning-and-ai
 status: Interim
 classification: Design Standard
 applies_to:
+- Pathways
 - Pillars
 applies_to_objects:
 - course-plan
@@ -24,6 +25,7 @@ The act structure provides consistent scaffolding across Rize's Pillars catalog 
 
 - **Default.** All Pillars courses use a three-act structure governing unit sequencing and assessment pacing. {review; pillars}
 - **Default.** Midterm checkpoint in Act 2 (default Unit 7). {auto; pillars}
+- **Default.** Act map: U1–2 / U3–6 / U7–9 / U10–14, anchored to the registration calendar (Exception: Capstone courses use 3-act structure as they are not anchored to the registration calendar). {review; pathways}
 - **Default.** Cumulative Review (Unit 13) + Final Exam (Unit 14) — Exam-Primary. {auto; pillars-exam}
 - **Default.** Final Project Proposal (default Unit 10) + Draft (Unit 11) + Submission (Unit 13) + Async Fair (Unit 14) — Project-Primary. {auto; pillars-project}
 
@@ -36,4 +38,4 @@ The act structure provides consistent scaffolding across Rize's Pillars catalog 
 
 # Open Item(s)
 
-- Act boundaries (exact unit ranges) and the Pathways act map come with the July 2026 course-template pass.
+- Pillars act boundaries (exact unit ranges) are left to the course templates.

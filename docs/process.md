@@ -28,9 +28,9 @@
 | 1 | Port | ✅ Done 2026-11-30 | — |
 | 2 | Structure | ✅ Done 2026-12-01 | — |
 | 3 | Architecture | ✅ Done 2026-12-02 | — |
-| 4 | Cross-reference | In progress (branch `step-4-pillars`, on top of `step-4-revision-spec`) | ~3–4 h |
-| 5 | Course-type profiles | Added 2026-12-02 | ~1–2 h |
-| 6 | Release | | ~1 h |
+| 4 | Cross-reference | ✅ Done 2026-12-04 (three sources parked) | — |
+| 5 | Course-type profiles | Parked 2026-12-04 | — |
+| 6 | Release | ✅ Merged to `main` 2026-12-04 (sign-off and Notion parked) | — |
 
 ### 1. Port ✅
 
@@ -76,7 +76,9 @@ Options and reasoning: [Step 2: How to organize the standards](https://claude.ai
 
 **Done when** every standard is in the format with its wording unchanged (or changed by a recorded ruling), Laura agrees it solves the confusion, and the work is merged. Decisions so far: [Step 3: Rule or best practice?](https://claude.ai/artifact/7bfCF5Dz5pN8EgrzgCtYk7) and `sources/rulings/2026-12-01.md`.
 
-### 4. Cross-reference
+### 4. Cross-reference ✅
+
+**Result (2026-12-04):** the revision spec, Kate's Pillars changes, the LD-PIL layer and the July templates are folded in; 68 standards. Laura's goal: "integrate the new pillars standards and get everything in a single repo so we only look at 1 document from now on." Sources 4–6 (Notion section pages and Build Guides; the Workbench drift check; Psyque) are parked below.
 
 Go one source at a time. Each pass ends in new tagged checks, flags, or "no change":
 
@@ -104,9 +106,12 @@ Go one source at a time. Each pass ends in new tagged checks, flags, or "no chan
   - Triage ✅ [what looks random or overly specific](https://claude.ai/artifact/69WFUWWc6jv1KDptwRZR1Z). Dropped: LD-PIL-07A, 08, 13, 16, 21, LD-PIL-09's exam-primary part, WB-PSET-SIZE, WB-EXAM-POOL, Appendix B. Left: the mixed list (keep the rule, drop the numbers: LD-PIL-07, 09, 14, 18, 19, 20, WB-EXAM-CEILING) and the solid list (LD-PIL-02 to 06, 12). LD-GEN-01 to 03 and LD-PIL-01 go to a principles page at step 6 (Release).
   - Mixed and solid lists ✅ (Laura: "agree with suggestions on mixed and solid list, implement and move on"). New standards: Course Classification, Learning Outcomes, Act Structure, Problem Set Structure (all Interim, Pillars). Pillars checks added to Activity Mix, Unit Activity Cap, Exemplars, Exam Use; Context's 200-word cap now covers both programs; LO Assessment Frequency counts exams for Pillars exam-primary.
   - **To confirm:** four lines Claude drafted to drop the numbers: "Project-primary PLO: Create or Evaluate level.", "Exam-primary PLO: Apply level or higher.", "Each KLO is assessed by at least one auto-gradable exam question.", "Exam-primary courses: for each distinct question type in the exam, provide worked examples."; and Learning Outcomes' owner (Learning & AI or Ac Ops).
+- **July 2026 course templates ✅ 2026-12-04.** [Review doc](https://claude.ai/artifact/3Dk9FjbmL3xJzricZaxWoa); rulings: `sources/rulings/2026-12-04-july-templates.md`; frozen source: `sources/july-templates/`. 14 of 17 Build Spec items were already covered; back-loading and "points strictly rise" not ported (12/1 rulings stand); onboarding stays with Ac Ops; Act Structure gains the Pathways act map.
   - Background: Workbench's `standards/standards.md`: 22 LD-PIL standards, 3 LD-GEN principles, 3 Workbench rules, plus `dev/docs/pillars-port-conflicts.md`. One Catalog area at a time, as in step 3; each rule folds into a Catalog standard as `pillars`-tagged checks or becomes a new standard; Kate wins conflicts. This replaces source 1 above.
 
-### 5. Course-type profiles
+### 5. Course-type profiles (parked)
+
+**Parked 2026-12-04.** Laura: "park profiles. let workbench figure it out. templates are not standards, IDs just need to know that some things are prescribed by templates (CMs, onboarding)". The README now says which components templates prescribe. The plan below stays for later.
 
 *Added 2026-12-02.* Laura: "right now the course template shit doesnt live...anywhere. I know it isn't strictly a standard but it does impact how IDs go and build courses."
 
@@ -122,7 +127,11 @@ Profiles carry no levels and no checks, so no one reads guidance as an audited r
 
 **Done when** each in-scope type has a profile Laura has read, every line traces to a source, and the viewer shows it.
 
-### 6. Release
+### 6. Release ✅
+
+**Done 2026-12-04:** README rewritten for IDs and tools (Workbench reads `dist/standards.json`); principles page (`docs/principles.md`); generated list of automatable checks for engineering (`views/automatable-checks.md`, `dist/automatable-checks.csv`); both step-4 branches merged to `main`. Still to do (parked): An's sign-off, a walk through the viewer per course type, removing review aids, rebuilding Notion as external docs.
+
+Original checklist:
 
 - Rewrite the README.
 - Remove the review aids (source tags, flags).
@@ -140,12 +149,10 @@ Items that came up early and belong to a later step:
   - 300-level guidance: trust Rob's edits, but see them in context first.
   - Career milestone lineups: link to the Universal CM Tracker; don't copy it.
 - **(Step 4)** Rob Lucas's 10/29 edits to the 300-level guidance docs. Drive shows no content change to compare; check Version history or ask Rob.
-- **(Step 4)** The AI Assignment rule and the list of items removed in F26: Ac Ops content, or a repo rule?
 - **(Step 4)** Kate's Pillars project-template conflict (C18), unverified.
 - **(Step 5, course-type profiles)** The CM Tracker's owner.
 - **(Step 4)** Problem Set Structure exists now (12/2, from LD-PIL-19). Right-Sized Rubric still says exam and problem-set standards are pending in the Standards Pipeline.
 - **(When Matt confirms)** Swap the placeholder object names for Psyque's exact document type names: a find-and-replace across `objects.yaml` and the standards' frontmatter.
-- **(Step 4)** The July act-map rationale says "Points concentrate late in the course by design," which conflicts with sunsetting "back-loaded" and "final project units are worth more."
 - **(Step 4)** Learning Outcome Assessment Frequency: its Required checks still say "appears in the rubric". A Pillars context line now says exams count (12/2), and the May 29 changelog is gone. Reword the checks if needed.
 - **(Later, separate piece)** "Human / peer review" checks for student-eye judgments, such as Context Quality's "Why does this matter to me?" and Assignment Guidelines' Clarity / Utility / Fun tests. Recommended for now.
 - **(Laura checks Psyque, then step 4's Psyque pass)**
@@ -163,8 +170,8 @@ Items that came up early and belong to a later step:
 - **(Step 5, course-type profiles)** Kate's "fixed components at a glance (for F26 Pathways)": 1,000 points, act map, final-project stages and points, skills on rubric criteria.
 - **(Ask Kate)** "Need to update with updates Zak guidance" under §4 Grading & Rubrics in her doc: what it refers to.
 - **(Later)** Kate's idea: an AI-language standard or pattern.
-- **(Step 6)** A short principles page: LD-GEN-01 Online Skeptic, LD-GEN-02 Clarity > Relevance > Fun, LD-GEN-03 Every Action is Earned, LD-PIL-01 (Pillars student; Sequence test).
-- **(Step 6)** Rewrite the README.
+- **(After release)** Step 4's parked sources: Notion's section pages and Build Guides; the Workbench drift check (`integration/lds-drift-check-2026-11-18.md`); Psyque (what breaks if the Build Guides go away).
+- **(After release)** An's sign-off; a viewer walk-through per course type; decide what Notion becomes.
 
 ## Housekeeping (for Claude)
 

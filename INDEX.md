@@ -7,7 +7,7 @@
 
 | Standard | Status | Classification | Applies to |
 |---|---|---|---|
-| [Act Structure](standards/act-structure.md) | Interim | Design Standard | Pillars |
+| [Act Structure](standards/act-structure.md) | Interim | Design Standard | Pathways, Pillars |
 | [Activity Mix](standards/activity-mix.md) | Stable | Design Standard | Pathways |
 | [Backwards Design](standards/backwards-design.md) | Stable | Design Standard | Pathways |
 | [Course Classification](standards/course-classification.md) | Interim | Design Standard | Pillars |
