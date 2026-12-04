@@ -212,3 +212,15 @@ for _obj in sorted({r["object"] for r in _rows}):
     _out += [f"| {r['level']} | [{r['standard']}](../standards/{r['standard_id']}.md) | {r['check'].replace('|', '/')} | {r['scope']} | {r['method']} |" for r in _grp]
 (ROOT / "views/automatable-checks.md").write_text("\n".join(_out).strip() + "\n")
 print(f"Wrote views/automatable-checks.md and dist/automatable-checks.csv: {len(_rows)} checks")
+
+# dist/templates.json: the course templates (course-templates/), kept apart from the standards.
+# Templates are not standards: nothing here is checked, and nothing carries Required or Default.
+_tpl = []
+for _f in sorted((ROOT / "course-templates").glob("*.md")):
+    if _f.name == "README.md":
+        continue
+    _m = re.match(r"---\n(.*?)\n---\n(.*)", _f.read_text(), re.S)
+    _fm = yaml.safe_load(_m.group(1))
+    _tpl.append({"id": _f.stem, "path": f"course-templates/{_f.name}", **_fm, "body": _m.group(2).strip()})
+(ROOT / "dist/templates.json").write_text(_json.dumps({"count": len(_tpl), "templates": _tpl}, indent=2, ensure_ascii=False, default=str) + "\n")
+print(f"Wrote dist/templates.json: {len(_tpl)} templates")

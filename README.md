@@ -7,7 +7,7 @@
 | You are | Read |
 |---|---|
 | An ID | The viewer, filtered to your course type: `dist/viewer.html` (published at https://claude.ai/artifact/FYVtuJ7xk6iMqCSrQ6zhQD) |
-| A tool or agent (Workbench, Psyque) | `dist/standards.json` |
+| A tool or agent (Workbench, Psyque) | `dist/standards.json`; course templates in `dist/templates.json` |
 | Engineering, for automation | `views/automatable-checks.md` (also `dist/automatable-checks.csv`) |
 | Anyone browsing | `INDEX.md` (by section) or `views/by-object.md` (by what a standard governs) |
 
@@ -36,6 +36,8 @@ Some course components are fixed by other teams' templates, and IDs only make ro
 - **Onboarding:** the activities come from Academic Operations' current guidance; they total 50 points (see Onboarding Unit).
 
 The standards say that these are present and accounted for. They don't restate what they contain.
+
+Course plan templates live in `course-templates/` (see its README), separate from the standards.
 
 ## Where the wording comes from
 
