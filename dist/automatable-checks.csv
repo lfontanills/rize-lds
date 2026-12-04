@@ -73,6 +73,7 @@ exam,show-your-work-exams,Show Your Work (Exams),Default,script,"Pathways, Pilla
 "exam, problem-set, rubric",right-sized-rubric,Right-Sized Rubric,Default,script,"Pathways, Pillars","Discussions, career milestones participation tasks, completion-based tasks, and peer feedback use the 3-level scale."
 "exam, problem-set, rubric",right-sized-rubric,Right-Sized Rubric,Default,script,"Pathways, Pillars","Within a course, scale usage is consistent across activities of the same type."
 "exam, problem-set, rubric",right-sized-rubric,Right-Sized Rubric,Default,script,"Pathways, Pillars",New content uses 6-level or 3-level only.
+quiz,quiz-structure,Quiz Structure,Required,script,"Pathways, Pillars","A quiz's point total divides evenly by its number of questions, so every question carries the same points with no rounding error."
 quiz,quiz-policies,Quiz Policies,Default,script,"Pathways, Pillars",Students get two attempts (or unlimited) on every quiz. Single-attempt quizzes are not used.
 quiz,quiz-policies,Quiz Policies,Default,script,"Pathways, Pillars",Quizzes are untimed unless the course is preparing students for a timed certification exam (documented in the framing).
 quiz,quiz-policies,Quiz Policies,Default,script,"Pathways, Pillars",All questions use auto-gradable types.

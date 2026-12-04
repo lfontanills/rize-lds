@@ -27,6 +27,7 @@ A quiz is a contained learning artifact. The student arrives, reads what the qui
 - **Default.** The framing names the course topics the quiz covers and lists the resources students should review to do well, by descriptive name. {auto; review}
 - **Default.** The framing names any prerequisite work students should complete before attempting the quiz. {review}
 - **Default.** All graded content lives in the questions, not the framing. {review}
+- **Required.** A quiz's point total divides evenly by its number of questions, so every question carries the same points with no rounding error. {auto}
 
 The quiz title is descriptive — readers know what the quiz covers from the title alone. See Activity Naming.
 

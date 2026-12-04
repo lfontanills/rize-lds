@@ -654,6 +654,10 @@
 
 > Quizzes have three components: a descriptive title, an instructional framing, and a set of questions. The framing carries any pre-attempt context — topics covered, prerequisite work students should complete, special instructions, and the resources students should review. All graded content lives in the questions.
 
+**Required**: every course does this.
+
+- A quiz's point total divides evenly by its number of questions, so every question carries the same points with no rounding error. ⚙
+
 **Default**: do this unless you have a good reason; deviations go through Learning & AI.
 
 - The framing names the course topics the quiz covers and lists the resources students should review to do well, by descriptive name. ⚙ + review

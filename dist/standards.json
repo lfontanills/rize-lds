@@ -2676,6 +2676,13 @@
           "method": "review",
           "tags": [],
           "notes": []
+        },
+        {
+          "level": "required",
+          "text": "A quiz's point total divides evenly by its number of questions, so every question carries the same points with no rounding error.",
+          "method": "auto",
+          "tags": [],
+          "notes": []
         }
       ],
       "context": [
