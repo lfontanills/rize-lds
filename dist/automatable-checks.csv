@@ -11,7 +11,7 @@ assignment,assignment-guidelines,Assignment Guidelines,Default,script,Pathways,T
 "assignment, resource",resource-step-integration,Resource-Step Integration,Default,script + reviewer,"Pathways, Pillars",Every required resource appears in the activity's Steps by descriptive name.
 "assignment, resource",resource-step-integration,Resource-Step Integration,Default,script,"Pathways, Pillars","Every resource reference in Steps resolves to an actual resource on the unit page (or to a resource in another unit, referenced per Cross-Unit Resource Reuse)."
 "assignment, resource",resource-step-integration,Resource-Step Integration,Default,script + reviewer,"Pathways, Pillars","Required resources are reachable at the point of use: each is available before, or linked from, the step that references it. A resource is not stranded after the activity with no in-step pointer back to it."
-course-plan,course-structure,Course Structure,Required,script,"Pathways, Pillars","The course plan contains exactly 14 units. A unit is a self-contained module of instruction, practice, and assessment, scoped to roughly one week of student work in a standard 14-week semester."
+course-plan,course-structure,Course Structure,Required,script,"Pathways, Pillars",The course plan contains exactly 14 units.
 course-plan,paid-materials-approval,Paid Materials Approval,Required,script,"Pathways, Pillars","The course plan lists all required paid materials, or explicitly states ""None.”"
 course-plan,point-allocation,Point Allocation,Required,script,Pathways,"Point values match across the assignment description, the LMS gradebook, and the course plan."
 course-plan,total-points,Total Points,Required,script,Pathways,The sum of all graded items in the course equals 1000.

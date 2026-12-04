@@ -44,7 +44,7 @@
 
 | Level | Standard | Check | Scope | Method |
 |---|---|---|---|---|
-| Required | [Course Structure](../standards/course-structure.md) | The course plan contains exactly 14 units. A unit is a self-contained module of instruction, practice, and assessment, scoped to roughly one week of student work in a standard 14-week semester. | Pathways, Pillars | script |
+| Required | [Course Structure](../standards/course-structure.md) | The course plan contains exactly 14 units. | Pathways, Pillars | script |
 | Required | [Paid Materials Approval](../standards/paid-materials-approval.md) | The course plan lists all required paid materials, or explicitly states "None.” | Pathways, Pillars | script |
 | Required | [Point Allocation](../standards/point-allocation.md) | Point values match across the assignment description, the LMS gradebook, and the course plan. | Pathways | script |
 | Required | [Total Points](../standards/total-points.md) | The sum of all graded items in the course equals 1000. | Pathways | script |

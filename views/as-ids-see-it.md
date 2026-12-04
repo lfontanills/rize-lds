@@ -83,7 +83,7 @@
 
 **Required**: every course does this.
 
-- The course plan contains exactly 14 units. A unit is a self-contained module of instruction, practice, and assessment, scoped to roughly one week of student work in a standard 14-week semester. ⚙
+- The course plan contains exactly 14 units. ⚙
 
 
 ## Final Project Milestones and Feedback Cadence
