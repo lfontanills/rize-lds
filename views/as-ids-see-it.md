@@ -638,7 +638,7 @@
 
 **Default**: do this unless you have a good reason; deviations go through Learning & AI.
 
-- Every question is mapped to at least one learning outcome. In cert-exam-prep courses (Pillars proper and select Pathways cert courses), questions map to KLOs. In portfolio/applied Pathways courses with quiz content, questions map to CLOs. ⚙
+- Every question is mapped to at least one learning outcome. In exam-primary courses (Pillars exam-primary and Pathways cert-prep courses), questions map to KLOs. In all other courses, questions map to CLOs. ⚙
 - Every question provides negative response text shown between attempts when a student answers incorrectly. ⚙
 - The negative response text points to the specific resource students should review before re-attempting.
 
@@ -902,12 +902,12 @@
 
 *Owner: Engineering · Status: Under Evaluation ⚑ · Applies to: Pathways, Pillars · Governs: Rubric*
 
-> Learning outcome alignment lives on the assessment artifact that actually does the measuring. For portfolio/applied courses, that's the rubric: every PLO or CLO the activity assesses maps to one or more rubric criteria. For cert-exam-prep courses, that's the question: every exam or problem-set item maps to one or more KLOs (see §2 Quiz Question Design). Activity-level outcome alignment is not used as a fallback in either case.
+> Learning outcome alignment lives on the assessment artifact that actually does the measuring. For portfolio/applied courses, that's the rubric: every PLO or CLO the activity assesses maps to one or more rubric criteria. For exam-primary courses (Pillars exam-primary and Pathways cert-prep courses), that's the question: every exam or problem-set item maps to one or more KLOs (see §2 Quiz Question Design). Activity-level outcome alignment is not used as a fallback in either case.
 
 **Default**: do this unless you have a good reason; deviations go through Learning & AI.
 
 - **Project courses:** every PLO and every CLO the activity assesses appears on at least one rubric criterion. ⚙
-- **Cert-exam-prep courses:** every KLO the assessment covers appears on at least one question. Outcomes are not recorded at the activity level. ⚙
+- **Exam-primary courses:** every KLO the assessment covers appears on at least one question. Outcomes are not recorded at the activity level. ⚙
 - If an outcome doesn't fit cleanly into a criterion (portfolio) or a question (cert-prep), the rubric or question set is revised — the outcome is not orphaned at the activity level.
 
 

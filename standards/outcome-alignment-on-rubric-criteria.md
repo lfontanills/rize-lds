@@ -20,7 +20,7 @@ notion_last_edited: '2026-07-09T22:38:38.268Z'
 
 # Standard
 
-> Learning outcome alignment lives on the assessment artifact that actually does the measuring. For portfolio/applied courses, that's the rubric: every PLO or CLO the activity assesses maps to one or more rubric criteria. For cert-exam-prep courses, that's the question: every exam or problem-set item maps to one or more KLOs (see §2 Quiz Question Design). Activity-level outcome alignment is not used as a fallback in either case.
+> Learning outcome alignment lives on the assessment artifact that actually does the measuring. For portfolio/applied courses, that's the rubric: every PLO or CLO the activity assesses maps to one or more rubric criteria. For exam-primary courses (Pillars exam-primary and Pathways cert-prep courses), that's the question: every exam or problem-set item maps to one or more KLOs (see §2 Quiz Question Design). Activity-level outcome alignment is not used as a fallback in either case.
 
 ## Why
 
@@ -29,7 +29,7 @@ The artifact that does the assessing is where the alignment record needs to live
 ## What compliance looks like
 
 - **Default.** **Project courses:** every PLO and every CLO the activity assesses appears on at least one rubric criterion. {auto}
-- **Default.** **Cert-exam-prep courses:** every KLO the assessment covers appears on at least one question. Outcomes are not recorded at the activity level. {auto}
+- **Default.** **Exam-primary courses:** every KLO the assessment covers appears on at least one question. Outcomes are not recorded at the activity level. {auto}
 - **Default.** If an outcome doesn't fit cleanly into a criterion (portfolio) or a question (cert-prep), the rubric or question set is revised — the outcome is not orphaned at the activity level. {review}
 
 ## See also

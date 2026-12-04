@@ -2049,7 +2049,7 @@
       ],
       "notion_url": "https://app.notion.com/p/36f0538d038380b98c56eab0a5eeac5c",
       "notion_last_edited": "2026-07-09T22:38:38.268Z",
-      "summary": "Learning outcome alignment lives on the assessment artifact that actually does the measuring. For portfolio/applied courses, that's the rubric: every PLO or CLO the activity assesses maps to one or more rubric criteria. For cert-exam-prep courses, that's the question: every exam or problem-set item maps to one or more KLOs (see §2 Quiz Question Design). Activity-level outcome alignment is not used as a fallback in either case.",
+      "summary": "Learning outcome alignment lives on the assessment artifact that actually does the measuring. For portfolio/applied courses, that's the rubric: every PLO or CLO the activity assesses maps to one or more rubric criteria. For exam-primary courses (Pillars exam-primary and Pathways cert-prep courses), that's the question: every exam or problem-set item maps to one or more KLOs (see §2 Quiz Question Design). Activity-level outcome alignment is not used as a fallback in either case.",
       "checks": [
         {
           "level": "default",
@@ -2060,7 +2060,7 @@
         },
         {
           "level": "default",
-          "text": "**Cert-exam-prep courses:** every KLO the assessment covers appears on at least one question. Outcomes are not recorded at the activity level.",
+          "text": "**Exam-primary courses:** every KLO the assessment covers appears on at least one question. Outcomes are not recorded at the activity level.",
           "method": "auto",
           "tags": [],
           "notes": []
@@ -2603,7 +2603,7 @@
       "checks": [
         {
           "level": "default",
-          "text": "Every question is mapped to at least one learning outcome. In cert-exam-prep courses (Pillars proper and select Pathways cert courses), questions map to KLOs. In portfolio/applied Pathways courses with quiz content, questions map to CLOs.",
+          "text": "Every question is mapped to at least one learning outcome. In exam-primary courses (Pillars exam-primary and Pathways cert-prep courses), questions map to KLOs. In all other courses, questions map to CLOs.",
           "method": "auto",
           "tags": [],
           "notes": []

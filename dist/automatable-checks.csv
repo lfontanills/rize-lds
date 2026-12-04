@@ -76,7 +76,7 @@ exam,show-your-work-exams,Show Your Work (Exams),Default,script,"Pathways, Pilla
 quiz,quiz-policies,Quiz Policies,Default,script,"Pathways, Pillars",Students get two attempts (or unlimited) on every quiz. Single-attempt quizzes are not used.
 quiz,quiz-policies,Quiz Policies,Default,script,"Pathways, Pillars",Quizzes are untimed unless the course is preparing students for a timed certification exam (documented in the framing).
 quiz,quiz-policies,Quiz Policies,Default,script,"Pathways, Pillars",All questions use auto-gradable types.
-quiz,quiz-question-design,Quiz Question Design,Default,script,"Pathways, Pillars","Every question is mapped to at least one learning outcome. In cert-exam-prep courses (Pillars proper and select Pathways cert courses), questions map to KLOs. In portfolio/applied Pathways courses with quiz content, questions map to CLOs."
+quiz,quiz-question-design,Quiz Question Design,Default,script,"Pathways, Pillars","Every question is mapped to at least one learning outcome. In exam-primary courses (Pillars exam-primary and Pathways cert-prep courses), questions map to KLOs. In all other courses, questions map to CLOs."
 quiz,quiz-question-design,Quiz Question Design,Default,script,"Pathways, Pillars",Every question provides negative response text shown between attempts when a student answers incorrectly.
 quiz,quiz-structure,Quiz Structure,Default,script + reviewer,"Pathways, Pillars","The framing names the course topics the quiz covers and lists the resources students should review to do well, by descriptive name."
 "quiz, exam",exam-use,Exam Use,Default,script,pathways,"In Pathways, `exam` documents exist only in cert-prep courses (ASM, CFP); everything else uses `quiz`."
@@ -93,7 +93,7 @@ resource,source-citations,Source Citations,Default,script + reviewer,"Pathways, 
 resource,source-citations,Source Citations,Default,script,"Pathways, Pillars",External resources do not carry a Sources section.
 rubric,criterion-level-lo-mapping,Criterion-Level LO Mapping,Default,script,"Pathways, Pillars",Each rubric criterion lists the specific outcome(s) it assesses.
 rubric,outcome-alignment-on-rubric-criteria,Outcome Alignment on Rubric Criteria,Default,script,"Pathways, Pillars",**Project courses:** every PLO and every CLO the activity assesses appears on at least one rubric criterion.
-rubric,outcome-alignment-on-rubric-criteria,Outcome Alignment on Rubric Criteria,Default,script,"Pathways, Pillars",**Cert-exam-prep courses:** every KLO the assessment covers appears on at least one question. Outcomes are not recorded at the activity level.
+rubric,outcome-alignment-on-rubric-criteria,Outcome Alignment on Rubric Criteria,Default,script,"Pathways, Pillars",**Exam-primary courses:** every KLO the assessment covers appears on at least one question. Outcomes are not recorded at the activity level.
 rubric,peer-review-grading,Peer Review Grading,Default,script + reviewer,"Pathways, Pillars","Peer review is graded as its own activity — effort-based, low-stakes, with its own rubric or completion criteria."
 rubric,skill-mapping-with-rubrics,Skill Mapping with Rubrics,Default,script,Pathways,The course’s anticipated-skills is filled at course plan time.
 unit,onboarding-unit,Onboarding Unit,Required,script,Pathways,Onboarding items total 50 points.

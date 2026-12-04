@@ -144,7 +144,7 @@
 | Default | [Quiz Policies](../standards/quiz-policies.md) | Students get two attempts (or unlimited) on every quiz. Single-attempt quizzes are not used. | Pathways, Pillars | script |
 | Default | [Quiz Policies](../standards/quiz-policies.md) | Quizzes are untimed unless the course is preparing students for a timed certification exam (documented in the framing). | Pathways, Pillars | script |
 | Default | [Quiz Policies](../standards/quiz-policies.md) | All questions use auto-gradable types. | Pathways, Pillars | script |
-| Default | [Quiz Question Design](../standards/quiz-question-design.md) | Every question is mapped to at least one learning outcome. In cert-exam-prep courses (Pillars proper and select Pathways cert courses), questions map to KLOs. In portfolio/applied Pathways courses with quiz content, questions map to CLOs. | Pathways, Pillars | script |
+| Default | [Quiz Question Design](../standards/quiz-question-design.md) | Every question is mapped to at least one learning outcome. In exam-primary courses (Pillars exam-primary and Pathways cert-prep courses), questions map to KLOs. In all other courses, questions map to CLOs. | Pathways, Pillars | script |
 | Default | [Quiz Question Design](../standards/quiz-question-design.md) | Every question provides negative response text shown between attempts when a student answers incorrectly. | Pathways, Pillars | script |
 | Default | [Quiz Structure](../standards/quiz-structure.md) | The framing names the course topics the quiz covers and lists the resources students should review to do well, by descriptive name. | Pathways, Pillars | script + reviewer |
 
@@ -176,7 +176,7 @@
 |---|---|---|---|---|
 | Default | [Criterion-Level LO Mapping](../standards/criterion-level-lo-mapping.md) | Each rubric criterion lists the specific outcome(s) it assesses. | Pathways, Pillars | script |
 | Default | [Outcome Alignment on Rubric Criteria](../standards/outcome-alignment-on-rubric-criteria.md) | **Project courses:** every PLO and every CLO the activity assesses appears on at least one rubric criterion. | Pathways, Pillars | script |
-| Default | [Outcome Alignment on Rubric Criteria](../standards/outcome-alignment-on-rubric-criteria.md) | **Cert-exam-prep courses:** every KLO the assessment covers appears on at least one question. Outcomes are not recorded at the activity level. | Pathways, Pillars | script |
+| Default | [Outcome Alignment on Rubric Criteria](../standards/outcome-alignment-on-rubric-criteria.md) | **Exam-primary courses:** every KLO the assessment covers appears on at least one question. Outcomes are not recorded at the activity level. | Pathways, Pillars | script |
 | Default | [Peer Review Grading](../standards/peer-review-grading.md) | Peer review is graded as its own activity — effort-based, low-stakes, with its own rubric or completion criteria. | Pathways, Pillars | script + reviewer |
 | Default | [Skill Mapping with Rubrics](../standards/skill-mapping-with-rubrics.md) | The course’s anticipated-skills is filled at course plan time. | Pathways | script |
 

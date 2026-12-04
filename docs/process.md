@@ -160,7 +160,6 @@ Items that came up early and belong to a later step:
   - Exam Use's "Exams sit in the Exams assignment group" level.
   - Both are marked "On hold" in their Open items.
   - Build Guide format rules: resource page structure and template file formats. They were cut from Resource Page Consistency and Templates on 12/2.
-- **(Laura: wording)** Quiz Question Design's KLO/CLO sentence calls Pillars "cert-exam-prep" and maps Pillars quiz questions to KLOs, but KLOs are exam-primary only (Learning Outcomes, 12/2).
 - **(Later)** Discussion Responses' "Responses are optional by default." vs the revision spec's "an 'optional' reply is a reply that doesn't happen." Parked by Laura, 12/2.
 - **(Step 4, data review)** Criterion-Level LO Mapping and Outcome Alignment on Rubric Criteria: are the outcome-mapping checks Required, and who owns them (Engineering or Ac Ops)? Default and marked "On hold" until then.
 - **⏰ Reminder for Laura:** import the new skills model, then revisit Skill Mapping with Rubrics. Its checks stay Default, owned by Product, until then. Assignment Guidelines' "Key skills are named…" goes with it.
