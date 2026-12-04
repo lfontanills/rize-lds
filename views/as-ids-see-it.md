@@ -189,6 +189,7 @@
 
 - Every Pillars course has exactly one PLO. ⚙ *(pillars only)*
 - Project-primary PLO: Create or Evaluate level. *(pillars-project only)*
+  - Avoid "Demonstrate command of...", "Explore / Examine...", and references to specific tools or platforms that may go out of date.
 - Exam-primary PLO: Apply level or higher. *(pillars-exam only)*
 - Maximum 8 CLOs per course. ⚙ *(pillars only)*
 - CLOs start with Apply, Analyze, Evaluate, or Create level Bloom's verbs. ⚙ + review *(pillars only)*

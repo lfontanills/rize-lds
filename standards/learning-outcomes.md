@@ -23,6 +23,7 @@ The PLO is the anchor for the entire course. A well-formed PLO makes CLO writing
 
 - **Default.** Every Pillars course has exactly one PLO. {auto; pillars}
 - **Default.** Project-primary PLO: Create or Evaluate level. {review; pillars-project}
+  - Avoid "Demonstrate command of...", "Explore / Examine...", and references to specific tools or platforms that may go out of date.
 - **Default.** Exam-primary PLO: Apply level or higher. {review; pillars-exam}
 - **Default.** Maximum 8 CLOs per course. {auto; pillars}
 - **Default.** CLOs start with Apply, Analyze, Evaluate, or Create level Bloom's verbs. {auto; review; pillars}

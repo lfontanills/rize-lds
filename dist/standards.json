@@ -1686,7 +1686,9 @@
           "tags": [
             "pillars-project"
           ],
-          "notes": []
+          "notes": [
+            "Avoid \"Demonstrate command of...\", \"Explore / Examine...\", and references to specific tools or platforms that may go out of date."
+          ]
         },
         {
           "level": "default",

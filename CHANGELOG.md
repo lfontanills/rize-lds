@@ -4,6 +4,8 @@ Changes to the standards in this repo, newest first. History from before the por
 
 ## 2026-12-04
 
+- **LD-PIL drafted lines confirmed.** The four lines Claude drafted (Learning Outcomes' two PLO-level checks and KLO check; Exemplars' worked-examples check) are confirmed; Learning Outcomes' owner is Learning & AI.
+- **Course templates.** New `course-templates/` (Pillars project- and exam-primary course plans, Pathways boilerplate, CM and onboarding links), the source of truth for templates; the build writes `dist/templates.json`. Act Structure's project-primary placement now follows the template and its open item is closed; Activity Mix makes the Async Fair optional. Rulings: `sources/rulings/2026-12-04-course-templates.md`.
 - **"Cert-exam-prep" retired.** Quiz Question Design and Outcome Alignment on Rubric Criteria now say "exam-primary courses (Pillars exam-primary and Pathways cert-prep courses)". Pillars project-primary courses map outcomes to rubrics, like the rest of Pathways.
 - **Released to `main`.** Cross-reference (step 4) done: the revision spec, Kate's Pillars changes, the LD-PIL layer and the July 2026 templates are folded in, for 68 standards across Pathways and Pillars. Act Structure gains the Pathways act map. README rewritten for IDs and tools; new `docs/principles.md`; new generated list of automatable checks for engineering (`views/automatable-checks.md`, `dist/automatable-checks.csv`). Course-type profiles parked: templates prescribe career milestones and onboarding, and the README says so. Rulings: `sources/rulings/2026-12-04-july-templates.md`.
 
