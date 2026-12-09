@@ -20,7 +20,7 @@ notion_last_edited: '2026-07-09T21:28:40.115Z'
 
 # Standard
 
-> No unit contains more than two substantive graded activities. Onboarding items, wherever Academic Operations places them, and career milestones are excluded from the count.
+> No unit contains more than two substantive graded activities. Onboarding items, wherever Academic Operations places them, career milestones and extra credit items are excluded from the count.
 
 ## Why
 
@@ -37,7 +37,7 @@ The cap is an Operations request and a workload-discipline guardrail.
 - **Default.** Balance by points and by distinct context-switches, not by feel — minimize within-week variance. {review; pathways}
 - **Default.** When a unit carries a career milestone, the ID balances the unit's points and student time with the milestone in mind. {review}
 
-Onboarding items, wherever Academic Operations places them, and career milestones are exempt from the two-activity-per-unit cap.
+Onboarding items, wherever Academic Operations places them, career milestones and extra credit items are exempt from the two-activity-per-unit cap.
 
 Progress quizzes are exempt from the two-activity-per-unit cap. See Quiz Policies. {pillars-exam}
 

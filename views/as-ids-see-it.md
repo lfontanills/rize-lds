@@ -344,7 +344,7 @@
 
 *Owner: Academic Operations and Learning & AI · Status: Stable · Applies to: Pathways, Pillars · Governs: Unit*
 
-> No unit contains more than two substantive graded activities. Onboarding items, wherever Academic Operations places them, and career milestones are excluded from the count.
+> No unit contains more than two substantive graded activities. Onboarding items, wherever Academic Operations places them, career milestones and extra credit items are excluded from the count.
 
 **Default**: do this unless you have a good reason; deviations go through Learning & AI.
 
@@ -355,7 +355,7 @@
 - Balance by points and by distinct context-switches, not by feel — minimize within-week variance. *(pathways only)*
 - When a unit carries a career milestone, the ID balances the unit's points and student time with the milestone in mind.
 
-→ Onboarding items, wherever Academic Operations places them, and career milestones are exempt from the two-activity-per-unit cap.
+→ Onboarding items, wherever Academic Operations places them, career milestones and extra credit items are exempt from the two-activity-per-unit cap.
 
 → Progress quizzes are exempt from the two-activity-per-unit cap. See Quiz Policies. *(pillars-exam only)*
 

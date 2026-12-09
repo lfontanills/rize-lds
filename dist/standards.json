@@ -4211,7 +4211,7 @@
       ],
       "notion_url": "https://app.notion.com/p/36e0538d03838033b7adccf2b02afaa5",
       "notion_last_edited": "2026-07-09T21:28:40.115Z",
-      "summary": "No unit contains more than two substantive graded activities. Onboarding items, wherever Academic Operations places them, and career milestones are excluded from the count.",
+      "summary": "No unit contains more than two substantive graded activities. Onboarding items, wherever Academic Operations places them, career milestones and extra credit items are excluded from the count.",
       "checks": [
         {
           "level": "default",
@@ -4259,7 +4259,7 @@
       ],
       "context": [
         {
-          "text": "Onboarding items, wherever Academic Operations places them, and career milestones are exempt from the two-activity-per-unit cap.",
+          "text": "Onboarding items, wherever Academic Operations places them, career milestones and extra credit items are exempt from the two-activity-per-unit cap.",
           "method": null,
           "tags": []
         },
