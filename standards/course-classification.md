@@ -24,7 +24,12 @@ Classification drives every downstream decision. Rule 1 prioritizes partner inst
 - **Default.** All Pillars courses are classified as either Exam-Primary or Project-Primary before course plan work begins. {review; pillars}
   - Rule 1. What do the majority of universities running this course use as the primary summative assessment? If the answer is clear, that is the classification.
   - Rule 2 (tiebreaker). Would a student walk away with something to put in a portfolio, or proof that they passed? Portfolio piece → Project-Primary. Proof of passing → Exam-Primary.
+  - A paper counts as a project.
   - When rules conflict: For Pillars, where seamless integration with partner institutions is the top priority, default to Rule 1 and adjust learning outcomes to match.
+
+## Recommended
+
+- Papers are easy to produce with AI. Weigh that heavily when choosing a paper as the final assessment and when designing it. {pillars}
 
 ## See also
 

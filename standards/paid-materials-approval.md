@@ -28,6 +28,10 @@ Students and partner colleges need time to procure materials without late-stage 
 - **Required.** Every listed paid material was approved at least one semester before first run. {review}
 - **Required.** No paid material is added to the course during unit building. {review}
 
+## Recommended
+
+- Prefer free or low-cost materials, such as OER, where they meet the course's needs.
+
 ## See also
 
 - None

@@ -6,6 +6,7 @@ status: Stable
 classification: Design Standard
 applies_to:
 - Pathways
+- Pillars
 applies_to_objects:
 - course-plan
 pipeline_links: []
@@ -25,12 +26,14 @@ Backwards design is the discipline that prevents a course from accumulating “n
 
 ## What compliance looks like
 
-- **Default.** Every graded assignment in the course can answer the question: "what final-project skill (or subskill) does this build?” {review}
-- **Default.** The course plan shows a visible progression from foundational skills (early units), through application (middle units), to synthesis (final project). {review}
+- **Default.** Every graded assignment in the course can answer the question: "what final-project skill (or subskill) does this build?” {review; pathways; pillars-project}
+- **Default.** The course plan shows a visible progression from foundational skills (early units), through application (middle units), to synthesis (final project). {review; pathways; pillars-project}
 
 ## Recommended
 
-- Removing any single assignment would leave a visible gap in final-project preparation.
+- Removing any single assignment would leave a visible gap in final-project preparation. {pathways; pillars-project}
+- Each unit's primary assignment both tests that unit's material and rehearses one piece of the final project. {pathways; pillars-project}
+- By Unit 3, students have tried a small version of the final project's core skill. {pathways; pillars-project}
 
 ## See also
 

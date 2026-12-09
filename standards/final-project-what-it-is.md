@@ -6,6 +6,7 @@ status: Stable
 classification: Design Standard
 applies_to:
 - Pathways
+- Pillars
 themes:
 - ai-aware
 applies_to_objects:
@@ -27,11 +28,11 @@ Final-project outputs that depend on the individual student's research, choices,
 
 ## What compliance looks like
 
-- **Default.** A final project exists with a rubric. {auto}
-- **Default.** The deliverable is tangible (e.g., document, design, code, presentation, campaign, prototype) {review}
-- **Default.** Two students following instructions correctly would not produce the same artifact. {review}
-- **Default.** Every PLO assigned to the course appears in at least one rubric criterion across the final project (criteria may be distributed across multiple project stages — e.g., draft rubric + final rubric). {auto}
-- **Default.** At least 3 CLOs appears in at least one rubric criterion across the final project. CLO coverage may be distributed across project stages (e.g., draft rubric + final rubric). {auto}
+- **Default.** A final project exists with a rubric. {auto; pathways; pillars-project}
+- **Default.** The deliverable is tangible (e.g., document, design, code, presentation, campaign, prototype) {review; pathways; pillars-project}
+- **Default.** Two students following instructions correctly would not produce the same artifact. {review; pathways; pillars-project}
+- **Default.** Every PLO assigned to the course appears in at least one rubric criterion across the final project (criteria may be distributed across multiple project stages — e.g., draft rubric + final rubric). {auto; pathways; pillars-project}
+- **Default.** At least 3 CLOs appears in at least one rubric criterion across the final project. CLO coverage may be distributed across project stages (e.g., draft rubric + final rubric). {auto; pathways; pillars-project}
 
 ## Recommended
 

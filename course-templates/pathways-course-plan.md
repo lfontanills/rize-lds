@@ -29,7 +29,7 @@ also_used_by: course-template-generator skill; TEMPLATE - S27 workbench spreadsh
 - ✎ The course's skills are practiced and assessed across many graded rubric criteria. Skills recur throughout the course allowing time and opportunity for practice.
 - ✎ The final project applies the course's skills to an authentic, real-world problem and grows across four feedback-incorporating stages. *(Render appends the 100-level design & scope block.)*
 
-**Career goals ¶1 (DRAFT):** The career work in this course is exploratory. Students onboard into MyCareer and articulate their goals (Goal Exploration), learn to treat education as an investment (ROI Foundation), and then connect the skill they've been building to pathways (ROI Journey) and pathways to real roles (Job Discovery) during registration season, so course-selection conversations happen with evidence in hand.
+**Career goals ¶1 (DRAFT):** The career work in this course is exploratory. Students set up MyCareer and name a career outcome to work toward (MyCareer Check-In) and work out what the degree costs and returns (What Your Degree Returns). During registration season they find the courses that build the skills their target work needs (Find Courses That Build Your Skills) and turn them into a term-by-term plan (Build Your Course Plan), so course-selection conversations happen with evidence in hand.
 
 ## Fun 200
 
@@ -38,9 +38,9 @@ also_used_by: course-template-generator skill; TEMPLATE - S27 workbench spreadsh
 **Pedagogical goals (LOCKED):**
 
 - ✎ The course's skills are practiced and assessed across many graded rubric criteria. Skills recur throughout the course allowing time and opportunity for practice.
-- ✎ The final project applies the course's skills to an authentic problem, grows across four feedback-incorporating stages, and ends in a shareable artifact with a sharing step built in. *(Render appends the 200-level design & scope block.)*
+- ✎ The final project applies the course's skills to an authentic problem, grows across four feedback-incorporating stages, and ends in a portfolio-worthy artifact. Sharing happens inside the class; anything beyond it is the student's choice (No Required Public Sharing). *(Render appends the 200-level design & scope block.)*
 
-**Career goals ¶1 (DRAFT):** The career work rides the course's momentum. Students reconnect with their goals and MyCareer early (Goal Exploration), ground educational ROI while their skill is still building (ROI Foundation), ✎ ROI Journey connects it to pathways, Job Discovery connects pathways to real roles. Every milestone runs dual-track, meeting first-time and returning students where they are.
+**Career goals ¶1 (DRAFT):** The career work rides the course's momentum. Students update MyCareer and name a career outcome early (MyCareer Check-In), and weigh what the degree returns if the program's intro course hasn't covered it (What Your Degree Returns). During registration season they find the courses that build their target skills (Find Courses That Build Your Skills) and plan the terms ahead (Build Your Course Plan). Every milestone meets first-time and returning students where they are.
 
 ## Advanced Prereq
 
@@ -51,7 +51,7 @@ also_used_by: course-template-generator skill; TEMPLATE - S27 workbench spreadsh
 - ✎ The course's skills are practiced and assessed across many graded rubric criteria. Skills recur throughout the course allowing time and opportunity for practice.
 - ✎ The final project is a substantial portfolio piece that should hold up in an interview, grown across four feedback-incorporating stages — scope its complexity to the course's declared level (200–400) per the Learning Design Standards. *(Render appends the design & scope block for the declared level.)*
 
-**Career goals ¶1 (DRAFT):** The career work turns outward: exploration gives way to action. Across this course type, students scope real internships (Internship Exploration), apply to them (Internship Application), build professional connections (Network with Employers), practice interviewing once they have advanced work worth talking about (Interview Practice), and re-run the ROI lens with a specialist's eye (ROI Journey). A program can have more than one course of this type, so the once-per-type milestones are split across them.
+**Career goals ¶1 (DRAFT):** The career work turns outward: exploration gives way to action. Students update MyCareer (MyCareer Check-In) and build next semester around the skills their target role needs (Build Next Semester Around Your Target Skills). Across this course type, students scope real internships (Internship Exploration), apply to one (Internship Applications), build professional connections (Grow Your Network), and practice interviewing once they have advanced work worth talking about (Interview Practice). A program can have more than one course of this type; the two once-per-type internship milestones go together in one of them.
 
 ## Advanced Elective
 
@@ -62,7 +62,7 @@ also_used_by: course-template-generator skill; TEMPLATE - S27 workbench spreadsh
 - ✎ The course's skills are practiced and assessed across many graded rubric criteria. Skills recur throughout the course allowing time and opportunity for practice.
 - ✎ The final project applies transferable skills to a real problem broad enough that any next course builds on it, across four feedback-incorporating stages — scope its complexity to the course's declared level (200–400) per the Learning Design Standards. *(Render appends the design & scope block for the declared level.)*
 
-**Career goals ¶1 (DRAFT):** Students re-anchor in MyCareer and extend their ROI thinking on arrival (MyCareer Onboarding & ROI Extension). During registration season the milestone sequence runs: ROI Journey connects the new skill to pathways, Job Discovery connects pathways to real roles, and Future Planning locks in skill paths for the next two semesters. The Resume Workshop puts the skill on paper. Every milestone runs dual-track, meeting first-time and returning students where they are.
+**Career goals ¶1 (DRAFT):** Students re-anchor in MyCareer on arrival (MyCareer Check-In). During registration season they find the courses that build their target skills (Find Courses That Build Your Skills) and turn them into a term-by-term plan (Build Your Course Plan). Two extra-credit milestones extend the career work for students who want it: networking outreach (Grow Your Network) and a mock interview (Interview Practice). Every milestone meets first-time and returning students where they are.
 
 ---
 
@@ -157,7 +157,7 @@ also_used_by: course-template-generator skill; TEMPLATE - S27 workbench spreadsh
 **Points**
 
 7. Total exactly 1,000; extra credit excluded. — [Total Points](https://app.notion.com/36e0538d038380988fa4d12be8257bea) (Platform)
-8. ✎ Points scale with complexity and effort; back-loaded toward the final project; weekly workload roughly comparable outside FP units; point-heavy units need a scope reason. — [Point Allocation](https://app.notion.com/36e0538d03838015a586fdc06c01a6ab)
+8. ✎ Points scale with complexity and effort; weekly workload roughly comparable outside FP units; point-heavy units need a scope reason. — [Point Allocation](https://app.notion.com/36e0538d03838015a586fdc06c01a6ab)
 9. Point values match across assignment description, gradebook, and course plan. — [Point Allocation](https://app.notion.com/36e0538d03838015a586fdc06c01a6ab)
 
 **Final project**
@@ -165,7 +165,7 @@ also_used_by: course-template-generator skill; TEMPLATE - S27 workbench spreadsh
 10. Exists with a rubric; tangible and original — two students following instructions correctly never produce the same artifact. — [Final Project: What It Is](https://app.notion.com/36e0538d03838072ad6bd3eb6fb207e4)
 11. Every PLO appears in ≥1 FP rubric criterion; ≥3 CLOs appear across FP stages. — [Final Project: What It Is](https://app.notion.com/36e0538d03838072ad6bd3eb6fb207e4)
 12. FP stages sum to 200–400 points. — [Point Allocation](https://app.notion.com/36e0538d03838015a586fdc06c01a6ab)
-13. Four touchpoints (proposal → draft → final → async fair); ≥1 full unit between feedback-incorporating stages (8-week: different calendar weeks); points strictly rise; each stage after the first explicitly requires incorporating prior feedback. — [Final Project Milestones and Feedback Cadence](https://app.notion.com/36e0538d0383807e8c2dddd10ea14191)
+13. Four touchpoints (proposal → draft → final → async fair); ≥1 full unit between feedback-incorporating stages (8-week: different calendar weeks); the draft is worth less than the final submission; each stage after the first explicitly requires incorporating prior feedback. — [Final Project Milestones and Feedback Cadence](https://app.notion.com/36e0538d0383807e8c2dddd10ea14191)
 14. ✎ **Level-resolved (v3, per Greg 2026-07-13):** render the declared level's blurb below, not a general four-level line. Fixed level for Intro 100 (100) and Fun 200 (200); declared level for Advanced types. Source link unchanged. — [Final Project: How It Scales](https://app.notion.com/36e0538d038380d5bd92f2c69d5994e0)
     - **100:** At the 100 level final projects should be guided and heavily scaffolded, possibly through templates. Students should pursue a topic as interesting to them as possible — industry relevance is not required — and produce a portfolio piece they're proud and excited to share. *(drafted, pending lock)*
     - **200:** At the 200 level final projects should be semi-independent, scaffolded at the structure level rather than the content level. Students should connect their interests to a simulated professional deliverable and produce a portfolio piece that reads as professional work — with choices they can explain. *(drafted, pending lock)*
@@ -186,6 +186,6 @@ also_used_by: course-template-generator skill; TEMPLATE - S27 workbench spreadsh
 
 ¶2 is the only generated sentence in the section. If the confirmed manifest drops any of the type's milestones because they run elsewhere in the program, name them:
 
-> *Not in this course: Internship Exploration (CM-25) and Internship Application (CM-26) — confirmed running elsewhere in the program.*
+> *Not in this course: Internship Exploration and Internship Applications — confirmed running elsewhere in the program.*
 
 If nothing is dropped, ¶2 is omitted entirely. Placement-pending CMs (e.g., CM-53) are noted in the header, not here.

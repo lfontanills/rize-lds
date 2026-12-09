@@ -13,7 +13,7 @@ source: Workbench Pillars layer, LD-PIL-19 (sources/workbench/standards.md); not
 
 # Standard
 
-> Problem sets are a Pillars-specific assignment subtype requiring three components: a Learn assignment page (instruction layer), a downloadable problem set file (work product layer), and a grading guide / answer key (instructor-facing only).
+> Problem sets are a Pillars-specific assignment subtype, built with the CMS's problem-set document type: instructions, problems students answer with their work shown, and an answer key that only instructors see.
 
 ## Why
 
@@ -23,6 +23,8 @@ Problem sets need to be downloadable documents so students can work offline, pri
 
 - **Default.** Answer keys with specific point breakdowns are required. {review; pillars}
 - **Default.** Steps do not restate or preview the problems. {review; pillars}
+- **Default.** In quantitative courses, one error costs one deduction: later work that correctly carries an earlier error forward loses no further points. {review; pillars}
+- **Default.** In quantitative courses, an answer that carries the problem's own rounding forward, or starts from a displayed rounded value, earns full credit. {review; pillars}
 
 ## Recommended
 
