@@ -32,6 +32,8 @@ Additionally, two-point measurement gives students multiple opportunities to dem
 
 In Exam-Primary courses, timed exams count toward the 2x requirement in addition to assignments. {pillars-exam}
 
+Lab courses are exempt: their activities and grading come from the lab vendor. See the README's definition of a lab course.
+
 ## See also
 
 - [Final Project: What It Is](https://app.notion.com/p/36e0538d03838072ad6bd3eb6fb207e4)

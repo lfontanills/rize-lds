@@ -6,6 +6,7 @@ status: Stable
 classification: Design Standard
 applies_to:
 - Pathways
+- Pillars
 applies_to_objects:
 - course-plan
 pipeline_links: []
@@ -25,13 +26,15 @@ Points are the contract the course makes with the student about where their time
 
 ## What compliance looks like
 
-- **Default.** Points scale with assignment complexity and student effort. {review}
-- **Default.** Final-project components, summed across all stages, total 200–400 points. Capstone courses may exceed this as these courses contain more final project components. {auto}
+- **Default.** Points scale with assignment complexity and student effort. {review; pathways}
+- **Default.** Final-project components, summed across all stages, total 200–400 points. Capstone courses may exceed this as these courses contain more final project components. {auto; pathways; pillars-project}
 - **Default.** Within a unit, low-stakes activities (discussions, quizzes) are worth fewer points than substantive assignments. {auto}
-- **Default.** A unit whose total points are significantly higher than adjacent units has a clear scope reason — a synthesis assignment, a major project component — not stacked unrelated deliverables. Significantly higher = a unit total of 80 points or more. {auto; review}
-- **Default.** Weekly workload across non-final-project units is roughly comparable. {review}
+- **Default.** A unit whose total points are significantly higher than adjacent units has a clear scope reason — a synthesis assignment, a major project component — not stacked unrelated deliverables. Significantly higher = a unit total of 80 points or more. {auto; review; pathways}
+- **Default.** Weekly workload across non-final-project units is roughly comparable. {review; pathways}
 - **Default.** Career milestones are present and accounted for. Point values come from the Universal Career Milestone Tracker. {review}
-- **Required.** Point values match across the assignment description, the LMS gradebook, and the course plan. {auto}
+- **Default.** Each career milestone sits within the unit window the tracker gives it, unless Francesca approves another placement. {auto}
+- **Default.** Avoid printing point values in student copy; the platform shows them. {review}
+- **Required.** Point values match across the assignment description and the LMS gradebook. {auto; pathways}
 
 ## See also
 

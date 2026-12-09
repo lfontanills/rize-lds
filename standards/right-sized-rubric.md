@@ -38,6 +38,8 @@ Finer-grained scales work for substantive deliverables; the 6-level scale lets i
 - **Default.** Discussions, career milestones participation tasks, completion-based tasks, and peer feedback use the 3-level scale. {auto}
 - **Default.** Within a course, scale usage is consistent across activities of the same type. {auto}
 - **Default.** New content uses 6-level or 3-level only. {auto}
+- **Default.** Every graded assignment and discussion has a rubric attached. Exams, problem sets and lab courses are exceptions. {auto}
+- **Default.** Either scale can count toward Learning Outcome Assessment Frequency when the rubric criterion meaningfully measures the outcome. {review}
 
 ## See also
 
@@ -50,7 +52,7 @@ Finer-grained scales work for substantive deliverables; the 6-level scale lets i
 
 Exam and Problem Set standards are pending — to be synthesized from Pillars builds. See Standards Pipeline.
 
-Earlier course content may carry rubrics on other scales (Gentle, Fair, Simple, or Custom variants in the platform). These are legacy. New content uses 6-level or 3-level only. Future scale experiments (e.g., 4-level competency-based) are flagged in the Standards Pipeline.
+Sanity's Gentle preset is the 6-level scale. Earlier course content may carry rubrics on other scales (Fair, Simple, or Custom variants in the platform). These are legacy. New content uses 6-level or 3-level only. Future scale experiments (e.g., 4-level competency-based) are flagged in the Standards Pipeline.
 
 # Changelog
 

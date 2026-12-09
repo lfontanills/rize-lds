@@ -34,6 +34,7 @@ An annotated exemplar is a teaching artifact that lets students calibrate their 
 
 - **Default.** Every final-project stage has an exemplar. {review}
 - **Default.** Exam-primary courses: for each distinct question type in the exam, provide worked examples. {review; pillars-exam}
+  - Each worked example comes with at least one practice problem.
 - **Default.** Worked examples must be reviewed by an SME or PC before publication. {review; pillars-exam}
 - **Default.** The exemplar represents A-level work (>93% on rubric, or equivalent). {review}
 - **Default.** Annotation is present, calibrated to the sub-type — full annotation for Parallel Exemplars; brief framing and key-feature callouts for Process Walkthroughs. {auto; review}

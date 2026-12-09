@@ -30,6 +30,8 @@ Numbering prefixes like "Assignment 1" or "Quiz 4" repeat information the platfo
 
 - **Default.** Activity names describe the topic or task — *Creating a Dashboard*, *Final Project Proposal: Pitching Your Campaign*, *Stakeholder Pitch*. {review}
 - **Default.** No numbering prefixes — not *Assignment 1*, *Week 3 Discussion*, or *Quiz 4: Topics from Last Week*. {auto}
+  - Exception: extra credit activities start with *Extra Credit:* — *Extra Credit: Industry Interview Reflection*.
+- **Default.** Exam titles carry no proctoring label such as *[HonorLock]*; the exam's proctoring setting shows it. {auto}
 
 Cross-references elsewhere in the course use the descriptive name in **bold** (see References in Course Content).
 

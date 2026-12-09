@@ -6,6 +6,7 @@ status: Stable
 classification: Platform Requirement
 applies_to:
 - Pathways
+- Pillars
 applies_to_objects:
 - unit
 pipeline_links: []

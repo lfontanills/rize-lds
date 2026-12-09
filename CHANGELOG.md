@@ -2,6 +2,18 @@
 
 Changes to the standards in this repo, newest first. History from before the port lives in Notion: [Appendix C: Changelog & Version History](https://app.notion.com/p/3720538d0383813f8e7ee5454bf4feab).
 
+## 2026-12-09
+
+- **Rules living outside the standards.** Samuel Wachtel's first pass read about 20 documents IDs and Workbench use against this repo; Laura ruled on what it found. Rulings: `sources/rulings/2026-12-09-phantom-standards.md`.
+- **Pillars planning checks.** Total Points (with a lab-course exception) and Onboarding Unit now apply to Pillars. Point Allocation applies to Pillars for career milestones (placed within the tracker's window unless Francesca approves otherwise), low-stakes points and Pillars project courses' 200-400 final-project points; avoid printing points in student copy; the course plan drops out of the Required match check (the plan retires after the build). Unit Activity Cap exempts onboarding wherever Academic Operations places it, and career milestones, with a new workload check.
+- **KLOs.** Required in exam-primary courses; recommended in Pathways and Pillars project courses with quizzes or knowledge checks. New check: each KLO maps to exactly one CLO. Exam-primary coverage counts graded exams and quizzes (not the Unit 11 Practice Exam). Quiz questions map to KLOs where the course defines them. Learning Outcomes also asks Pillars courses to cover the topics most universities include.
+- **Final project and backwards design.** Final Project Milestones and Feedback Cadence, Final Project: What It Is and Backwards Design now apply to Pillars project courses; Backwards Design gains two Recommended pacing lines.
+- **Exams, problem sets, rubrics.** Exam Use: 120-minute final; the midterm uses the final's format. Exemplars: worked examples come with a practice problem. Problem Set Structure: new summary (CMS problem-set type) and answer-key deduction rules for quantitative courses. Right-Sized Rubric: every graded assignment and discussion has a rubric (exams, problem sets and labs excepted); either scale counts toward outcome frequency; Gentle is the 6-level preset. Criterion-Level LO Mapping lets the quality or mechanics criterion list no outcome. Quiz Question Design: distractors are plausible.
+- **Naming and classification.** Activity Naming: "Extra Credit:" prefix; no proctoring labels in exam titles. Resource Naming: recurring video series may lead with a series label plus topic. Course Classification: a paper counts as a project, with a Recommended note on AI. Paid Materials Approval: prefer free or low-cost materials.
+- **Lab courses.** Three-Heading Structure and Learning Outcome Assessment Frequency exempt lab courses; the README defines them.
+- **New standards:** Working Links and Current Resources; No Required Public Sharing (Required); No Internal Vocabulary; Gradebook Integrity (Required); Access Across Devices; No Case Reuse Across a Major; Interim Style Rules.
+- **Templates.** Project template: KLOs recommended, outcomes assessed by two graded assignments, primary resource per the standard. Exam template: 35-55 KLOs labelled a default. Pathways template: no "sharing step", no back-loading. Onboarding link note updated.
+
 ## 2026-12-04
 
 - **Quiz points divide evenly.** Quiz Structure gains a Required, automatable check: a quiz's point total divides evenly by its number of questions (no gradebook rounding errors). Rulings: `sources/rulings/2026-12-04-quiz-points.md`.

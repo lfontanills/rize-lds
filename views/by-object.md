@@ -11,18 +11,18 @@ What applies to the thing you're building. A standard that governs more than one
 |---|---|---|---|
 | [Act Structure](../standards/act-structure.md) | §1 | Interim | Pathways, Pillars |
 | [Activity Mix](../standards/activity-mix.md) | §1 | Stable | Pathways |
-| [Backwards Design](../standards/backwards-design.md) | §1 | Stable | Pathways |
+| [Backwards Design](../standards/backwards-design.md) | §1 | Stable | Pathways, Pillars |
 | [Course Classification](../standards/course-classification.md) | §1 | Interim | Pillars |
 | [Course Structure](../standards/course-structure.md) | §1 | Stable | Pathways, Pillars |
-| [Final Project Milestones and Feedback Cadence](../standards/final-project-milestones-and-feedback-cadence.md) | §1 | Stable | Pathways |
+| [Final Project Milestones and Feedback Cadence](../standards/final-project-milestones-and-feedback-cadence.md) | §1 | Stable | Pathways, Pillars |
 | [Final Project: How It Scales](../standards/final-project-how-it-scales.md) | §1 | Stable | Pathways |
-| [Final Project: What It Is](../standards/final-project-what-it-is.md) | §1 | Stable | Pathways |
+| [Final Project: What It Is](../standards/final-project-what-it-is.md) | §1 | Stable | Pathways, Pillars |
 | [Learning Outcome Assessment Frequency](../standards/learning-outcome-assessment-frequency.md) | §1 | Stable | Pathways, Pillars |
-| [Learning Outcomes](../standards/learning-outcomes.md) | §1 | Interim | Pillars |
+| [Learning Outcomes](../standards/learning-outcomes.md) | §1 | Interim | Pathways, Pillars |
 | [Paid Materials Approval](../standards/paid-materials-approval.md) | §1 | Stable | Pathways, Pillars |
-| [Point Allocation](../standards/point-allocation.md) | §1 | Stable | Pathways |
+| [Point Allocation](../standards/point-allocation.md) | §1 | Stable | Pathways, Pillars |
 | [Primary Instructional Resource](../standards/primary-instructional-resource.md) | §1 | Interim | Pillars |
-| [Total Points](../standards/total-points.md) | §1 | Stable | Pathways |
+| [Total Points](../standards/total-points.md) | §1 | Stable | Pathways, Pillars |
 
 ## Unit (5)
 
@@ -31,22 +31,26 @@ What applies to the thing you're building. A standard that governs more than one
 | Standard | Section | Status | Applies to |
 |---|---|---|---|
 | [Act Structure](../standards/act-structure.md) | §1 | Interim | Pathways, Pillars |
-| [Onboarding Unit](../standards/onboarding-unit.md) | §1 | Stable | Pathways |
+| [Onboarding Unit](../standards/onboarding-unit.md) | §1 | Stable | Pathways, Pillars |
 | [Resource Sufficiency](../standards/resource-sufficiency.md) | §3 | Stable | Pathways, Pillars |
 | [Single-Topic Unit Coherence](../standards/single-topic-unit-coherence.md) | §1 | Stable | Pathways, Pillars |
 | [Unit Activity Cap](../standards/unit-activity-cap.md) | §1 | Stable | Pathways, Pillars |
 
-## Assignment (12)
+## Assignment (16)
 
 *Assignments, including final-project stages*
 
 | Standard | Section | Status | Applies to |
 |---|---|---|---|
+| [Access Across Devices](../standards/access-across-devices.md) | §5 | Interim | Pathways, Pillars |
 | [Activity Naming](../standards/activity-naming.md) | §6 | Stable | Pathways, Pillars |
 | [Assignment Guidelines](../standards/assignment-guidelines.md) | §2 | Stable | Pathways |
 | [Assignment Submission Limits](../standards/assignment-submission-limits.md) | §2 | Stable | Pathways, Pillars |
 | [Context Quality](../standards/context-quality.md) | §2 | Stable | Pathways, Pillars |
+| [Gradebook Integrity](../standards/gradebook-integrity.md) | §4 | Stable | Pathways, Pillars |
+| [No Case Reuse Across a Major](../standards/no-case-reuse.md) | §3 | Interim | Pathways, Pillars |
 | [No Group Work](../standards/no-group-work.md) | §2 | Stable | Pathways, Pillars |
+| [No Required Public Sharing](../standards/no-required-public-sharing.md) | §2 | Stable | Pathways, Pillars |
 | [No Surprises](../standards/no-surprises.md) | §4 | Stable | Pathways, Pillars |
 | [One Primary Deliverable Per Assignment](../standards/one-primary-deliverable-per-assignment.md) | §2 | Under Evaluation | Pathways, Pillars |
 | [Resource-Step Integration](../standards/resource-step-integration.md) | §3 | Stable | Pathways, Pillars |
@@ -55,7 +59,7 @@ What applies to the thing you're building. A standard that governs more than one
 | [Three-Heading Structure](../standards/three-heading-structure.md) | §2 | Stable | Pathways, Pillars |
 | [Turn In Quality](../standards/turn-in-quality.md) | §2 | Under Evaluation | Pathways, Pillars |
 
-## Discussion (9)
+## Discussion (12)
 
 *Discussions*
 
@@ -65,13 +69,16 @@ What applies to the thing you're building. A standard that governs more than one
 | [Context Quality](../standards/context-quality.md) | §2 | Stable | Pathways, Pillars |
 | [Discussion Guidelines](../standards/discussion-guidelines.md) | §2 | Stable | Pathways, Pillars |
 | [Discussion Responses](../standards/discussion-responses.md) | §2 | Stable | Pathways, Pillars |
+| [Gradebook Integrity](../standards/gradebook-integrity.md) | §4 | Stable | Pathways, Pillars |
+| [No Case Reuse Across a Major](../standards/no-case-reuse.md) | §3 | Interim | Pathways, Pillars |
+| [No Required Public Sharing](../standards/no-required-public-sharing.md) | §2 | Stable | Pathways, Pillars |
 | [One Primary Deliverable Per Assignment](../standards/one-primary-deliverable-per-assignment.md) | §2 | Under Evaluation | Pathways, Pillars |
 | [Sizing Instructions](../standards/sizing-instructions.md) | §6 | Interim | Pathways, Pillars |
 | [Steps Quality](../standards/steps-quality.md) | §2 | Under Evaluation | Pathways, Pillars |
 | [Three-Heading Structure](../standards/three-heading-structure.md) | §2 | Stable | Pathways, Pillars |
 | [Turn In Quality](../standards/turn-in-quality.md) | §2 | Under Evaluation | Pathways, Pillars |
 
-## Quiz (6)
+## Quiz (7)
 
 *Quizzes (formative, auto-graded)*
 
@@ -79,12 +86,13 @@ What applies to the thing you're building. A standard that governs more than one
 |---|---|---|---|
 | [Activity Naming](../standards/activity-naming.md) | §6 | Stable | Pathways, Pillars |
 | [Exam Use](../standards/exam-use.md) | §2 | Interim | Pathways, Pillars |
+| [Gradebook Integrity](../standards/gradebook-integrity.md) | §4 | Stable | Pathways, Pillars |
 | [Quiz Policies](../standards/quiz-policies.md) | §2 | Stable | Pathways, Pillars |
 | [Quiz Question Design](../standards/quiz-question-design.md) | §2 | Stable | Pathways, Pillars |
 | [Quiz Structure](../standards/quiz-structure.md) | §2 | Stable | Pathways, Pillars |
 | [Sizing Instructions](../standards/sizing-instructions.md) | §6 | Interim | Pathways, Pillars |
 
-## Exam (6)
+## Exam (8)
 
 *Exams and practice exams*
 
@@ -92,6 +100,8 @@ What applies to the thing you're building. A standard that governs more than one
 |---|---|---|---|
 | [Activity Naming](../standards/activity-naming.md) | §6 | Stable | Pathways, Pillars |
 | [Exam Use](../standards/exam-use.md) | §2 | Interim | Pathways, Pillars |
+| [Gradebook Integrity](../standards/gradebook-integrity.md) | §4 | Stable | Pathways, Pillars |
+| [No Case Reuse Across a Major](../standards/no-case-reuse.md) | §3 | Interim | Pathways, Pillars |
 | [Practice Exam](../standards/practice-exam.md) | §2 | Interim | Pillars |
 | [Right-Sized Rubric](../standards/right-sized-rubric.md) | §4 | Stable | Pathways, Pillars |
 | [Show Your Work (Exams)](../standards/show-your-work-exams.md) | §2 | (blank) | Pathways, Pillars |
@@ -107,15 +117,17 @@ What applies to the thing you're building. A standard that governs more than one
 | [Problem Set Structure](../standards/problem-set-structure.md) | §2 | Interim | Pillars |
 | [Right-Sized Rubric](../standards/right-sized-rubric.md) | §4 | Stable | Pathways, Pillars |
 
-## Resource (10)
+## Resource (13)
 
 *Resource pages and linked resources*
 
 | Standard | Section | Status | Applies to |
 |---|---|---|---|
+| [Access Across Devices](../standards/access-across-devices.md) | §5 | Interim | Pathways, Pillars |
 | [Cross-Unit Resource Reuse](../standards/cross-unit-resource-reuse.md) | §3 | Stable | Pathways, Pillars |
 | [Exemplars](../standards/exemplars.md) | §3 | Stable | Pathways, Pillars |
 | [External over Custom](../standards/external-over-custom.md) | §3 | Stable | Pathways, Pillars |
+| [No Case Reuse Across a Major](../standards/no-case-reuse.md) | §3 | Interim | Pathways, Pillars |
 | [Reading Guides](../standards/reading-guides.md) | §3 | Interim | Pillars |
 | [Resource Naming](../standards/resource-naming.md) | §6 | Stable | Pathways, Pillars |
 | [Resource Page Consistency](../standards/resource-page-consistency.md) | §3 | Stable | Pathways, Pillars |
@@ -123,8 +135,9 @@ What applies to the thing you're building. A standard that governs more than one
 | [Sizing Instructions](../standards/sizing-instructions.md) | §6 | Interim | Pathways, Pillars |
 | [Source Citations](../standards/source-citations.md) | §3 | Stable | Pathways, Pillars |
 | [Templates](../standards/templates.md) | §3 | Stable | Pathways, Pillars |
+| [Working Links and Current Resources](../standards/working-links.md) | §3 | Interim | Pathways, Pillars |
 
-## Rubric (10)
+## Rubric (11)
 
 *Rubrics and their criteria*
 
@@ -132,6 +145,7 @@ What applies to the thing you're building. A standard that governs more than one
 |---|---|---|---|
 | [Criterion-Level LO Mapping](../standards/criterion-level-lo-mapping.md) | §4 | Under Evaluation | Pathways, Pillars |
 | [Format-Variance Rubric Anchors](../standards/format-variance-rubric-anchors.md) | §4 | Stable | Pathways, Pillars |
+| [Gradebook Integrity](../standards/gradebook-integrity.md) | §4 | Stable | Pathways, Pillars |
 | [Learning Outcome Assessment Frequency](../standards/learning-outcome-assessment-frequency.md) | §1 | Stable | Pathways, Pillars |
 | [No Surprises](../standards/no-surprises.md) | §4 | Stable | Pathways, Pillars |
 | [Outcome Alignment on Rubric Criteria](../standards/outcome-alignment-on-rubric-criteria.md) | §4 | Under Evaluation | Pathways, Pillars |
@@ -141,22 +155,26 @@ What applies to the thing you're building. A standard that governs more than one
 | [Rubric Criteria](../standards/rubric-criteria.md) | §4 | Under Evaluation | Pathways, Pillars |
 | [Skill Mapping with Rubrics](../standards/skill-mapping-with-rubrics.md) | §4 | Interim | Pathways |
 
-## Every page (13)
+## Every page (17)
 
 *Any student-facing content (accessibility and formatting rules)*
 
 | Standard | Section | Status | Applies to |
 |---|---|---|---|
+| [Access Across Devices](../standards/access-across-devices.md) | §5 | Interim | Pathways, Pillars |
 | [Emphasis Discipline](../standards/emphasis-discipline.md) | §6 | Stable | Pathways, Pillars |
 | [Emphasis as Semantic](../standards/emphasis-as-semantic.md) | §5 | Stable | Pathways, Pillars, MBA |
 | [Heading Hierarchy](../standards/heading-hierarchy.md) | §5 | Stable | Pathways, Pillars, MBA |
 | [Hyperlink Text](../standards/hyperlink-text.md) | §5 | Stable | Pathways, Pillars, MBA |
 | [Image Alt Text](../standards/image-alt-text.md) | §5 | Stable | Pathways, Pillars, MBA |
 | [Image Quality](../standards/image-quality.md) | §5 | Stable | Pathways, Pillars, MBA |
+| [Interim Style Rules](../standards/interim-style-rules.md) | §6 | Interim | Pathways, Pillars |
 | [Lists](../standards/lists.md) | §5 | Stable | Pathways, Pillars, MBA |
+| [No Internal Vocabulary](../standards/no-internal-vocabulary.md) | §6 | Interim | Pathways, Pillars |
 | [PDF Accessibility](../standards/pdf-accessibility.md) | §5 | Stable | Pathways, Pillars, MBA |
 | [References in Course Content](../standards/references-in-course-content.md) | §6 | Stable | Pathways, Pillars |
 | [Rich-Text Spacing](../standards/rich-text-spacing.md) | §6 | Stable | Pathways, Pillars |
 | [Table Accessibility](../standards/table-accessibility.md) | §5 | Stable | Pathways, Pillars, MBA |
 | [Unit Naming](../standards/unit-naming.md) | §6 | Stable | Pathways, Pillars |
 | [Video and Audio Accessibility](../standards/video-and-audio-accessibility.md) | §5 | Stable | Pathways, Pillars, MBA |
+| [Working Links and Current Resources](../standards/working-links.md) | §3 | Interim | Pathways, Pillars |

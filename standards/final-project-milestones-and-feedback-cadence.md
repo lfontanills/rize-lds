@@ -6,6 +6,7 @@ status: Stable
 classification: Design Standard
 applies_to:
 - Pathways
+- Pillars
 applies_to_objects:
 - course-plan
 pipeline_links: []
@@ -25,11 +26,11 @@ The underlying intent is about a week of calendar time between a draft and the n
 
 ## What compliance looks like
 
-- **Default.** At least four final-project touchpoints appear in the course plan: proposal (or equivalent early-stage submission), draft, final submission, and asynchronous fair. {auto}
-- **Default.** At least one unit separates any two stages that require feedback incorporation (e.g., proposal → draft, draft → final). The async fair may follow the final submission with less spacing. {auto}
-- **Default.** In 8-week deployments, consecutive feedback-incorporating stages (especially draft → final) land in different calendar weeks. One unit of spacing alone does not satisfy this. {auto; 8w}
-- **Default.** Each stage after the first explicitly requires students to incorporate prior instructor feedback. This is stated in the assignment instructions. {review}
-- **Default.** The final-project draft is worth fewer points than the final submission. {auto}
+- **Default.** At least four final-project touchpoints appear in the course plan: proposal (or equivalent early-stage submission), draft, final submission, and asynchronous fair. {auto; pathways}
+- **Default.** At least one unit separates any two stages that require feedback incorporation (e.g., proposal → draft, draft → final). The async fair may follow the final submission with less spacing. {auto; pathways; pillars-project}
+- **Default.** In 8-week deployments, consecutive feedback-incorporating stages (especially draft → final) land in different calendar weeks. One unit of spacing alone does not satisfy this. {auto; 8w; pathways; pillars-project}
+- **Default.** Each stage after the first explicitly requires students to incorporate prior instructor feedback. This is stated in the assignment instructions. {review; pathways; pillars-project}
+- **Default.** The final-project draft is worth fewer points than the final submission. {auto; pathways; pillars-project}
 
 ## See also
 

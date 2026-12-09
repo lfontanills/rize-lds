@@ -31,6 +31,8 @@ An exam makes a claim: *this measures what you've learned — one shot, under co
 - **Default.** In Pathways, `exam` documents exist only in cert-prep courses (ASM, CFP); everything else uses `quiz`. {auto; pathways}
 - **Default.** Exams sit in the **Exams** assignment group; summative feedback — comments never reference a "next attempt." {auto; review}
 - **Default.** Midterm and final exams: timed. {auto; pillars}
+- **Default.** The final exam has a 120-minute time limit. {auto; pillars-exam}
+- **Default.** The midterm uses the final exam's format. {review; pillars-exam}
 - **Default.** Final exam only: HonorLock proctored. {auto; pillars}
 - **Default.** Midterm exam: Unproctored. Treat as a high-stakes practice run, not a security checkpoint. {auto; pillars}
 - **Default.** Midterm and final exams: open or closed note — must be documented in the course plan before unit build begins. {review; pillars}

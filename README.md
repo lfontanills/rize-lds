@@ -39,6 +39,10 @@ The standards say that these are present and accounted for. They don't restate w
 
 Course plan templates live in `course-templates/` (see its README), separate from the standards.
 
+## Lab courses
+
+A lab course is a Pillars course whose labs come from an outside lab vendor (SI). The vendor supplies the lab activities, sets their points and grades them per question, so lab activities have no Steps and no rubrics. Total Points, Three-Heading Structure, Learning Outcome Assessment Frequency and Right-Sized Rubric exempt lab courses.
+
 ## Where the wording comes from
 
 Every check is word for word from a source, or from one of Laura's recorded rulings. `scripts/build.py` fails if it isn't.

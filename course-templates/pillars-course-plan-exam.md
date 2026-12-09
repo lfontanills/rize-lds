@@ -17,7 +17,7 @@ formerly: '[Pillars Template] Course Plan (EXAM), https://docs.google.com/spread
 
 ## LO Map
 
-Columns: LO Type, #, Parent, Description. One PLO; CLOs name the PLO as parent; KLOs name their parent CLO (CLO-1, CLO-2, …).
+Columns: LO Type, #, Parent, Description. One PLO; CLOs name the PLO as parent; KLOs name their parent CLO (CLO-1, CLO-2, …). Template default: 35–55 KLOs per course (a starting point, not a standard).
 
 The sheet's example rows are left over from Project Management I (PROJM) and are not copied here.
 

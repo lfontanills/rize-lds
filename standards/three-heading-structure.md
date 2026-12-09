@@ -27,6 +27,8 @@ notion_last_edited: '2026-07-09T21:30:58.594Z'
 
 - **Default.** All three sections appear in every assignment and every discussion, in the order above. {auto}
 
+Lab courses are exempt: their activities and grading come from the lab vendor. See the README's definition of a lab course.
+
 Turn In, Context, and Steps each hold only the content their own standard specifies — see Turn In Quality, Context Quality, Steps Quality.
 
 ## See also

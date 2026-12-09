@@ -24,9 +24,10 @@ The two-attempts policy only does pedagogical work if students learn something b
 
 ## What compliance looks like
 
-- **Default.** Every question is mapped to at least one learning outcome. In exam-primary courses (Pillars exam-primary and Pathways cert-prep courses), questions map to KLOs. In all other courses, questions map to CLOs. {auto}
+- **Default.** Every question is mapped to at least one learning outcome. Questions map to KLOs where the course defines them, and to CLOs otherwise. {auto}
 - **Default.** Every question provides negative response text shown between attempts when a student answers incorrectly. {auto}
 - **Default.** The negative response text points to the specific resource students should review before re-attempting. {review}
+- **Default.** Distractors are plausible. {review}
 
 ## Recommended
 

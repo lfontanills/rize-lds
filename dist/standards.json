@@ -1,6 +1,45 @@
 {
-  "count": 68,
+  "count": 75,
   "standards": [
+    {
+      "id": "access-across-devices",
+      "title": "Access Across Devices",
+      "section": "§5 Accessibility",
+      "owner": "academic-operations",
+      "status": "Interim",
+      "classification": "Compliance Requirement",
+      "applies_to": [
+        "Pathways",
+        "Pillars"
+      ],
+      "applies_to_objects": [
+        "resource",
+        "assignment",
+        "every-page"
+      ],
+      "source": "Laura's 2026-12-09 rulings (sources/rulings/2026-12-09-phantom-standards.md), from Samuel Wachtel's Phantom Standards First Pass; not in Notion",
+      "summary": "External tools and shared materials work for every student, on any common device.",
+      "checks": [
+        {
+          "level": "default",
+          "text": "External tools work on current Windows, macOS and (for non-technical programs) ChromeOS, in Chrome, Firefox, Safari and Edge.",
+          "method": "review",
+          "tags": [],
+          "notes": []
+        },
+        {
+          "level": "default",
+          "text": "Shared Drive folders and files for student materials are set to \"Anyone with the link can view.\"",
+          "method": "auto",
+          "tags": [],
+          "notes": []
+        }
+      ],
+      "context": [],
+      "recommended": [],
+      "why": "Students work on whatever computer they have. A tool that only runs on one system, or a folder they can't open, locks some of them out.",
+      "open_items": ""
+    },
     {
       "id": "act-structure",
       "title": "Act Structure",
@@ -196,6 +235,15 @@
           "text": "No numbering prefixes — not *Assignment 1*, *Week 3 Discussion*, or *Quiz 4: Topics from Last Week*.",
           "method": "auto",
           "tags": [],
+          "notes": [
+            "Exception: extra credit activities start with *Extra Credit:* — *Extra Credit: Industry Interview Reflection*."
+          ]
+        },
+        {
+          "level": "default",
+          "text": "Exam titles carry no proctoring label such as *[HonorLock]*; the exam's proctoring setting shows it.",
+          "method": "auto",
+          "tags": [],
           "notes": []
         }
       ],
@@ -359,7 +407,8 @@
       "status": "Stable",
       "classification": "Design Standard",
       "applies_to": [
-        "Pathways"
+        "Pathways",
+        "Pillars"
       ],
       "applies_to_objects": [
         "course-plan"
@@ -373,14 +422,20 @@
           "level": "default",
           "text": "Every graded assignment in the course can answer the question: \"what final-project skill (or subskill) does this build?”",
           "method": "review",
-          "tags": [],
+          "tags": [
+            "pathways",
+            "pillars-project"
+          ],
           "notes": []
         },
         {
           "level": "default",
           "text": "The course plan shows a visible progression from foundational skills (early units), through application (middle units), to synthesis (final project).",
           "method": "review",
-          "tags": [],
+          "tags": [
+            "pathways",
+            "pillars-project"
+          ],
           "notes": []
         }
       ],
@@ -389,7 +444,28 @@
         {
           "text": "Removing any single assignment would leave a visible gap in final-project preparation.",
           "method": null,
-          "tags": [],
+          "tags": [
+            "pathways",
+            "pillars-project"
+          ],
+          "group": null
+        },
+        {
+          "text": "Each unit's primary assignment both tests that unit's material and rehearses one piece of the final project.",
+          "method": null,
+          "tags": [
+            "pathways",
+            "pillars-project"
+          ],
+          "group": null
+        },
+        {
+          "text": "By Unit 3, students have tried a small version of the final project's core skill.",
+          "method": null,
+          "tags": [
+            "pathways",
+            "pillars-project"
+          ],
           "group": null
         }
       ],
@@ -486,12 +562,22 @@
           "notes": [
             "Rule 1. What do the majority of universities running this course use as the primary summative assessment? If the answer is clear, that is the classification.",
             "Rule 2 (tiebreaker). Would a student walk away with something to put in a portfolio, or proof that they passed? Portfolio piece → Project-Primary. Proof of passing → Exam-Primary.",
+            "A paper counts as a project.",
             "When rules conflict: For Pillars, where seamless integration with partner institutions is the top priority, default to Rule 1 and adjust learning outcomes to match."
           ]
         }
       ],
       "context": [],
-      "recommended": [],
+      "recommended": [
+        {
+          "text": "Papers are easy to produce with AI. Weigh that heavily when choosing a paper as the final assessment and when designing it.",
+          "method": null,
+          "tags": [
+            "pillars"
+          ],
+          "group": null
+        }
+      ],
       "why": "Classification drives every downstream decision. Rule 1 prioritizes partner institution alignment; Rule 2 is the pedagogical tiebreaker when university norms are genuinely mixed.",
       "open_items": ""
     },
@@ -552,7 +638,7 @@
       "checks": [
         {
           "level": "default",
-          "text": "Each rubric criterion lists the specific outcome(s) it assesses.",
+          "text": "Each rubric criterion lists the specific outcome(s) it assesses. The quality or mechanics criterion that Rubric Criteria requires may list none.",
           "method": "auto",
           "tags": [],
           "notes": []
@@ -877,6 +963,24 @@
         },
         {
           "level": "default",
+          "text": "The final exam has a 120-minute time limit.",
+          "method": "auto",
+          "tags": [
+            "pillars-exam"
+          ],
+          "notes": []
+        },
+        {
+          "level": "default",
+          "text": "The midterm uses the final exam's format.",
+          "method": "review",
+          "tags": [
+            "pillars-exam"
+          ],
+          "notes": []
+        },
+        {
+          "level": "default",
           "text": "Final exam only: HonorLock proctored.",
           "method": "auto",
           "tags": [
@@ -976,7 +1080,9 @@
           "tags": [
             "pillars-exam"
           ],
-          "notes": []
+          "notes": [
+            "Each worked example comes with at least one practice problem."
+          ]
         },
         {
           "level": "default",
@@ -1250,7 +1356,8 @@
       "status": "Stable",
       "classification": "Design Standard",
       "applies_to": [
-        "Pathways"
+        "Pathways",
+        "Pillars"
       ],
       "applies_to_objects": [
         "course-plan"
@@ -1264,14 +1371,19 @@
           "level": "default",
           "text": "At least four final-project touchpoints appear in the course plan: proposal (or equivalent early-stage submission), draft, final submission, and asynchronous fair.",
           "method": "auto",
-          "tags": [],
+          "tags": [
+            "pathways"
+          ],
           "notes": []
         },
         {
           "level": "default",
           "text": "At least one unit separates any two stages that require feedback incorporation (e.g., proposal → draft, draft → final). The async fair may follow the final submission with less spacing.",
           "method": "auto",
-          "tags": [],
+          "tags": [
+            "pathways",
+            "pillars-project"
+          ],
           "notes": []
         },
         {
@@ -1279,7 +1391,9 @@
           "text": "In 8-week deployments, consecutive feedback-incorporating stages (especially draft → final) land in different calendar weeks. One unit of spacing alone does not satisfy this.",
           "method": "auto",
           "tags": [
-            "8w"
+            "8w",
+            "pathways",
+            "pillars-project"
           ],
           "notes": []
         },
@@ -1287,14 +1401,20 @@
           "level": "default",
           "text": "Each stage after the first explicitly requires students to incorporate prior instructor feedback. This is stated in the assignment instructions.",
           "method": "review",
-          "tags": [],
+          "tags": [
+            "pathways",
+            "pillars-project"
+          ],
           "notes": []
         },
         {
           "level": "default",
           "text": "The final-project draft is worth fewer points than the final submission.",
           "method": "auto",
-          "tags": [],
+          "tags": [
+            "pathways",
+            "pillars-project"
+          ],
           "notes": []
         }
       ],
@@ -1311,7 +1431,8 @@
       "status": "Stable",
       "classification": "Design Standard",
       "applies_to": [
-        "Pathways"
+        "Pathways",
+        "Pillars"
       ],
       "themes": [
         "ai-aware"
@@ -1328,35 +1449,50 @@
           "level": "default",
           "text": "A final project exists with a rubric.",
           "method": "auto",
-          "tags": [],
+          "tags": [
+            "pathways",
+            "pillars-project"
+          ],
           "notes": []
         },
         {
           "level": "default",
           "text": "The deliverable is tangible (e.g., document, design, code, presentation, campaign, prototype)",
           "method": "review",
-          "tags": [],
+          "tags": [
+            "pathways",
+            "pillars-project"
+          ],
           "notes": []
         },
         {
           "level": "default",
           "text": "Two students following instructions correctly would not produce the same artifact.",
           "method": "review",
-          "tags": [],
+          "tags": [
+            "pathways",
+            "pillars-project"
+          ],
           "notes": []
         },
         {
           "level": "default",
           "text": "Every PLO assigned to the course appears in at least one rubric criterion across the final project (criteria may be distributed across multiple project stages — e.g., draft rubric + final rubric).",
           "method": "auto",
-          "tags": [],
+          "tags": [
+            "pathways",
+            "pillars-project"
+          ],
           "notes": []
         },
         {
           "level": "default",
           "text": "At least 3 CLOs appears in at least one rubric criterion across the final project. CLO coverage may be distributed across project stages (e.g., draft rubric + final rubric).",
           "method": "auto",
-          "tags": [],
+          "tags": [
+            "pathways",
+            "pillars-project"
+          ],
           "notes": []
         }
       ],
@@ -1416,6 +1552,47 @@
         }
       ],
       "why": "The criterion \"Strong visual communication\" means different things on a slide deck (visual hierarchy, contrast, restraint), a document (typography, white space, integrated figures), and a video (pacing, framing, on-screen text). A criterion that applies the same descriptor across formats either undergrades the format that needs different things or invites inconsistent grading across student submissions.",
+      "open_items": ""
+    },
+    {
+      "id": "gradebook-integrity",
+      "title": "Gradebook Integrity",
+      "section": "§4 Grading & Rubrics",
+      "owner": "engineering",
+      "status": "Stable",
+      "classification": "Platform Requirement",
+      "applies_to": [
+        "Pathways",
+        "Pillars"
+      ],
+      "applies_to_objects": [
+        "rubric",
+        "quiz",
+        "exam",
+        "assignment",
+        "discussion"
+      ],
+      "source": "Laura's 2026-12-09 rulings (sources/rulings/2026-12-09-phantom-standards.md), from Samuel Wachtel's Phantom Standards First Pass; not in Notion",
+      "summary": "Grading setups add up: rubric points match the assignment total, and every quiz question has its correct answers marked.",
+      "checks": [
+        {
+          "level": "required",
+          "text": "Rubric points sum to the assignment's point total.",
+          "method": "auto",
+          "tags": [],
+          "notes": []
+        },
+        {
+          "level": "required",
+          "text": "Every quiz question has a non-empty answer set with the intended correct answers marked.",
+          "method": "auto",
+          "tags": [],
+          "notes": []
+        }
+      ],
+      "context": [],
+      "recommended": [],
+      "why": "Canvas grading breaks when either of these fails.",
       "open_items": ""
     },
     {
@@ -1607,6 +1784,36 @@
       "open_items": ""
     },
     {
+      "id": "interim-style-rules",
+      "title": "Interim Style Rules",
+      "section": "§6 Formatting & Style",
+      "owner": "learning-and-ai",
+      "status": "Interim",
+      "classification": "Design Standard",
+      "applies_to": [
+        "Pathways",
+        "Pillars"
+      ],
+      "applies_to_objects": [
+        "every-page"
+      ],
+      "source": "Laura's 2026-12-09 rulings (sources/rulings/2026-12-09-phantom-standards.md), from Samuel Wachtel's Phantom Standards First Pass; not in Notion",
+      "summary": "Until Rize has a style guide, a few style rules live here.",
+      "checks": [
+        {
+          "level": "default",
+          "text": "Reviewers flag AI-sounding language in student copy.",
+          "method": "review",
+          "tags": [],
+          "notes": []
+        }
+      ],
+      "context": [],
+      "recommended": [],
+      "why": "Some rules are about style rather than learning design. They sit here until a style guide exists alongside the standards.",
+      "open_items": ""
+    },
+    {
       "id": "learning-outcome-assessment-frequency",
       "title": "Learning Outcome Assessment Frequency",
       "section": "§1 Course Architecture",
@@ -1648,6 +1855,11 @@
           "tags": [
             "pillars-exam"
           ]
+        },
+        {
+          "text": "Lab courses are exempt: their activities and grading come from the lab vendor. See the README's definition of a lab course.",
+          "method": null,
+          "tags": []
         }
       ],
       "recommended": [],
@@ -1662,13 +1874,14 @@
       "status": "Interim",
       "classification": "Design Standard",
       "applies_to": [
+        "Pathways",
         "Pillars"
       ],
       "applies_to_objects": [
         "course-plan"
       ],
       "source": "Workbench Pillars layer, LD-PIL-03, 04, 05, 20 (sources/workbench/standards.md); not in Notion",
-      "summary": "Every Pillars course has exactly one PLO. CLOs are the discrete, observable skills that add up to the PLO. In Exam-Primary courses, KLOs (Knowledge-Level Objectives) are discrete, observable units of knowledge derived from CLOs.",
+      "summary": "Every Pillars course has exactly one PLO. CLOs are the discrete, observable skills that add up to the PLO. KLOs (Knowledge-Level Objectives) are discrete, observable units of knowledge derived from CLOs, used to build exam and quiz questions. Exam-Primary courses require them; other courses may define them for their quizzes and knowledge checks.",
       "checks": [
         {
           "level": "default",
@@ -1719,6 +1932,15 @@
         },
         {
           "level": "default",
+          "text": "The course covers the topics and outcomes that most universities teaching the course include.",
+          "method": "review",
+          "tags": [
+            "pillars"
+          ],
+          "notes": []
+        },
+        {
+          "level": "default",
           "text": "Every topic should connect to at least one CLO.",
           "method": "review",
           "tags": [
@@ -1750,18 +1972,7 @@
         },
         {
           "level": "default",
-          "text": "Each KLO must be independently teachable and independently assessable.",
-          "method": "review",
-          "tags": [
-            "pillars-exam"
-          ],
-          "notes": [
-            "Format: [Bloom's verb] + [object] + [scope]."
-          ]
-        },
-        {
-          "level": "default",
-          "text": "KLOs are documented in the LO Map sheet of the course plan.",
+          "text": "Exam-Primary courses define KLOs, documented in the LO Map sheet of the course plan.",
           "method": "auto",
           "tags": [
             "pillars-exam"
@@ -1770,7 +1981,23 @@
         },
         {
           "level": "default",
-          "text": "Each KLO is assessed by at least one auto-gradable exam question.",
+          "text": "Each KLO must be independently teachable and independently assessable.",
+          "method": "review",
+          "tags": [],
+          "notes": [
+            "Format: [Bloom's verb] + [object] + [scope]."
+          ]
+        },
+        {
+          "level": "default",
+          "text": "Each KLO maps to exactly one CLO.",
+          "method": "auto",
+          "tags": [],
+          "notes": []
+        },
+        {
+          "level": "default",
+          "text": "Each KLO is assessed by at least one auto-gradable question in the course's graded exams or quizzes. The Unit 11 Practice Exam does not count.",
           "method": "auto",
           "tags": [
             "pillars-exam"
@@ -1792,6 +2019,15 @@
           "text": "Avoid \"Demonstrate command of...\", \"Explore / Examine...\", and references to specific tools or platforms that may go out of date.",
           "method": null,
           "tags": [
+            "pillars-project"
+          ],
+          "group": null
+        },
+        {
+          "text": "A course with quizzes or other knowledge checks defines KLOs for the knowledge those questions assess. No minimum or maximum count.",
+          "method": null,
+          "tags": [
+            "pathways",
             "pillars-project"
           ],
           "group": null
@@ -1838,6 +2074,39 @@
       "context": [],
       "recommended": [],
       "why": "Screen readers announce list structure (\"list with 5 items\") so users with screen readers know when they're entering a sequence and when they leave it. Manual dashes or numbers typed at the start of paragraphs render visually like a list but are read as a wall of disconnected sentences. The editor's list tools produce the semantic markup screen readers depend on.",
+      "open_items": ""
+    },
+    {
+      "id": "no-case-reuse",
+      "title": "No Case Reuse Across a Major",
+      "section": "§3 Resources",
+      "owner": "learning-and-ai",
+      "status": "Interim",
+      "classification": "Design Standard",
+      "applies_to": [
+        "Pathways",
+        "Pillars"
+      ],
+      "applies_to_objects": [
+        "assignment",
+        "discussion",
+        "resource",
+        "exam"
+      ],
+      "source": "Laura's 2026-12-09 rulings (sources/rulings/2026-12-09-phantom-standards.md), from Samuel Wachtel's Phantom Standards First Pass; not in Notion",
+      "summary": "A real-world or synthetic case used in one course is not reused in another course in the same major.",
+      "checks": [
+        {
+          "level": "default",
+          "text": "Cases, exemplar scenarios and graded scenarios are not reused from an earlier course in the same major.",
+          "method": "review",
+          "tags": [],
+          "notes": []
+        }
+      ],
+      "context": [],
+      "recommended": [],
+      "why": "A student who meets the same case twice gets less out of the second course, and the program reads as recycled.",
       "open_items": ""
     },
     {
@@ -1893,6 +2162,88 @@
       "open_items": ""
     },
     {
+      "id": "no-internal-vocabulary",
+      "title": "No Internal Vocabulary",
+      "section": "§6 Formatting & Style",
+      "owner": "learning-and-ai",
+      "status": "Interim",
+      "classification": "Design Standard",
+      "applies_to": [
+        "Pathways",
+        "Pillars"
+      ],
+      "applies_to_objects": [
+        "every-page"
+      ],
+      "source": "Laura's 2026-12-09 rulings (sources/rulings/2026-12-09-phantom-standards.md), from Samuel Wachtel's Phantom Standards First Pass; not in Notion",
+      "summary": "Student copy uses no internal codes or team vocabulary.",
+      "checks": [
+        {
+          "level": "default",
+          "text": "Student copy contains no internal course, milestone or question codes, such as DSM II, CM-30 or MC-001.",
+          "method": "auto",
+          "tags": [],
+          "notes": []
+        },
+        {
+          "level": "default",
+          "text": "Student copy uses no team vocabulary, such as skill benchmark, KLO or CM.",
+          "method": "review",
+          "tags": [],
+          "notes": []
+        }
+      ],
+      "context": [],
+      "recommended": [],
+      "why": "Codes and team shorthand mean nothing to students and make the course read like an internal document.",
+      "open_items": ""
+    },
+    {
+      "id": "no-required-public-sharing",
+      "title": "No Required Public Sharing",
+      "section": "§2 Activities & Assessments",
+      "owner": "learning-and-ai",
+      "status": "Stable",
+      "classification": "Compliance Requirement",
+      "applies_to": [
+        "Pathways",
+        "Pillars"
+      ],
+      "applies_to_objects": [
+        "assignment",
+        "discussion"
+      ],
+      "source": "Laura's 2026-12-09 rulings (sources/rulings/2026-12-09-phantom-standards.md), from Samuel Wachtel's Phantom Standards First Pass; not in Notion",
+      "summary": "Students are never required to share their work publicly or outside the course.",
+      "checks": [
+        {
+          "level": "required",
+          "text": "No assignment requires students to share work publicly or with anyone outside the course.",
+          "method": "review",
+          "tags": [],
+          "notes": []
+        },
+        {
+          "level": "required",
+          "text": "Sharing beyond the class is the student's free choice and earns or costs no points.",
+          "method": "review",
+          "tags": [],
+          "notes": []
+        }
+      ],
+      "context": [],
+      "recommended": [
+        {
+          "text": "Sharing with the class (discussions, peer review, an async fair) is fine.",
+          "method": null,
+          "tags": [],
+          "group": null
+        }
+      ],
+      "why": "Students own their work, and some have good reasons not to publish it. Sharing with the class is part of learning; anything beyond it is the student's choice.",
+      "open_items": ""
+    },
+    {
       "id": "no-surprises",
       "title": "No Surprises",
       "section": "§4 Grading & Rubrics",
@@ -1939,7 +2290,8 @@
       "status": "Stable",
       "classification": "Platform Requirement",
       "applies_to": [
-        "Pathways"
+        "Pathways",
+        "Pillars"
       ],
       "applies_to_objects": [
         "unit"
@@ -2122,7 +2474,14 @@
         }
       ],
       "context": [],
-      "recommended": [],
+      "recommended": [
+        {
+          "text": "Prefer free or low-cost materials, such as OER, where they meet the course's needs.",
+          "method": null,
+          "tags": [],
+          "group": null
+        }
+      ],
       "why": "Students and partner colleges need time to procure materials without late-stage cost surprises. Paid materials affect enrollment decisions and partner agreements.",
       "open_items": ""
     },
@@ -2286,7 +2645,8 @@
       "status": "Stable",
       "classification": "Design Standard",
       "applies_to": [
-        "Pathways"
+        "Pathways",
+        "Pillars"
       ],
       "applies_to_objects": [
         "course-plan"
@@ -2300,14 +2660,19 @@
           "level": "default",
           "text": "Points scale with assignment complexity and student effort.",
           "method": "review",
-          "tags": [],
+          "tags": [
+            "pathways"
+          ],
           "notes": []
         },
         {
           "level": "default",
           "text": "Final-project components, summed across all stages, total 200–400 points. Capstone courses may exceed this as these courses contain more final project components.",
           "method": "auto",
-          "tags": [],
+          "tags": [
+            "pathways",
+            "pillars-project"
+          ],
           "notes": []
         },
         {
@@ -2321,14 +2686,18 @@
           "level": "default",
           "text": "A unit whose total points are significantly higher than adjacent units has a clear scope reason — a synthesis assignment, a major project component — not stacked unrelated deliverables. Significantly higher = a unit total of 80 points or more.",
           "method": "auto+review",
-          "tags": [],
+          "tags": [
+            "pathways"
+          ],
           "notes": []
         },
         {
           "level": "default",
           "text": "Weekly workload across non-final-project units is roughly comparable.",
           "method": "review",
-          "tags": [],
+          "tags": [
+            "pathways"
+          ],
           "notes": []
         },
         {
@@ -2339,10 +2708,26 @@
           "notes": []
         },
         {
-          "level": "required",
-          "text": "Point values match across the assignment description, the LMS gradebook, and the course plan.",
+          "level": "default",
+          "text": "Each career milestone sits within the unit window the tracker gives it, unless Francesca approves another placement.",
           "method": "auto",
           "tags": [],
+          "notes": []
+        },
+        {
+          "level": "default",
+          "text": "Avoid printing point values in student copy; the platform shows them.",
+          "method": "review",
+          "tags": [],
+          "notes": []
+        },
+        {
+          "level": "required",
+          "text": "Point values match across the assignment description and the LMS gradebook.",
+          "method": "auto",
+          "tags": [
+            "pathways"
+          ],
           "notes": []
         }
       ],
@@ -2470,7 +2855,7 @@
         "problem-set"
       ],
       "source": "Workbench Pillars layer, LD-PIL-19 (sources/workbench/standards.md); not in Notion",
-      "summary": "Problem sets are a Pillars-specific assignment subtype requiring three components: a Learn assignment page (instruction layer), a downloadable problem set file (work product layer), and a grading guide / answer key (instructor-facing only).",
+      "summary": "Problem sets are a Pillars-specific assignment subtype, built with the CMS's problem-set document type: instructions, problems students answer with their work shown, and an answer key that only instructors see.",
       "checks": [
         {
           "level": "default",
@@ -2484,6 +2869,24 @@
         {
           "level": "default",
           "text": "Steps do not restate or preview the problems.",
+          "method": "review",
+          "tags": [
+            "pillars"
+          ],
+          "notes": []
+        },
+        {
+          "level": "default",
+          "text": "In quantitative courses, one error costs one deduction: later work that correctly carries an earlier error forward loses no further points.",
+          "method": "review",
+          "tags": [
+            "pillars"
+          ],
+          "notes": []
+        },
+        {
+          "level": "default",
+          "text": "In quantitative courses, an answer that carries the problem's own rounding forward, or starts from a displayed rounded value, earns full credit.",
           "method": "review",
           "tags": [
             "pillars"
@@ -2605,7 +3008,7 @@
       "checks": [
         {
           "level": "default",
-          "text": "Every question is mapped to at least one learning outcome. In exam-primary courses (Pillars exam-primary and Pathways cert-prep courses), questions map to KLOs. In all other courses, questions map to CLOs.",
+          "text": "Every question is mapped to at least one learning outcome. Questions map to KLOs where the course defines them, and to CLOs otherwise.",
           "method": "auto",
           "tags": [],
           "notes": []
@@ -2620,6 +3023,13 @@
         {
           "level": "default",
           "text": "The negative response text points to the specific resource students should review before re-attempting.",
+          "method": "review",
+          "tags": [],
+          "notes": []
+        },
+        {
+          "level": "default",
+          "text": "Distractors are plausible.",
           "method": "review",
           "tags": [],
           "notes": []
@@ -2861,7 +3271,9 @@
           "text": "No *Resource 1*, *Required Reading*, *Reading for Week N*.",
           "method": "auto",
           "tags": [],
-          "notes": []
+          "notes": [
+            "Exception: a recurring video series (walkthroughs, lectures) may lead with a series label, provided the topic follows: *Unit 05 Walkthrough: Equilibrium*."
+          ]
         }
       ],
       "context": [
@@ -3163,12 +3575,26 @@
           "method": "auto",
           "tags": [],
           "notes": []
+        },
+        {
+          "level": "default",
+          "text": "Every graded assignment and discussion has a rubric attached. Exams, problem sets and lab courses are exceptions.",
+          "method": "auto",
+          "tags": [],
+          "notes": []
+        },
+        {
+          "level": "default",
+          "text": "Either scale can count toward Learning Outcome Assessment Frequency when the rubric criterion meaningfully measures the outcome.",
+          "method": "review",
+          "tags": [],
+          "notes": []
         }
       ],
       "context": [],
       "recommended": [],
       "why": "Finer-grained scales work for substantive deliverables; the 6-level scale lets instructors distinguish “student did everything well” from “student did everything excellently” and gives students room to see growth between strong and outstanding work. Lighter-grained scales allow for more flexibility with tasks requiring participation and engagement.",
-      "open_items": "Exam and Problem Set standards are pending — to be synthesized from Pillars builds. See Standards Pipeline.\n\nEarlier course content may carry rubrics on other scales (Gentle, Fair, Simple, or Custom variants in the platform). These are legacy. New content uses 6-level or 3-level only. Future scale experiments (e.g., 4-level competency-based) are flagged in the Standards Pipeline."
+      "open_items": "Exam and Problem Set standards are pending — to be synthesized from Pillars builds. See Standards Pipeline.\n\nSanity's Gentle preset is the 6-level scale. Earlier course content may carry rubrics on other scales (Fair, Simple, or Custom variants in the platform). These are legacy. New content uses 6-level or 3-level only. Future scale experiments (e.g., 4-level competency-based) are flagged in the Standards Pipeline."
     },
     {
       "id": "rubric-criteria",
@@ -3640,6 +4066,11 @@
       ],
       "context": [
         {
+          "text": "Lab courses are exempt: their activities and grading come from the lab vendor. See the README's definition of a lab course.",
+          "method": null,
+          "tags": []
+        },
+        {
           "text": "Turn In, Context, and Steps each hold only the content their own standard specifies — see Turn In Quality, Context Quality, Steps Quality.",
           "method": null,
           "tags": []
@@ -3657,7 +4088,8 @@
       "status": "Stable",
       "classification": "Platform Requirement",
       "applies_to": [
-        "Pathways"
+        "Pathways",
+        "Pillars"
       ],
       "applies_to_objects": [
         "course-plan"
@@ -3672,7 +4104,9 @@
           "text": "The sum of all graded items in the course equals 1000.",
           "method": "auto",
           "tags": [],
-          "notes": []
+          "notes": [
+            "Exception: lab courses, whose lab points are set by the lab vendor."
+          ]
         },
         {
           "level": "required",
@@ -3777,7 +4211,7 @@
       ],
       "notion_url": "https://app.notion.com/p/36e0538d03838033b7adccf2b02afaa5",
       "notion_last_edited": "2026-07-09T21:28:40.115Z",
-      "summary": "No unit contains more than two substantive graded activities. Onboarding items in Unit 1 are excluded from the count — Unit 1's onboarding bundle is a structural exception.",
+      "summary": "No unit contains more than two substantive graded activities. Onboarding items, wherever Academic Operations places them, and career milestones are excluded from the count.",
       "checks": [
         {
           "level": "default",
@@ -3803,7 +4237,6 @@
             "pathways"
           ],
           "notes": [
-            "Unit 1 onboarding items (Academic Operations bundle) are counted separately from the cap.",
             "When a unit would otherwise need a third activity, the ID consolidates two items, moves one to an adjacent unit, or converts one to extra credit."
           ]
         },
@@ -3815,9 +4248,21 @@
             "pathways"
           ],
           "notes": []
+        },
+        {
+          "level": "default",
+          "text": "When a unit carries a career milestone, the ID balances the unit's points and student time with the milestone in mind.",
+          "method": "review",
+          "tags": [],
+          "notes": []
         }
       ],
       "context": [
+        {
+          "text": "Onboarding items, wherever Academic Operations places them, and career milestones are exempt from the two-activity-per-unit cap.",
+          "method": null,
+          "tags": []
+        },
         {
           "text": "Progress quizzes are exempt from the two-activity-per-unit cap. See Quiz Policies.",
           "method": null,
@@ -3827,7 +4272,7 @@
         }
       ],
       "recommended": [],
-      "why": "Stacked units fragment student attention and inflate perceived workload. Two graded items let a unit carry a primary assignment plus a complementary quiz, discussion, or career milestone without too much context-switching. \n\nThe cap is an Operations request and a workload-discipline guardrail.",
+      "why": "Stacked units fragment student attention and inflate perceived workload. Two graded items let a unit carry a primary assignment plus a complementary quiz or discussion without too much context-switching. Onboarding items and career milestones are plug-and-go, so they sit outside the count, but they still take student time. \n\nThe cap is an Operations request and a workload-discipline guardrail.",
       "open_items": ""
     },
     {
@@ -3914,6 +4359,44 @@
       "context": [],
       "recommended": [],
       "why": "Captions and transcripts make video and audio content available to students who are deaf or hard of hearing, students in environments where they can't play sound, and students who prefer reading to watching. Alt text on video thumbnails serves the same purpose as alt text on still images — it orients screen reader users before they choose to engage with the video.",
+      "open_items": ""
+    },
+    {
+      "id": "working-links",
+      "title": "Working Links and Current Resources",
+      "section": "§3 Resources",
+      "owner": "learning-and-ai",
+      "status": "Interim",
+      "classification": "Design Standard",
+      "applies_to": [
+        "Pathways",
+        "Pillars"
+      ],
+      "applies_to_objects": [
+        "every-page",
+        "resource"
+      ],
+      "source": "Laura's 2026-12-09 rulings (sources/rulings/2026-12-09-phantom-standards.md), from Samuel Wachtel's Phantom Standards First Pass; not in Notion",
+      "summary": "Every link in the course works, and every resource is current.",
+      "checks": [
+        {
+          "level": "default",
+          "text": "Every link in the course resolves to the intended page or file.",
+          "method": "auto",
+          "tags": [],
+          "notes": []
+        },
+        {
+          "level": "default",
+          "text": "Resources are current: no outdated editions, retired tools, or stale data presented as current.",
+          "method": "review",
+          "tags": [],
+          "notes": []
+        }
+      ],
+      "context": [],
+      "recommended": [],
+      "why": "A broken link or an outdated resource stops a student mid-task and erodes trust in the course. Hyperlink Text covers how a link is worded; this standard covers whether it works.",
       "open_items": ""
     }
   ]

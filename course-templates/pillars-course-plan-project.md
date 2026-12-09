@@ -24,7 +24,7 @@ formerly: '[Pillars Template] Course Plan (PROJECT), https://docs.google.com/spr
 | Level |  | Use this to check which Career Milestones apply |
 | Link to Notion Syllabus |  | Can be pulled from this page |
 | Template Type | Pillars Project-Primary |  |
-| Primary Instructional Resource |  | Textbook or OER. If no textbook exists, then three or four main reading materials that the course is built using (i.e. frameworks). |
+| Primary Instructional Resource |  | A textbook, OER, or video series (see Primary Instructional Resource). |
 | Course Opinion |  | Two or three sentences a student might say after a great version of the course. Non-obvious, punchy, slightly surprising. |
 | Act 1 Narrative (Units 1-3) |  | 100-200 words. What the act teaches and the shift students make. By Unit 3 students should have done a small version of the final project's core skill. |
 | Act 2 Narrative (Units 4-11) |  | 100-200 words. How each unit adds a concept or skill the final project needs. |
@@ -47,8 +47,8 @@ formerly: '[Pillars Template] Course Plan (PROJECT), https://docs.google.com/spr
 
 - Rows 2-7 are example rows showing the expected format. Replace them.
 - PLO and CLO text is copied verbatim from the syllabus; flag any deviation rather than correcting silently.
-- KLOs are required for Pillars courses. Each KLO names its parent CLO.
-- Units Assessed: list the units whose graded work assesses this outcome. Every PLO and CLO must appear in at least 2 units (LDS Learning Outcome Assessment Frequency). The final project should carry every PLO and at least 3 CLOs via rubric.
+- KLOs are recommended when the course has quizzes or other knowledge checks; no set number. Each KLO names exactly one parent CLO. (See Learning Outcomes.)
+- Units Assessed: list the units whose graded work assesses this outcome. Every PLO and CLO is assessed by at least 2 graded assignments (LDS Learning Outcome Assessment Frequency). The final project should carry every PLO and at least 3 CLOs via rubric.
 
 ## Assessment Map
 

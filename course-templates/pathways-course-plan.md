@@ -38,7 +38,7 @@ also_used_by: course-template-generator skill; TEMPLATE - S27 workbench spreadsh
 **Pedagogical goals (LOCKED):**
 
 - ✎ The course's skills are practiced and assessed across many graded rubric criteria. Skills recur throughout the course allowing time and opportunity for practice.
-- ✎ The final project applies the course's skills to an authentic problem, grows across four feedback-incorporating stages, and ends in a shareable artifact with a sharing step built in. *(Render appends the 200-level design & scope block.)*
+- ✎ The final project applies the course's skills to an authentic problem, grows across four feedback-incorporating stages, and ends in a portfolio-worthy artifact. Sharing happens inside the class; anything beyond it is the student's choice (No Required Public Sharing). *(Render appends the 200-level design & scope block.)*
 
 **Career goals ¶1 (DRAFT):** The career work rides the course's momentum. Students reconnect with their goals and MyCareer early (Goal Exploration), ground educational ROI while their skill is still building (ROI Foundation), ✎ ROI Journey connects it to pathways, Job Discovery connects pathways to real roles. Every milestone runs dual-track, meeting first-time and returning students where they are.
 
@@ -157,7 +157,7 @@ also_used_by: course-template-generator skill; TEMPLATE - S27 workbench spreadsh
 **Points**
 
 7. Total exactly 1,000; extra credit excluded. — [Total Points](https://app.notion.com/36e0538d038380988fa4d12be8257bea) (Platform)
-8. ✎ Points scale with complexity and effort; back-loaded toward the final project; weekly workload roughly comparable outside FP units; point-heavy units need a scope reason. — [Point Allocation](https://app.notion.com/36e0538d03838015a586fdc06c01a6ab)
+8. ✎ Points scale with complexity and effort; weekly workload roughly comparable outside FP units; point-heavy units need a scope reason. — [Point Allocation](https://app.notion.com/36e0538d03838015a586fdc06c01a6ab)
 9. Point values match across assignment description, gradebook, and course plan. — [Point Allocation](https://app.notion.com/36e0538d03838015a586fdc06c01a6ab)
 
 **Final project**

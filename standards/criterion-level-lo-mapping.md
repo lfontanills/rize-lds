@@ -25,7 +25,7 @@ Criterion-level mapping makes the assessment architecture legible. Students can 
 
 ## What compliance looks like
 
-- **Default.** Each rubric criterion lists the specific outcome(s) it assesses. {auto}
+- **Default.** Each rubric criterion lists the specific outcome(s) it assesses. The quality or mechanics criterion that Rubric Criteria requires may list none. {auto}
 - **Default.** Outcomes appear on the criteria where they are genuinely being measured — not propagated to every criterion as a precaution. A reviewer can read a single criterion and identify which outcome(s) are being assessed there. {review}
 
 ## See also
