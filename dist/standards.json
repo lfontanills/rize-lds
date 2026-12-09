@@ -3281,7 +3281,7 @@
           "method": "auto",
           "tags": [],
           "notes": [
-            "Exception: a recurring video series (walkthroughs, lectures) may lead with a series label, provided the topic follows: *Unit 05 Walkthrough: Equilibrium*."
+            "Exception: walkthrough and lecture videos use the exact titles *Unit XX Walkthrough* and *Unit XX Lecture* (for example, *Unit 05 Walkthrough*), because video import requires that format."
           ]
         }
       ],

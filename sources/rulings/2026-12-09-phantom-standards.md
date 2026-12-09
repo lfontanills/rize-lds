@@ -121,3 +121,7 @@ Source: Samuel Wachtel's "Phantom Standards First Pass" (2026-12-07), which read
 ## Exam setup dates
 
 - Kate (12/9): the two Honorlock setup copies differ because of the extended exam grace period; setup should stay date-agnostic because windows change every semester. Laura: "Yes, as worded". Exam Use, check, Default, review, pillars-exam: "Exam setup guidance and templates don't hard-code exam dates or grace periods; those are set each term."
+
+## Resource Naming (revised)
+
+- Steven (12/9): walkthrough and lecture video names "have to be in that format so I can get videos in" (Unit XX Walkthrough / Unit XX Lecture, no topic). Laura: "i can make that change in standards then." Sub-line replaces the series-label-plus-topic exception: "Exception: walkthrough and lecture videos use the exact titles Unit XX Walkthrough and Unit XX Lecture (for example, Unit 05 Walkthrough), because video import requires that format."

@@ -902,7 +902,7 @@
 
 - Resource names describe what the resource is — *Scaling Recipes for Your Event*, *USDA Food Access Atlas Guide*, *Exemplar: Friendsgiving Final Project Draft*.
 - No *Resource 1*, *Required Reading*, *Reading for Week N*. ⚙
-  - Exception: a recurring video series (walkthroughs, lectures) may lead with a series label, provided the topic follows: *Unit 05 Walkthrough: Equilibrium*.
+  - Exception: walkthrough and lecture videos use the exact titles *Unit XX Walkthrough* and *Unit XX Lecture* (for example, *Unit 05 Walkthrough*), because video import requires that format.
 
 → Cross-references from step descriptions use the descriptive name in **bold** (see References in Course Content).
 

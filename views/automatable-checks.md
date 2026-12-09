@@ -178,7 +178,7 @@
 |---|---|---|---|---|
 | Default | [Exemplars](../standards/exemplars.md) | Annotation is present, calibrated to the sub-type — full annotation for Parallel Exemplars; brief framing and key-feature callouts for Process Walkthroughs. | Pathways, Pillars | script + reviewer |
 | Default | [External over Custom](../standards/external-over-custom.md) | Any resource over 1000 words or ~10 minutes of viewing needs some scaffolding on the resource page. / Exceptions: Content-team-made videos don’t currently have a good container for this, so skip for now. | pathways | script + reviewer |
-| Default | [Resource Naming](../standards/resource-naming.md) | No *Resource 1*, *Required Reading*, *Reading for Week N*. / Exception: a recurring video series (walkthroughs, lectures) may lead with a series label, provided the topic follows: *Unit 05 Walkthrough: Equilibrium*. | Pathways, Pillars | script |
+| Default | [Resource Naming](../standards/resource-naming.md) | No *Resource 1*, *Required Reading*, *Reading for Week N*. / Exception: walkthrough and lecture videos use the exact titles *Unit XX Walkthrough* and *Unit XX Lecture* (for example, *Unit 05 Walkthrough*), because video import requires that format. | Pathways, Pillars | script |
 | Default | [Source Citations](../standards/source-citations.md) | Every custom (Rize-authored) resource ends with a Sources section. | Pathways, Pillars | script |
 | Default | [Source Citations](../standards/source-citations.md) | The Sources section lists materials by descriptive title and links to them. | Pathways, Pillars | script + reviewer |
 | Default | [Source Citations](../standards/source-citations.md) | External resources do not carry a Sources section. | Pathways, Pillars | script |
