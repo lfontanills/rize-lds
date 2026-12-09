@@ -638,8 +638,8 @@
       "checks": [
         {
           "level": "default",
-          "text": "Each rubric criterion lists the specific outcome(s) it assesses. The quality or mechanics criterion that Rubric Criteria requires may list none.",
-          "method": "auto",
+          "text": "A rubric criterion lists only the specific outcome(s) it assesses. Not every criterion needs an outcome: the rule runs one way, so every outcome must land on a criterion somewhere in the course, but a criterion may list none.",
+          "method": "review",
           "tags": [],
           "notes": []
         },

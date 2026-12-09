@@ -108,3 +108,11 @@ Source: Samuel Wachtel's "Phantom Standards First Pass" (2026-12-07), which read
 - Pathways template career goals. Laura: CM names come from the tracker. The four DRAFT ¶1 paragraphs (Intro 100, Fun 200, Advanced Prereq, Advanced Elective) now use the tracker's names (MyCareer Check-In, What Your Degree Returns, Find Courses That Build Your Skills, Build Your Course Plan, Build Next Semester Around Your Target Skills, Internship Exploration, Internship Applications, Interview Practice, Grow Your Network). The FP checklist line drops "points strictly rise" (12/4) for "the draft is worth less than the final submission".
 - Advanced Prereq career goals add Grow Your Network (15 points, any unit), from the tracker's full Master CM List (pasted by Laura).
 - Extra credit and the cap. The baselining sheet's extra-credit surveys (Unit 7, Units 13-14) would trip the automatic flag. Laura: "No: extra credit doesn't count". Cross-reference paragraph now reads: "Onboarding items, wherever Academic Operations places them, career milestones and extra credit items are exempt from the two-activity-per-unit cap."
+
+## Criterion-Level LO Mapping (revised)
+
+- Laura, revising the earlier call: "The LO rule goes in one direction - all LOs need to be mapped to rubric criteria across the course (or pset/exams). But not all rubric criteria need to map to LOs." Check, Default, review (was auto), wording drafted by Claude: "A rubric criterion lists only the specific outcome(s) it assesses. Not every criterion needs an outcome: the rule runs one way, so every outcome must land on a criterion somewhere in the course, but a criterion may list none." The guides that say "not every criterion needs an LO" are correct.
+
+## Onboarding
+
+- AI Onboarding Assignment. Laura: "The AI onboarding assignment is dead, kill it." Remove it wherever documents still place it (Standards and Practices Updates item 5; Academic Operations' onboarding doc).

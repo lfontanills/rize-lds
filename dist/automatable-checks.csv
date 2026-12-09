@@ -100,7 +100,6 @@ resource,source-citations,Source Citations,Default,script,"Pathways, Pillars",Ev
 resource,source-citations,Source Citations,Default,script + reviewer,"Pathways, Pillars",The Sources section lists materials by descriptive title and links to them.
 resource,source-citations,Source Citations,Default,script,"Pathways, Pillars",External resources do not carry a Sources section.
 "resource, assignment, every-page",access-across-devices,Access Across Devices,Default,script,"Pathways, Pillars","Shared Drive folders and files for student materials are set to ""Anyone with the link can view."""
-rubric,criterion-level-lo-mapping,Criterion-Level LO Mapping,Default,script,"Pathways, Pillars",Each rubric criterion lists the specific outcome(s) it assesses. The quality or mechanics criterion that Rubric Criteria requires may list none.
 rubric,outcome-alignment-on-rubric-criteria,Outcome Alignment on Rubric Criteria,Default,script,"Pathways, Pillars",**Project courses:** every PLO and every CLO the activity assesses appears on at least one rubric criterion.
 rubric,outcome-alignment-on-rubric-criteria,Outcome Alignment on Rubric Criteria,Default,script,"Pathways, Pillars",**Exam-primary courses:** every KLO the assessment covers appears on at least one question. Outcomes are not recorded at the activity level.
 rubric,peer-review-grading,Peer Review Grading,Default,script + reviewer,"Pathways, Pillars","Peer review is graded as its own activity — effort-based, low-stakes, with its own rubric or completion criteria."
