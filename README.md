@@ -1,6 +1,6 @@
 # rize-lds
 
-**Rize's Learning Design Standards: the single source of truth.** One repo for Pathways and Pillars. It replaces the Notion Standards Catalog, Workbench's Pillars standards file, Kate's September 2026 changes and the Pathways revision ruleset, all of which are folded in here. Notion will become external, partner-facing documentation.
+**Rize's Learning Design Standards: the single source of truth.** One repo for Pathways and Pillars courses. It replaces the Notion Standards Catalog, Workbench's Pillars standards file, the Pathways revision ruleset, and other documentation in Google Drive, all of which are folded in here. Notion will become external, partner-facing documentation.
 
 ## Where to look
 
@@ -41,7 +41,7 @@ Course plan templates live in `course-templates/` (see its README), separate fro
 
 ## What's in a Rize course
 
-A short map for IDs. Each rule lives in the standard linked here; this section doesn't restate them.
+Each rule lives in the standard linked here; this section doesn't restate them.
 
 ### Every course
 
