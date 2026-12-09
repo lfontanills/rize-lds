@@ -117,3 +117,7 @@ Source: Samuel Wachtel's "Phantom Standards First Pass" (2026-12-07), which read
 
 - AI Onboarding Assignment. Laura: "The AI onboarding assignment is dead, kill it." Remove it wherever documents still place it (Standards and Practices Updates item 5; Academic Operations' onboarding doc).
 - Project template stage points. Kate's guide (Proposal 40-50, Draft 90-120, Submission 150-250, Fair 25-60) and the template (Proposal 80-150, Draft 100-200, Submission 150-250) both exceed the 200-400 total at their upper ends. Laura: "Drop stage ranges". The template keeps only Proposal < Draft < Submission and the 200-400 total; IDs split the points.
+
+## Exam setup dates
+
+- Kate (12/9): the two Honorlock setup copies differ because of the extended exam grace period; setup should stay date-agnostic because windows change every semester. Laura: "Yes, as worded". Exam Use, check, Default, review, pillars-exam: "Exam setup guidance and templates don't hard-code exam dates or grace periods; those are set each term."

@@ -972,6 +972,15 @@
         },
         {
           "level": "default",
+          "text": "Exam setup guidance and templates don't hard-code exam dates or grace periods; those are set each term.",
+          "method": "review",
+          "tags": [
+            "pillars-exam"
+          ],
+          "notes": []
+        },
+        {
+          "level": "default",
           "text": "The midterm uses the final exam's format.",
           "method": "review",
           "tags": [

@@ -655,6 +655,7 @@
 - Exams sit in the **Exams** assignment group; summative feedback — comments never reference a "next attempt." ⚙ + review
 - Midterm and final exams: timed. ⚙ *(pillars only)*
 - The final exam has a 120-minute time limit. ⚙ *(pillars-exam only)*
+- Exam setup guidance and templates don't hard-code exam dates or grace periods; those are set each term. *(pillars-exam only)*
 - The midterm uses the final exam's format. *(pillars-exam only)*
 - Final exam only: HonorLock proctored. ⚙ *(pillars only)*
 - Midterm exam: Unproctored. Treat as a high-stakes practice run, not a security checkpoint. ⚙ *(pillars only)*
