@@ -63,11 +63,11 @@ formerly: '[Pillars Template] Course Plan (PROJECT), https://docs.google.com/spr
 | 7 | 2 | Midterm Checkpoint (default location; 100-150 pts; format per field). May shift within Act 2 with sign-off. |  |  |  |  | Midterm Checkpoint |  |  |  |  |  |  |
 | 8 | 2 | Skill/content assignment<br>100/200-level: Choosing Courses With Intention (20 pts); Units 7-9 window |  |  |  |  |  |  |  |  | Choosing Courses With Intention | 20 |  |
 | 9 | 2 | Final Project Proposal lands in Unit 9 or 10 |  |  |  |  |  |  |  |  |  |  |  |
-| 10 | 2 | Final Project Proposal lands in Unit 9 or 10 |  |  |  |  | Final Project Proposal | Suggested: 80-150 |  |  |  |  |  |
+| 10 | 2 | Final Project Proposal lands in Unit 9 or 10 |  |  |  |  | Final Project Proposal |  |  |  |  |  |  |
 | 11 | 2 | Last new-content unit before the draft<br>Good slot for a scaffolding milestone (annotated bibliography, thesis workshop, source analysis) as a secondary. |  |  |  |  |  |  |  |  |  |  |  |
-| 12 | 3 | Final Project Draft. Requires incorporation of proposal feedback. May move to Unit 11 if needed. |  | None new |  |  | Final Project Draft | Suggested: 100-200 |  |  |  |  |  |
+| 12 | 3 | Final Project Draft. Requires incorporation of proposal feedback. May move to Unit 11 if needed. |  | None new |  |  | Final Project Draft |  |  |  |  |  |  |
 | 13 | 3 | Feedback / Revision. Could be a cumulative review or quiz, structured peer review of drafts, or a final content unit. |  |  |  |  |  |  |  |  |  |  |  |
-| 14 | 3 | Final Project Submission (150-250 pts). Requires incorporation of draft feedback. Optional Async Fair as secondary. |  | None new |  |  | Final Project Submission | Suggested: 150-250 |  |  |  |  |  |
+| 14 | 3 | Final Project Submission. Requires incorporation of draft feedback. Optional Async Fair as secondary. |  | None new |  |  | Final Project Submission |  |  |  |  |  |  |
 
 ## Point summary targets
 
@@ -80,7 +80,6 @@ formerly: '[Pillars Template] Course Plan (PROJECT), https://docs.google.com/spr
 | Midterm Checkpoint pts | 100-150 |
 | Final Project Proposal pts | less than Draft |
 | Final Project Draft pts | less than Final |
-| Final Project Submission pts | 150-250 |
 | Async Fair pts (if included) | low-stakes |
 | Final project total (proposal + draft + final + fair) | 200-400 |
 | Units with a secondary activity | 5 or fewer |

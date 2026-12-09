@@ -116,3 +116,4 @@ Source: Samuel Wachtel's "Phantom Standards First Pass" (2026-12-07), which read
 ## Onboarding
 
 - AI Onboarding Assignment. Laura: "The AI onboarding assignment is dead, kill it." Remove it wherever documents still place it (Standards and Practices Updates item 5; Academic Operations' onboarding doc).
+- Project template stage points. Kate's guide (Proposal 40-50, Draft 90-120, Submission 150-250, Fair 25-60) and the template (Proposal 80-150, Draft 100-200, Submission 150-250) both exceed the 200-400 total at their upper ends. Laura: "Drop stage ranges". The template keeps only Proposal < Draft < Submission and the 200-400 total; IDs split the points.
