@@ -638,6 +638,7 @@
 - Turn In states explicitly whether responses are required, optional, or not expected.
 - If responses are required, the rationale is a peer-review use case (or documented exception).
 - Response prompts are specific to the discussion's purpose, not generic ("respond to two peers" alone is not a prompt).
+  - The response prompt lives in Steps. Turn In states only whether responses are required, optional, or not expected, and how many.
 
 
 # Quiz

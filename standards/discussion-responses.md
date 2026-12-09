@@ -27,6 +27,7 @@ Required peer responses produce superficial engagement — students post the min
 - **Default.** Turn In states explicitly whether responses are required, optional, or not expected. {review}
 - **Default.** If responses are required, the rationale is a peer-review use case (or documented exception). {review}
 - **Default.** Response prompts are specific to the discussion's purpose, not generic ("respond to two peers" alone is not a prompt). {review}
+  - The response prompt lives in Steps. Turn In states only whether responses are required, optional, or not expected, and how many.
 
 ## See also
 

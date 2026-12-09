@@ -125,3 +125,7 @@ Source: Samuel Wachtel's "Phantom Standards First Pass" (2026-12-07), which read
 ## Resource Naming (revised)
 
 - Steven (12/9): walkthrough and lecture video names "have to be in that format so I can get videos in" (Unit XX Walkthrough / Unit XX Lecture, no topic). Laura: "i can make that change in standards then." Sub-line replaces the series-label-plus-topic exception: "Exception: walkthrough and lecture videos use the exact titles Unit XX Walkthrough and Unit XX Lecture (for example, Unit 05 Walkthrough), because video import requires that format."
+
+## Discussion Responses (where the prompt lives)
+
+- Laura, after trimming the Turn In template: "the Turn In should not ask for a specific response prompt. That belongs in Steps! We can update the standard accordingly." Sub-line under the specific-prompt check: "The response prompt lives in Steps. Turn In states only whether responses are required, optional, or not expected, and how many." The baselining sheet and Standards and Practices Turn In template now reads: required "Submit an initial post of [X-Y] words by the end of Unit #. Then respond to [#] classmates by the end of Unit #."; optional "... Responding to classmates is optional."; not expected "Submit an initial post of [X-Y] words by the end of Unit #."

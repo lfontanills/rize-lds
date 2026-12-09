@@ -801,7 +801,9 @@
           "text": "Response prompts are specific to the discussion's purpose, not generic (\"respond to two peers\" alone is not a prompt).",
           "method": "review",
           "tags": [],
-          "notes": []
+          "notes": [
+            "The response prompt lives in Steps. Turn In states only whether responses are required, optional, or not expected, and how many."
+          ]
         }
       ],
       "context": [],
