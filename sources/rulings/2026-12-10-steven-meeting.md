@@ -24,3 +24,12 @@ Sources: Claude's check of the Pillars course templates against the standards (1
 - Course Classification, Rule 1: "What do the majority of universities running this course use as the primary summative assessment? If the answer is clear, that is the classification, unless the ID and SME agree a project works (see the next check)."
 - Practice Exam: "Two courses place it in Unit 3 to get early data on students' setup. An earlier placement like this is an allowed deviation."
 - Exam Use, reconciled with the project lean. Laura: "let's adjust it. I think we can reconcile it." Summary: "In Pillars, exams are used more liberally, following the assessment norms of the course's field, with a lean towards a project as the final assessment when the ID and SME agree one works (see Course Classification)." Why: "The final assessment is the exception: a course leans towards a project when the ID and SME agree one works, even in a field where an exam is the norm."
+
+## Course plan sheets (later on 12/10)
+
+- Exam sheet design. Laura: "Agree, exam sheet should follow the [project] sheet design." The exam template now has the project template's shape: Course Narrative (with Final Exam and Midterm Exam fields), LO Map with Units Assessed, the same Assessment Map column order (plus Skill), and a Point Summary in place of the PASS/FAIL checks.
+- "Units with a secondary activity: 5 or fewer." Laura: "follow the standard." Replaced in both templates by "Activities per unit: 2 or fewer" (Unit Activity Cap).
+- Primary resource fallback. Laura: "keep and add to repo." Both templates: "If no textbook exists, three or four main reading materials the course is built on (e.g. frameworks)."
+- Progress quiz prompts. Laura: "yes, though IDs have remit to change/adjust/cut." Exam template Units 3, 6, 9 and 12: "Progress quiz suggested (at least every third unit; ID may adjust)."
+- Per-stage suggested points (project template). Laura, updating the PROJECT sheet: "I kept the suggested points for the final project stages because why not." Restored as suggestions: Proposal 80-150, Draft 100-200, Submission 150-250 (reverses the 12/9 removal). The 200-400 total and Proposal < Draft < Submission still govern.
+- Template notes. Laura: "I'm not adding the notes because those already live in standards/workbench documentation, and are redundant at this point." The sheets carry no changelog or tracker notes; the repo keeps its own.
