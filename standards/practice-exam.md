@@ -18,7 +18,7 @@ notion_last_edited: '2026-09-09T19:53:00.554Z'
 
 # Standard
 
-> Every Pillars course with a final exam must include a practice exam in Unit 11. The practice exam is either ‘Show Your Work’ or not, mirroring the final exam’s format, runs in simulated proctoring so students rehearse the Honorlock flow without being proctored, and is worth 10 points. 
+> Every Pillars course with a final exam must include a practice exam, in Unit 11 by default. The practice exam is either ‘Show Your Work’ or not, mirroring the final exam’s format, runs in simulated proctoring so students rehearse the Honorlock flow without being proctored, and is worth 10 points. 
 
 ## Why
 
@@ -27,6 +27,7 @@ The final exam is the highest-weighted deliverable in the course and the first t
 ## What compliance looks like
 
 - **Default.** The course contains the universal Practice Exam `exam` document in Unit 11 {auto; pillars-exam}
+  - Two courses place it in Unit 3 to get early data on students' setup. An earlier placement like this is an allowed deviation.
 - **Default.** The practice exam is graded and worth 10 points {auto; pillars-exam}
 - **Default.** Format parity with the final: if the final has Show Your Work sections, the practice exam has a Show Your Work question; if the final is standard, the practice exam is standard. {auto; pillars-exam}
 - **Default.** Proctoring is set to simulated (not proctored). The Honorlock configuration otherwise matches the final's. {auto; pillars-exam}

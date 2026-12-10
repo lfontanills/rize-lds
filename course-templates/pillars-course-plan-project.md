@@ -45,7 +45,7 @@ formerly: '[Pillars Template] Course Plan (PROJECT), https://docs.google.com/spr
 
 **Notes**
 
-- Rows 2-7 are example rows showing the expected format. Replace them.
+- The rows above are example rows showing the expected format. Replace them.
 - PLO and CLO text is copied verbatim from the syllabus; flag any deviation rather than correcting silently.
 - KLOs are recommended when the course has quizzes or other knowledge checks; no set number. Each KLO names exactly one parent CLO. (See Learning Outcomes.)
 - Units Assessed: list the units whose graded work assesses this outcome. Every PLO and CLO is assessed by at least 2 graded assignments (LDS Learning Outcome Assessment Frequency). The final project should carry every PLO and at least 3 CLOs via rubric.
@@ -54,7 +54,7 @@ formerly: '[Pillars Template] Course Plan (PROJECT), https://docs.google.com/spr
 
 | Unit | Act | Rize Requirements | Topic | Textbook Ch. / Primary Resource | CLOs Covered | KLOs Covered | Primary Assessment | Primary Pts | Secondary Assessment | Secondary Pts | Career Milestone | CM Pts | Unit Description |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | 1 | Onboarding Tasks (50 pts). Exempt from CLO coverage and the two-activity cap. |  | Syllabus; course welcome |  |  | Onboarding | 40 |  |  |  |  |  |
+| 1 | 1 | Onboarding Tasks (50 pts total: 40 here, 10 in Unit 2). Exempt from CLO coverage and the two-activity cap. |  | Syllabus; course welcome |  |  | Onboarding | 40 |  |  |  |  |  |
 | 2 | 1 | First teaching unit. Lighter workload by design. Assignment introduces the core skill on a provided text, dataset, or case. |  |  |  |  | Onboarding | 10 |  |  |  |  |  |
 | 3 | 1 | Skill/content assignment deepens the core skill.<br>100/200-level: MyCareer Check-In (10 pts) |  |  |  |  |  |  |  |  | MyCareer Check-In | 10 |  |
 | 4 | 2 | Skill/content assignment |  |  |  |  |  |  |  |  |  |  |  |
@@ -65,7 +65,7 @@ formerly: '[Pillars Template] Course Plan (PROJECT), https://docs.google.com/spr
 | 9 | 2 | Final Project Proposal lands in Unit 9 or 10 |  |  |  |  |  |  |  |  |  |  |  |
 | 10 | 2 | Final Project Proposal lands in Unit 9 or 10 |  |  |  |  | Final Project Proposal |  |  |  |  |  |  |
 | 11 | 2 | Last new-content unit before the draft<br>Good slot for a scaffolding milestone (annotated bibliography, thesis workshop, source analysis) as a secondary. |  |  |  |  |  |  |  |  |  |  |  |
-| 12 | 3 | Final Project Draft. Requires incorporation of proposal feedback. May move to Unit 11 if needed. |  | None new |  |  | Final Project Draft |  |  |  |  |  |  |
+| 12 | 3 | Final Project Draft. Requires incorporation of proposal feedback. May move to Unit 11 only if the Proposal is in Unit 9. |  | None new |  |  | Final Project Draft |  |  |  |  |  |  |
 | 13 | 3 | Feedback / Revision. Could be a cumulative review or quiz, structured peer review of drafts, or a final content unit. |  |  |  |  |  |  |  |  |  |  |  |
 | 14 | 3 | Final Project Submission. Requires incorporation of draft feedback. Optional Async Fair as secondary. |  | None new |  |  | Final Project Submission |  |  |  |  |  |  |
 

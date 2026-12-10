@@ -17,11 +17,11 @@ source: Workbench Pillars layer, LD-PIL-19 (sources/workbench/standards.md); not
 
 ## Why
 
-Problem sets need to be downloadable documents so students can work offline, print, or annotate on iPad. Answer keys with specific point breakdowns are required because rubrics are not appropriate for this assignment type — correct answers are verifiable and partial credit is determined by work shown, not by holistic judgment.
+Problem sets need to be downloadable documents so students can work offline, print, or annotate on iPad. Every problem set needs a grading guide with specific point breakdowns: correct answers are verifiable and partial credit is determined by work shown, not by holistic judgment. For now that guide can be an answer key document or a rubric. Rubrics will likely be instructor-facing only; students see how many points they got and what they lost points for.
 
 ## What compliance looks like
 
-- **Default.** Answer keys with specific point breakdowns are required. {review; pillars}
+- **Default.** Each problem set has either an answer key document with specific point breakdowns or a rubric. {review; pillars}
 - **Default.** Steps do not restate or preview the problems. {review; pillars}
 - **Default.** In quantitative courses, one error costs one deduction: later work that correctly carries an earlier error forward loses no further points. {review; pillars}
 - **Default.** In quantitative courses, an answer that carries the problem's own rounding forward, or starts from a displayed rounded value, earns full credit. {review; pillars}
@@ -39,4 +39,4 @@ Problem sets need to be downloadable documents so students can work offline, pri
 
 # Open Item(s)
 
-None
+- Answer key vs rubric is not stable. It will change as the software product team polishes the answer key functionality (12/10).

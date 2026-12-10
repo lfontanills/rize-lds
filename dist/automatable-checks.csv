@@ -43,8 +43,8 @@ course-plan,point-allocation,Point Allocation,Default,script,"Pathways, Pillars"
 "course-plan, rubric",learning-outcome-assessment-frequency,Learning Outcome Assessment Frequency,Required,script,"Pathways, Pillars","Every PLO appears in the rubric of at least two graded assignments or project components. “Project components” includes individually-graded project stages (a graded draft counts as one touchpoint, a graded final submission as another)."
 "course-plan, rubric",learning-outcome-assessment-frequency,Learning Outcome Assessment Frequency,Required,script,"Pathways, Pillars",Every CLO appears in the rubric of at least two graded assignments or project components.
 "course-plan, unit",act-structure,Act Structure,Default,script,pillars,Midterm checkpoint in Act 2 (default Unit 7).
-"course-plan, unit",act-structure,Act Structure,Default,script,pillars-exam,Cumulative Review (Unit 13) + Final Exam (Unit 14) — Exam-Primary.
-"course-plan, unit",act-structure,Act Structure,Default,script,pillars-project,"Final Project Proposal (Unit 9 or 10) + Draft (default Unit 12; may move to Unit 11) + Submission (Unit 14); Async Fair optional, as a secondary in Unit 14 — Project-Primary."
+"course-plan, unit",act-structure,Act Structure,Default,script,pillars-exam,Final Exam (Unit 14) — Exam-Primary.
+"course-plan, unit",act-structure,Act Structure,Default,script,pillars-project,"Final Project Proposal (Unit 9 or 10) + Draft (default Unit 12; Unit 11 only if the Proposal is in Unit 9) + Submission (Unit 14); Async Fair optional, as a secondary in Unit 14 — Project-Primary."
 discussion,discussion-guidelines,Discussion Guidelines,Default,script,"Pathways, Pillars",Discussions list any resources students should review before posting
 every-page,heading-hierarchy,Heading Hierarchy,Required,script,"Pathways, Pillars, MBA","Within a page, headings follow H2 → H3 → H4 in nested order. H1 is the page title (implicit, set by the platform). No heading level is skipped."
 every-page,hyperlink-text,Hyperlink Text,Required,script + reviewer,"Pathways, Pillars, MBA","Every hyperlink's visible text describes what the link is or where it goes — never ""click here,"" ""read more,"" ""this link,"" or a bare URL."
@@ -67,7 +67,7 @@ every-page,rich-text-spacing,Rich-Text Spacing,Default,script,"Pathways, Pillars
 every-page,rich-text-spacing,Rich-Text Spacing,Default,script,"Pathways, Pillars","Where breathing room is needed between sections, use a heading or a horizontal rule — not empty content blocks. No whitespace-only text blocks."
 every-page,unit-naming,Unit Naming,Default,script,"Pathways, Pillars","Course copy refers to *Units* — ""in Unit 7,"" ""you'll return to this in Unit 9."" No ""next week,"" ""Week 7,"" ""last week's reading."""
 "every-page, resource",working-links,Working Links and Current Resources,Default,script,"Pathways, Pillars",Every link in the course resolves to the intended page or file.
-exam,practice-exam,Practice Exam,Default,script,pillars-exam,The course contains the universal Practice Exam `exam` document in Unit 11
+exam,practice-exam,Practice Exam,Default,script,pillars-exam,The course contains the universal Practice Exam `exam` document in Unit 11 / Two courses place it in Unit 3 to get early data on students' setup. An earlier placement like this is an allowed deviation.
 exam,practice-exam,Practice Exam,Default,script,pillars-exam,The practice exam is graded and worth 10 points
 exam,practice-exam,Practice Exam,Default,script,pillars-exam,"Format parity with the final: if the final has Show Your Work sections, the practice exam has a Show Your Work question; if the final is standard, the practice exam is standard."
 exam,practice-exam,Practice Exam,Default,script,pillars-exam,Proctoring is set to simulated (not proctored). The Honorlock configuration otherwise matches the final's.
@@ -91,7 +91,7 @@ quiz,quiz-structure,Quiz Structure,Default,script + reviewer,"Pathways, Pillars"
 "quiz, exam",exam-use,Exam Use,Default,script,pillars,Midterm and final exams: timed.
 "quiz, exam",exam-use,Exam Use,Default,script,pillars-exam,The final exam has a 120-minute time limit.
 "quiz, exam",exam-use,Exam Use,Default,script,pillars,Final exam only: HonorLock proctored.
-"quiz, exam",exam-use,Exam Use,Default,script,pillars,"Midterm exam: Unproctored. Treat as a high-stakes practice run, not a security checkpoint."
+"quiz, exam",exam-use,Exam Use,Default,script,pillars,"Midterm exam(s): no HonorLock; unproctored by default. Treat as a high-stakes practice run, not a security checkpoint."
 "quiz, exam",exam-use,Exam Use,Default,script + reviewer,pillars,Midterm and final exams: point value must be significantly higher than any individual quiz in the course.
 resource,exemplars,Exemplars,Default,script + reviewer,"Pathways, Pillars","Annotation is present, calibrated to the sub-type — full annotation for Parallel Exemplars; brief framing and key-feature callouts for Process Walkthroughs."
 resource,external-over-custom,External over Custom,Default,script + reviewer,pathways,"Any resource over 1000 words or ~10 minutes of viewing needs some scaffolding on the resource page. / Exceptions: Content-team-made videos don’t currently have a good container for this, so skip for now."

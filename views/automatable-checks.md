@@ -86,8 +86,8 @@
 | Level | Standard | Check | Scope | Method |
 |---|---|---|---|---|
 | Default | [Act Structure](../standards/act-structure.md) | Midterm checkpoint in Act 2 (default Unit 7). | pillars | script |
-| Default | [Act Structure](../standards/act-structure.md) | Cumulative Review (Unit 13) + Final Exam (Unit 14) — Exam-Primary. | pillars-exam | script |
-| Default | [Act Structure](../standards/act-structure.md) | Final Project Proposal (Unit 9 or 10) + Draft (default Unit 12; may move to Unit 11) + Submission (Unit 14); Async Fair optional, as a secondary in Unit 14 — Project-Primary. | pillars-project | script |
+| Default | [Act Structure](../standards/act-structure.md) | Final Exam (Unit 14) — Exam-Primary. | pillars-exam | script |
+| Default | [Act Structure](../standards/act-structure.md) | Final Project Proposal (Unit 9 or 10) + Draft (default Unit 12; Unit 11 only if the Proposal is in Unit 9) + Submission (Unit 14); Async Fair optional, as a secondary in Unit 14 — Project-Primary. | pillars-project | script |
 
 ## discussion (1)
 
@@ -130,7 +130,7 @@
 
 | Level | Standard | Check | Scope | Method |
 |---|---|---|---|---|
-| Default | [Practice Exam](../standards/practice-exam.md) | The course contains the universal Practice Exam `exam` document in Unit 11 | pillars-exam | script |
+| Default | [Practice Exam](../standards/practice-exam.md) | The course contains the universal Practice Exam `exam` document in Unit 11 / Two courses place it in Unit 3 to get early data on students' setup. An earlier placement like this is an allowed deviation. | pillars-exam | script |
 | Default | [Practice Exam](../standards/practice-exam.md) | The practice exam is graded and worth 10 points | pillars-exam | script |
 | Default | [Practice Exam](../standards/practice-exam.md) | Format parity with the final: if the final has Show Your Work sections, the practice exam has a Show Your Work question; if the final is standard, the practice exam is standard. | pillars-exam | script |
 | Default | [Practice Exam](../standards/practice-exam.md) | Proctoring is set to simulated (not proctored). The Honorlock configuration otherwise matches the final's. | pillars-exam | script |
@@ -169,7 +169,7 @@
 | Default | [Exam Use](../standards/exam-use.md) | Midterm and final exams: timed. | pillars | script |
 | Default | [Exam Use](../standards/exam-use.md) | The final exam has a 120-minute time limit. | pillars-exam | script |
 | Default | [Exam Use](../standards/exam-use.md) | Final exam only: HonorLock proctored. | pillars | script |
-| Default | [Exam Use](../standards/exam-use.md) | Midterm exam: Unproctored. Treat as a high-stakes practice run, not a security checkpoint. | pillars | script |
+| Default | [Exam Use](../standards/exam-use.md) | Midterm exam(s): no HonorLock; unproctored by default. Treat as a high-stakes practice run, not a security checkpoint. | pillars | script |
 | Default | [Exam Use](../standards/exam-use.md) | Midterm and final exams: point value must be significantly higher than any individual quiz in the course. | pillars | script + reviewer |
 
 ## resource (6)

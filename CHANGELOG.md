@@ -2,6 +2,11 @@
 
 Changes to the standards in this repo, newest first. History from before the port lives in Notion: [Appendix C: Changelog & Version History](https://app.notion.com/p/3720538d0383813f8e7ee5454bf4feab).
 
+## 2026-12-10
+
+- **Templates.** Exam template: career milestones filled into the Career Milestone and CM Pts columns, and the Unit 11 Practice Exam shown as a 10-point secondary, matching the project template. Project template: Unit 1 says onboarding is 40 points there and 10 in Unit 2; LO Map note no longer refers to sheet row numbers. Career milestones link: the template CM rows match the tracker (checked 12/10).
+- **Pillars rulings from the templates check and Laura's meeting with Steven.** Rulings: `sources/rulings/2026-12-10-steven-meeting.md`. The April 2026 Pillars build guide is retired. Act Structure: the project Draft moves to Unit 11 only if the Proposal is in Unit 9; the Unit 13 review final is Recommended, not required. Exam Use: no HonorLock on midterms by default. Practice Exam: Unit 11 by default (two courses run it in Unit 3). Problem Set Structure: an answer key document or a rubric (interim; open item). Course Classification: lean towards project-based final assessments when the ID and SME agree a project works. Exam Use's summary and Why now point to that lean. Exam template drops "Max 5 units w/ secondary".
+
 ## 2026-12-09
 
 - **Rules living outside the standards.** Samuel Wachtel's first pass read about 20 documents IDs and Workbench use against this repo; Laura ruled on what it found. Rulings: `sources/rulings/2026-12-09-phantom-standards.md`.

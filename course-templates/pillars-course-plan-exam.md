@@ -27,17 +27,17 @@ The sheet's example rows are left over from Project Management I (PROJM) and are
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 1 | 1 | Onboarding Tasks (50 pts) |  |  |  | Onboarding | 50 |  |  |  |  |  |  |
 | 2 | 1 |  |  |  |  |  |  |  |  |  |  |  |  |
-| 3 | 1 | 100/200: MyCareer Check-In (10 pts) |  |  |  |  |  |  |  |  |  |  |  |
+| 3 | 1 | 100/200: MyCareer Check-In (10 pts) |  |  |  |  |  |  |  | MyCareer Check-In | 10 |  |  |
 | 4 | 2 |  |  |  |  |  |  |  |  |  |  |  |  |
 | 5 | 2 |  |  |  |  |  |  |  |  |  |  |  |  |
 | 6 | 2 |  |  |  |  |  |  |  |  |  |  |  |  |
-| 7 | 2 | Midterm Exam (default location) |  |  |  | Midterm Exam |  |  |  |  |  |  |  |
-| 8 | 2 | 100/200: Choosing Courses With Intention (20 pts); Units 7-9 window |  |  |  |  |  |  |  |  |  |  |  |
+| 7 | 2 | Midterm Exam (default location; no HonorLock) |  |  |  | Midterm Exam |  |  |  |  |  |  |  |
+| 8 | 2 | 100/200: Choosing Courses With Intention (20 pts); Units 7-9 window |  |  |  |  |  |  |  | Choosing Courses With Intention | 20 |  |  |
 | 9 | 2 |  |  |  |  |  |  |  |  |  |  |  |  |
 | 10 | 2 |  |  |  |  |  |  |  |  |  |  |  |  |
-| 11 | 2 | Practice Exam (see the Practice Exam standard) |  |  |  |  |  |  |  |  |  |  |  |
+| 11 | 2 | Practice Exam (default location; see the Practice Exam standard) |  |  |  |  |  | Practice Exam | 10 |  |  |  |  |
 | 12 | 2 |  |  |  |  |  |  |  |  |  |  |  |  |
-| 13 | 3 | Cumulative Review / Practice |  |  |  |  |  |  |  |  |  |  |  |
+| 13 | 3 | Review final (recommended; other approaches are fine) |  |  |  |  |  |  |  |  |  |  |  |
 | 14 | 3 | Final Exam (HonorLock proctored) |  |  |  | Final Exam |  |  |  |  |  |  |  |
 
 ## Validation checks
@@ -50,7 +50,6 @@ Template defaults, not standards.
 | Final Exam 350-450 pts |
 | Midterm 100-200 pts |
 | Act 1 <= 250 pts |
-| Max 5 units w/ secondary |
 | Midterm unit exam-only |
 | Final unit exam-only |
 | >=9 exam-practice primaries |

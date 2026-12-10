@@ -19,8 +19,12 @@
 - All Pillars courses use a three-act structure governing unit sequencing and assessment pacing. *(pillars only)*
 - Midterm checkpoint in Act 2 (default Unit 7). ⚙ *(pillars only)*
 - Act map: U1–2 / U3–6 / U7–9 / U10–14, anchored to the registration calendar (Exception: Capstone courses use 3-act structure as they are not anchored to the registration calendar). *(pathways only)*
-- Cumulative Review (Unit 13) + Final Exam (Unit 14) — Exam-Primary. ⚙ *(pillars-exam only)*
-- Final Project Proposal (Unit 9 or 10) + Draft (default Unit 12; may move to Unit 11) + Submission (Unit 14); Async Fair optional, as a secondary in Unit 14 — Project-Primary. ⚙ *(pillars-project only)*
+- Final Exam (Unit 14) — Exam-Primary. ⚙ *(pillars-exam only)*
+- Final Project Proposal (Unit 9 or 10) + Draft (default Unit 12; Unit 11 only if the Proposal is in Unit 9) + Submission (Unit 14); Async Fair optional, as a secondary in Unit 14 — Project-Primary. ⚙ *(pillars-project only)*
+
+**Recommended**: good practice, not checked.
+
+- Exam-Primary: a review final in Unit 13, before the Unit 14 final exam. Other approaches are fine. *(pillars-exam only)*
 
 
 ## Activity Mix
@@ -72,10 +76,11 @@
 **Default**: do this unless you have a good reason; deviations go through Learning & AI.
 
 - All Pillars courses are classified as either Exam-Primary or Project-Primary before course plan work begins. *(pillars only)*
-  - Rule 1. What do the majority of universities running this course use as the primary summative assessment? If the answer is clear, that is the classification.
+  - Rule 1. What do the majority of universities running this course use as the primary summative assessment? If the answer is clear, that is the classification, unless the ID and SME agree a project works (see the next check).
   - Rule 2 (tiebreaker). Would a student walk away with something to put in a portfolio, or proof that they passed? Portfolio piece → Project-Primary. Proof of passing → Exam-Primary.
   - A paper counts as a project.
   - When rules conflict: For Pillars, where seamless integration with partner institutions is the top priority, default to Rule 1 and adjust learning outcomes to match.
+- Lean towards project-based final assessments. If the ID and SME agree a project works, make the course Project-Primary, even when an exam is the most common final assessment in the field (e.g., History). *(pillars only)*
 
 **Recommended**: good practice, not checked.
 
@@ -648,7 +653,7 @@
 
 *Owner: Learning & AI · Status: Interim ⚑ · Applies to: Pathways, Pillars · Governs: Quiz, Exam*
 
-> Exams (the `exam` doc type — sectioned, single-attempt, timed) are summative instruments. **In Pathways, exams appear only in direct certification-preparation programs (ASM, CFP)** — every other Pathways assessment need is a quiz or an assignment. **In Pillars, exams are used more liberally, following the assessment norms of the course's field.** Quizzes are formative everywhere: two attempts or unlimited, never one.
+> Exams (the `exam` doc type — sectioned, single-attempt, timed) are summative instruments. **In Pathways, exams appear only in direct certification-preparation programs (ASM, CFP)** — every other Pathways assessment need is a quiz or an assignment. **In Pillars, exams are used more liberally, following the assessment norms of the course's field, with a lean towards a project as the final assessment when the ID and SME agree one works (see Course Classification).** Quizzes are formative everywhere: two attempts or unlimited, never one.
 
 **Default**: do this unless you have a good reason; deviations go through Learning & AI.
 
@@ -659,7 +664,7 @@
 - Exam setup guidance and templates don't hard-code exam dates or grace periods; those are set each term. *(pillars-exam only)*
 - The midterm uses the final exam's format. *(pillars-exam only)*
 - Final exam only: HonorLock proctored. ⚙ *(pillars only)*
-- Midterm exam: Unproctored. Treat as a high-stakes practice run, not a security checkpoint. ⚙ *(pillars only)*
+- Midterm exam(s): no HonorLock; unproctored by default. Treat as a high-stakes practice run, not a security checkpoint. ⚙ *(pillars only)*
 - Midterm and final exams: open or closed note — must be documented in the course plan before unit build begins. *(pillars only)*
 - Midterm and final exams: cumulative or cover a defined, substantial content window — not a single-unit knowledge check. *(pillars only)*
 - Midterm and final exams: point value must be significantly higher than any individual quiz in the course. ⚙ + review *(pillars only)*
@@ -731,11 +736,12 @@
 
 *Owner: Learning & AI and Academic Operations · Status: Interim ⚑ · Applies to: Pillars · Governs: Exam*
 
-> Every Pillars course with a final exam must include a practice exam in Unit 11. The practice exam is either ‘Show Your Work’ or not, mirroring the final exam’s format, runs in simulated proctoring so students rehearse the Honorlock flow without being proctored, and is worth 10 points.
+> Every Pillars course with a final exam must include a practice exam, in Unit 11 by default. The practice exam is either ‘Show Your Work’ or not, mirroring the final exam’s format, runs in simulated proctoring so students rehearse the Honorlock flow without being proctored, and is worth 10 points.
 
 **Default**: do this unless you have a good reason; deviations go through Learning & AI.
 
 - The course contains the universal Practice Exam `exam` document in Unit 11 ⚙ *(pillars-exam only)*
+  - Two courses place it in Unit 3 to get early data on students' setup. An earlier placement like this is an allowed deviation.
 - The practice exam is graded and worth 10 points ⚙ *(pillars-exam only)*
 - Format parity with the final: if the final has Show Your Work sections, the practice exam has a Show Your Work question; if the final is standard, the practice exam is standard. ⚙ *(pillars-exam only)*
 - Proctoring is set to simulated (not proctored). The Honorlock configuration otherwise matches the final's. ⚙ *(pillars-exam only)*
@@ -787,7 +793,7 @@
 
 **Default**: do this unless you have a good reason; deviations go through Learning & AI.
 
-- Answer keys with specific point breakdowns are required. *(pillars only)*
+- Each problem set has either an answer key document with specific point breakdowns or a rubric. *(pillars only)*
 - Steps do not restate or preview the problems. *(pillars only)*
 - In quantitative courses, one error costs one deduction: later work that correctly carries an earlier error forward loses no further points. *(pillars only)*
 - In quantitative courses, an answer that carries the problem's own rounding forward, or starts from a displayed rounded value, earns full credit. *(pillars only)*

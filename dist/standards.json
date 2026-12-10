@@ -87,7 +87,7 @@
         },
         {
           "level": "default",
-          "text": "Cumulative Review (Unit 13) + Final Exam (Unit 14) — Exam-Primary.",
+          "text": "Final Exam (Unit 14) — Exam-Primary.",
           "method": "auto",
           "tags": [
             "pillars-exam"
@@ -96,7 +96,7 @@
         },
         {
           "level": "default",
-          "text": "Final Project Proposal (Unit 9 or 10) + Draft (default Unit 12; may move to Unit 11) + Submission (Unit 14); Async Fair optional, as a secondary in Unit 14 — Project-Primary.",
+          "text": "Final Project Proposal (Unit 9 or 10) + Draft (default Unit 12; Unit 11 only if the Proposal is in Unit 9) + Submission (Unit 14); Async Fair optional, as a secondary in Unit 14 — Project-Primary.",
           "method": "auto",
           "tags": [
             "pillars-project"
@@ -105,7 +105,16 @@
         }
       ],
       "context": [],
-      "recommended": [],
+      "recommended": [
+        {
+          "text": "Exam-Primary: a review final in Unit 13, before the Unit 14 final exam. Other approaches are fine.",
+          "method": null,
+          "tags": [
+            "pillars-exam"
+          ],
+          "group": null
+        }
+      ],
       "why": "The act structure provides consistent scaffolding across Rize's Pillars catalog while preserving disciplinary flexibility.",
       "open_items": "- None. Pillars act boundaries (exact unit ranges) are set by the [course templates](../course-templates/README.md): project-primary U1–3 / U4–11 / U12–14; exam-primary U1–3 / U4–12 / U13–14. Closed 12/4."
     },
@@ -560,11 +569,20 @@
             "pillars"
           ],
           "notes": [
-            "Rule 1. What do the majority of universities running this course use as the primary summative assessment? If the answer is clear, that is the classification.",
+            "Rule 1. What do the majority of universities running this course use as the primary summative assessment? If the answer is clear, that is the classification, unless the ID and SME agree a project works (see the next check).",
             "Rule 2 (tiebreaker). Would a student walk away with something to put in a portfolio, or proof that they passed? Portfolio piece → Project-Primary. Proof of passing → Exam-Primary.",
             "A paper counts as a project.",
             "When rules conflict: For Pillars, where seamless integration with partner institutions is the top priority, default to Rule 1 and adjust learning outcomes to match."
           ]
+        },
+        {
+          "level": "default",
+          "text": "Lean towards project-based final assessments. If the ID and SME agree a project works, make the course Project-Primary, even when an exam is the most common final assessment in the field (e.g., History).",
+          "method": "review",
+          "tags": [
+            "pillars"
+          ],
+          "notes": []
         }
       ],
       "context": [],
@@ -936,7 +954,7 @@
       ],
       "notion_url": "https://app.notion.com/p/3980538d0383813bb06cd3d7c1c8602e",
       "notion_last_edited": "2026-07-09T21:34:04.787Z",
-      "summary": "Exams (the `exam` doc type — sectioned, single-attempt, timed) are summative instruments. **In Pathways, exams appear only in direct certification-preparation programs (ASM, CFP)** — every other Pathways assessment need is a quiz or an assignment. **In Pillars, exams are used more liberally, following the assessment norms of the course's field.** Quizzes are formative everywhere: two attempts or unlimited, never one.",
+      "summary": "Exams (the `exam` doc type — sectioned, single-attempt, timed) are summative instruments. **In Pathways, exams appear only in direct certification-preparation programs (ASM, CFP)** — every other Pathways assessment need is a quiz or an assignment. **In Pillars, exams are used more liberally, following the assessment norms of the course's field, with a lean towards a project as the final assessment when the ID and SME agree one works (see Course Classification).** Quizzes are formative everywhere: two attempts or unlimited, never one.",
       "checks": [
         {
           "level": "default",
@@ -1001,7 +1019,7 @@
         },
         {
           "level": "default",
-          "text": "Midterm exam: Unproctored. Treat as a high-stakes practice run, not a security checkpoint.",
+          "text": "Midterm exam(s): no HonorLock; unproctored by default. Treat as a high-stakes practice run, not a security checkpoint.",
           "method": "auto",
           "tags": [
             "pillars"
@@ -1053,7 +1071,7 @@
         }
       ],
       "recommended": [],
-      "why": "An exam makes a claim: *this measures what you've learned — one shot, under constraint.* That's the right claim in a course whose students are headed for a real proctored exam (SoA, CFP Board), where practicing the format is part of the preparation. It's the wrong claim in a formative Pathways course, where assessment exists to drive review and build confidence — a one-shot instrument there just converts a learning moment into a penalty. Pillars fields carry their own assessment cultures; exams there follow the field's norms rather than Pathways defaults.",
+      "why": "An exam makes a claim: *this measures what you've learned — one shot, under constraint.* That's the right claim in a course whose students are headed for a real proctored exam (SoA, CFP Board), where practicing the format is part of the preparation. It's the wrong claim in a formative Pathways course, where assessment exists to drive review and build confidence — a one-shot instrument there just converts a learning moment into a penalty. Pillars fields carry their own assessment cultures; exams there follow the field's norms rather than Pathways defaults. The final assessment is the exception: a course leans towards a project when the ID and SME agree one works, even in a field where an exam is the norm.",
       "open_items": "- On hold (Laura, 12/2): whether \"Exams sit in the Exams assignment group\" is Required (platform) or Default waits until Laura checks Psyque.\n- In Pillars, exam use is justified by field norms — the interim Pillars standards will make this concrete."
     },
     {
@@ -2768,7 +2786,7 @@
       ],
       "notion_url": "https://app.notion.com/p/3d60538d0383808babb8e760a7c9ecbe",
       "notion_last_edited": "2026-09-09T19:53:00.554Z",
-      "summary": "Every Pillars course with a final exam must include a practice exam in Unit 11. The practice exam is either ‘Show Your Work’ or not, mirroring the final exam’s format, runs in simulated proctoring so students rehearse the Honorlock flow without being proctored, and is worth 10 points.",
+      "summary": "Every Pillars course with a final exam must include a practice exam, in Unit 11 by default. The practice exam is either ‘Show Your Work’ or not, mirroring the final exam’s format, runs in simulated proctoring so students rehearse the Honorlock flow without being proctored, and is worth 10 points.",
       "checks": [
         {
           "level": "default",
@@ -2777,7 +2795,9 @@
           "tags": [
             "pillars-exam"
           ],
-          "notes": []
+          "notes": [
+            "Two courses place it in Unit 3 to get early data on students' setup. An earlier placement like this is an allowed deviation."
+          ]
         },
         {
           "level": "default",
@@ -2870,7 +2890,7 @@
       "checks": [
         {
           "level": "default",
-          "text": "Answer keys with specific point breakdowns are required.",
+          "text": "Each problem set has either an answer key document with specific point breakdowns or a rubric.",
           "method": "review",
           "tags": [
             "pillars"
@@ -2916,8 +2936,8 @@
           "group": null
         }
       ],
-      "why": "Problem sets need to be downloadable documents so students can work offline, print, or annotate on iPad. Answer keys with specific point breakdowns are required because rubrics are not appropriate for this assignment type — correct answers are verifiable and partial credit is determined by work shown, not by holistic judgment.",
-      "open_items": ""
+      "why": "Problem sets need to be downloadable documents so students can work offline, print, or annotate on iPad. Every problem set needs a grading guide with specific point breakdowns: correct answers are verifiable and partial credit is determined by work shown, not by holistic judgment. For now that guide can be an answer key document or a rubric. Rubrics will likely be instructor-facing only; students see how many points they got and what they lost points for.",
+      "open_items": "- Answer key vs rubric is not stable. It will change as the software product team polishes the answer key functionality (12/10)."
     },
     {
       "id": "quiz-policies",
